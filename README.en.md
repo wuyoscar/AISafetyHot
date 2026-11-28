@@ -20,8 +20,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Agent authorization drift: four types of safety boundaries in multi-step tool calling](https://aisafetyhot.com/en/items/dxrm5cufzhkb7ucq4ugc1hcjr) — WeChat · Mo'anju
 - [DeepSeek commissioned a third party to conduct a safety evaluation of V4 Pro 0813](https://aisafetyhot.com/en/items/f59q4d6alnea0meql5j7i2xfa) — TOKENPOST
+- [New research from UK AISI questions how AI companies test agent safety systems](https://aisafetyhot.com/en/items/i92zr3mpru3fvfsoob97e9425) — The Decoder
 - [Security researcher says 5 GGUF models on Hugging Face hide malicious payloads, downloaded 2428 times](https://aisafetyhot.com/en/items/q86d92n6awdjgnyi3xvw62eg4) — X @AISecHub
-- [US report alleges China used AI-generated persona accounts to influence public opinion before Taiwan local elections](https://aisafetyhot.com/en/items/rdp4bjox1n9rlj3nwbxfo6a0f) — ANI News
 - [Switzerland's First Confirmed AI Agent Intrusions: Lessons from the BACS Notice](https://aisafetyhot.com/en/items/ofsl78fr8m8iqu6a1vqyr5ckd) — CSA Labs Research
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
