@@ -21,8 +21,8 @@
 - [UK AISI新研究质疑AI公司测试智能体安全系统的方式](https://aisafetyhot.com/items/i92zr3mpru3fvfsoob97e9425) ——The Decoder
 - [智能体授权漂移：多步骤工具调用中的四类安全边界](https://aisafetyhot.com/items/dxrm5cufzhkb7ucq4ugc1hcjr) ——公众号 模安局
 - [DeepSeek 委托第三方对 V4 Pro 0813 进行安全评估](https://aisafetyhot.com/items/f59q4d6alnea0meql5j7i2xfa) ——TOKENPOST
+- [微软 agent-framework 两个恶意版本在 PyPI 从首次上传到末次隔离历时约41分钟](https://aisafetyhot.com/items/j06ge6wva9gv5191plmmhbrsq) ——OrcaRouter
 - [安全研究员称Hugging Face上5个GGUF模型藏恶意载荷，下载2428次](https://aisafetyhot.com/items/q86d92n6awdjgnyi3xvw62eg4) ——X @AISecHub
-- [瑞士首次确认 AI 智能体入侵：来自 BACS 通报的教训](https://aisafetyhot.com/items/ofsl78fr8m8iqu6a1vqyr5ckd) ——CSA Labs Research
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
