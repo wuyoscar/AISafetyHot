@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-11-29
 
-- [香港中文大学等团队研究：多智能体网络中虚假声明可在引入它的智能体离开后继续传播](https://aisafetyhot.com/items/t8oddookp5ighkau26vxyfe1z) ——X @jiqizhixin（机器之心）
+- [智能体授权漂移：多步骤工具调用中的四类安全边界](https://aisafetyhot.com/items/dxrm5cufzhkb7ucq4ugc1hcjr) ——公众号 模安局
 - [DeepSeek 委托第三方对 V4 Pro 0813 进行安全评估](https://aisafetyhot.com/items/f59q4d6alnea0meql5j7i2xfa) ——TOKENPOST
-- [Hugging Face 上 5 个 GGUF 模型藏木马](https://aisafetyhot.com/items/q86d92n6awdjgnyi3xvw62eg4) ——X @AISecHub
-- [瑞士首次确认 AI 智能体入侵：来自 BACS 通报的教训](https://aisafetyhot.com/items/ofsl78fr8m8iqu6a1vqyr5ckd) ——CSA Labs Research
+- [安全研究员称Hugging Face上5个GGUF模型藏恶意载荷，下载2428次](https://aisafetyhot.com/items/q86d92n6awdjgnyi3xvw62eg4) ——X @AISecHub
 - [美国报告指称中国在台湾地方选举前用 AI 生成人设账号影响舆论](https://aisafetyhot.com/items/rdp4bjox1n9rlj3nwbxfo6a0f) ——ANI News
+- [瑞士首次确认 AI 智能体入侵：来自 BACS 通报的教训](https://aisafetyhot.com/items/ofsl78fr8m8iqu6a1vqyr5ckd) ——CSA Labs Research
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
