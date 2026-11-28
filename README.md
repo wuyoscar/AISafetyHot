@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-11-28
+## 今日 5 条 · 2026-11-29
 
-- [研究人员：Thinking 标签下自身推理轨迹注入，使 MiniMax-M2.5 代码仓库后门植入达 50%](https://aisafetyhot.com/items/itbtundr14e9p87cn5az0ew4j) ——公众号 模安局
-- [arXiv 论文称知道规则的攻击者可在合成测试中绕过英伟达开源技能扫描器](https://aisafetyhot.com/items/ythahsto5zycj846rwbr0pujh) ——公众号 大模型安全研究
-- [Anthropic拆穿AI假遗忘！46万神经元动几十个，黑客知识就复活](https://aisafetyhot.com/items/egwgd6cqvawzx7l95g8yn6mfe) ——公众号 新智元
+- [香港中文大学等团队研究：多智能体网络中虚假声明可在引入它的智能体离开后继续传播](https://aisafetyhot.com/items/t8oddookp5ighkau26vxyfe1z) ——X @jiqizhixin（机器之心）
 - [DeepSeek 委托第三方对 V4 Pro 0813 进行安全评估](https://aisafetyhot.com/items/f59q4d6alnea0meql5j7i2xfa) ——TOKENPOST
-- [Anthropic发布Siren评估，测试Claude模型沙盒逃逸倾向](https://aisafetyhot.com/items/nhob8kkq8vvcbmjobj5mdo3mu) ——至顶网
+- [美国报告指称中国在台湾地方选举前用 AI 生成人设账号影响舆论](https://aisafetyhot.com/items/rdp4bjox1n9rlj3nwbxfo6a0f) ——ANI News
+- [瑞士首次确认 AI 智能体入侵：来自 BACS 通报的教训](https://aisafetyhot.com/items/ofsl78fr8m8iqu6a1vqyr5ckd) ——CSA Labs Research
+- [Hugging Face 上 5 个 GGUF 模型藏木马](https://aisafetyhot.com/items/q86d92n6awdjgnyi3xvw62eg4) ——X @AISecHub
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
