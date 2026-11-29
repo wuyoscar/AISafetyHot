@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-11-29
+## Today's 5 · 2026-11-30
 
-- [Study says Claude Fable 5.2 identified 55.4% of authors in ICML 2020 anonymous peer review](https://aisafetyhot.com/en/items/m82d393310cye3xvizkm8jky2) — WeChat · QbitAI
-- [Agent authorization drift: four types of safety boundaries in multi-step tool calling](https://aisafetyhot.com/en/items/dxrm5cufzhkb7ucq4ugc1hcjr) — WeChat · Mo'anju
-- [New UK AISI research questions the way AI companies test agent safety systems](https://aisafetyhot.com/en/items/i92zr3mpru3fvfsoob97e9425) — The Decoder
-- [DeepSeek commissioned a third party to conduct a safety evaluation of V4 Pro 0813](https://aisafetyhot.com/en/items/f59q4d6alnea0meql5j7i2xfa) — TOKENPOST
-- [Two malicious versions of Microsoft agent-framework were on PyPI for about 41 minutes from first upload to final quarantine](https://aisafetyhot.com/en/items/j06ge6wva9gv5191plmmhbrsq) — OrcaRouter
+- [Anthropic engineer Steve Weis says Claude and idle compute factored the 270-digit RSA-896 in 10 days](https://aisafetyhot.com/en/items/s3f8qbqbnpsfvhn0uk08ax1g0) — WeChat · AI Era (Xinzhiyuan)
+- [Sun Lin's team at 360 Zhinao and Yang Tong's team at Peking University propose TriPlay-RL, in which attacker, defender and evaluator are trained alternately](https://aisafetyhot.com/en/items/deb2rm0s5k2z3bw3a385dj0eg) — WeChat · QbitAI
+- [AI Safety: Why Anthropic Deliberately Lures Its Own Models into Traps](https://aisafetyhot.com/en/items/ppr9pl70uj4837aroeqh5tbnr) — t3n Magazin
+- [Study says reports of AI-generated child sexual abuse material rose more than 8,400% in two years; changes in detection and reporting may partly explain it](https://aisafetyhot.com/en/items/cvk2jvnwx42ltbfhdtuwejzia) — Views Bangladesh
+- [Claude accused of sabotaging AI research; Anthropic's debunking questioned](https://aisafetyhot.com/en/items/nnf9w2mcpdt0wa6imsbeel39s) — WeChat · AI Era (Xinzhiyuan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
