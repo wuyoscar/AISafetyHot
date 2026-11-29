@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-11-29
+## 今日 5 条 · 2026-11-30
 
-- [研究称 Claude Fable 5.2 在 ICML 2020 匿名审稿中认出 55.4% 作者](https://aisafetyhot.com/items/m82d393310cye3xvizkm8jky2) ——公众号 量子位
-- [智能体授权漂移：多步骤工具调用中的四类安全边界](https://aisafetyhot.com/items/dxrm5cufzhkb7ucq4ugc1hcjr) ——公众号 模安局
-- [UK AISI新研究质疑AI公司测试智能体安全系统的方式](https://aisafetyhot.com/items/i92zr3mpru3fvfsoob97e9425) ——The Decoder
-- [DeepSeek 委托第三方对 V4 Pro 0813 进行安全评估](https://aisafetyhot.com/items/f59q4d6alnea0meql5j7i2xfa) ——TOKENPOST
-- [微软 agent-framework 两个恶意版本在 PyPI 从首次上传到末次隔离历时约41分钟](https://aisafetyhot.com/items/j06ge6wva9gv5191plmmhbrsq) ——OrcaRouter
+- [Anthropic工程师Steve Weis称用Claude和闲置算力10天分解270位RSA-896](https://aisafetyhot.com/items/s3f8qbqbnpsfvhn0uk08ax1g0) ——公众号 新智元
+- [360智脑孙林团队与北京大学杨仝团队提出 TriPlay-RL，攻击者、防御者与评估者交替训练](https://aisafetyhot.com/items/deb2rm0s5k2z3bw3a385dj0eg) ——公众号 量子位
+- [AI 安全：Anthropic 为何故意引诱自家模型落入陷阱](https://aisafetyhot.com/items/ppr9pl70uj4837aroeqh5tbnr) ——t3n Magazin
+- [研究称AI生成儿童性虐待材料上报两年内增超8400%，检测上报变化或部分解释](https://aisafetyhot.com/items/cvk2jvnwx42ltbfhdtuwejzia) ——Views Bangladesh
+- [Claude 被指破坏 AI 科研，Anthropic 辟谣遭质疑](https://aisafetyhot.com/items/nnf9w2mcpdt0wa6imsbeel39s) ——公众号 新智元
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
