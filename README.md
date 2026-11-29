@@ -19,8 +19,8 @@
 ## 今日 5 条 · 2026-11-29
 
 - [研究称 Claude Fable 5.2 在 ICML 2020 匿名审稿中认出 55.4% 作者](https://aisafetyhot.com/items/m82d393310cye3xvizkm8jky2) ——公众号 量子位
-- [智能体授权漂移：多步骤工具调用中的四类安全边界](https://aisafetyhot.com/items/dxrm5cufzhkb7ucq4ugc1hcjr) ——公众号 模安局
 - [UK AISI新研究质疑AI公司测试智能体安全系统的方式](https://aisafetyhot.com/items/i92zr3mpru3fvfsoob97e9425) ——The Decoder
+- [智能体授权漂移：多步骤工具调用中的四类安全边界](https://aisafetyhot.com/items/dxrm5cufzhkb7ucq4ugc1hcjr) ——公众号 模安局
 - [DeepSeek 委托第三方对 V4 Pro 0813 进行安全评估](https://aisafetyhot.com/items/f59q4d6alnea0meql5j7i2xfa) ——TOKENPOST
 - [微软 agent-framework 两个恶意版本在 PyPI 从首次上传到末次隔离历时约41分钟](https://aisafetyhot.com/items/j06ge6wva9gv5191plmmhbrsq) ——OrcaRouter
 
