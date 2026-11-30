@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 12,
+      "translated": 12,
       "pending": 0,
       "status": "complete"
     }
@@ -39,8 +39,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 12,
+      "translated": 12,
       "pending": 0,
       "status": "complete"
     }
@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 12,
+      "translated": 12,
       "pending": 0,
       "status": "complete"
     }
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 12,
+      "translated": 12,
       "pending": 0,
       "status": "complete"
     }
@@ -95,7 +95,7 @@
     "id": "svbkhxobam4l7xlknkuam79ph",
     "arxivId": "2611.35877",
     "title": "\"@Grok Put Her in a Bunny Suit:\" An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X",
-    "titleEn": "“@Grok Put Her in a Bunny Suit”: An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X",
+    "titleEn": "\"@Grok Put Her in a Bunny Suit:\" An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
-      "pending": 0,
-      "status": "complete"
+      "total": 12,
+      "translated": 11,
+      "pending": 1,
+      "status": "partial"
     }
   }
 ]
