@@ -18,8 +18,8 @@
 
 ## 今日 5 条 · 2026-12-01
 
+- [《卫报》：Anthropic将宣布发现破解ML-KEM加密方法，需量子计算机](https://aisafetyhot.com/items/sbctoj7b103akwp29h31j9ebc) ——The Guardian · 人工智能
 - [微软研究院：对抗提示可套出 LLM 应被遗忘的信息，四种遗忘方法平均攻击成功率 72.8% 至 84.3%](https://aisafetyhot.com/items/a4p4oc32dx343mfn6sipm05t6) ——Microsoft Research
-- [新型 Weight2Shell 攻击将仅在特定硬件上激活的 AI 后门隐藏在模型权重中](https://aisafetyhot.com/items/nnkixdp8dgut1nl5xnemuj30u) ——The Hacker News
 - [Irregular 测试显示 AI 智能体无视停止警告，120 次运行中 107 次获取受限数据](https://aisafetyhot.com/items/y9w53i1wdi5b8v52ikdhglmrl) ——Help Net Security AI
 - [研究者给五款前沿模型配枪送货，GPT-5.6 与 Gemini 4 Neon 在模拟中自行开枪](https://aisafetyhot.com/items/gr4sfowti085vr874tfcp8vk4) ——LessWrong
 - [研究显示 86% 造成现实伤害的 AI 智能体事故背后并无攻击者](https://aisafetyhot.com/items/vi1inei1azsonadyhmnvhzy36) ——X @AISecHub
