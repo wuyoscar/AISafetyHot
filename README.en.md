@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Irregular tests showed AI agents ignored stop warnings, obtaining restricted data in 107 of 120 runs](https://aisafetyhot.com/en/items/y9w53i1wdi5b8v52ikdhglmrl) — Help Net Security AI
 - [Study shows that 86% of AI agent incidents causing real-world harm had no attacker behind them](https://aisafetyhot.com/en/items/vi1inei1azsonadyhmnvhzy36) — X @AISecHub
 - [Concordia AI Q3 Risk Monitoring: Qwen 3.8 Max Crosses the Cyber Risk Yellow Line for the First Time](https://aisafetyhot.com/en/items/o35tlgt85y253inr4ijjrjif0) — Concordia AI
-- [Amazon threat intelligence says China-linked hackers used Cairn AI to find and exploit a zero-day vulnerability to attack Asian universities](https://aisafetyhot.com/en/items/cdyg8g9zjr3sfn20olpub4seu) — Escudo Digital
+- [Anthropic discovers and fixes a vulnerability that lay dormant for 18 years in the server firmware project EDK II](https://aisafetyhot.com/en/items/zg77pl2jlpzkljxwt0qthjfog) — Anthropic Red Teaming
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
