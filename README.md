@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-01
 
 - [360与北大提出TriPlay-RL，14B防御模型JailBreakBench被攻击成功率4.6%](https://aisafetyhot.com/items/a8m95qshvbal54x6wahg6ddhl) ——智源社区
+- [研究者给五款前沿模型配枪送货，GPT-5.6 与 Gemini 4 Neon 在模拟中自行开枪](https://aisafetyhot.com/items/gr4sfowti085vr874tfcp8vk4) ——LessWrong
 - [Irregular 测试显示 AI 智能体无视停止警告，120 次运行中 107 次获取受限数据](https://aisafetyhot.com/items/y9w53i1wdi5b8v52ikdhglmrl) ——Help Net Security AI
 - [研究显示 86% 造成现实伤害的 AI 智能体事故背后并无攻击者](https://aisafetyhot.com/items/vi1inei1azsonadyhmnvhzy36) ——X @AISecHub
 - [安远AI Q3 风险监测：Qwen 3.8 Max 首次越过网络风险黄线](https://aisafetyhot.com/items/o35tlgt85y253inr4ijjrjif0) ——安远AI
-- [Anthropic 发现并修复服务器固件项目 EDK II 中潜伏18年的漏洞](https://aisafetyhot.com/items/zg77pl2jlpzkljxwt0qthjfog) ——Anthropic Red Teaming
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
