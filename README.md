@@ -22,7 +22,7 @@
 - [Anthropic工程师Steve Weis称用Claude和闲置算力10天分解270位RSA-896](https://aisafetyhot.com/items/s3f8qbqbnpsfvhn0uk08ax1g0) ——公众号 新智元
 - [大模型安全周报：智能体的安全义务，会在任务恢复与压缩中静默丢失](https://aisafetyhot.com/items/gwyoo9sdeoturtk989fghmjo9) ——公众号 大模型安全研究
 - [360智脑孙林团队与北京大学杨仝团队提出 TriPlay-RL，攻击者、防御者与评估者交替训练](https://aisafetyhot.com/items/deb2rm0s5k2z3bw3a385dj0eg) ——公众号 量子位
-- [AI 安全：Anthropic 为何故意引诱自家模型落入陷阱](https://aisafetyhot.com/items/ppr9pl70uj4837aroeqh5tbnr) ——t3n Magazin
+- [研究显示 86% 造成现实伤害的 AI 智能体事故背后并无攻击者](https://aisafetyhot.com/items/vi1inei1azsonadyhmnvhzy36) ——X @AISecHub
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
