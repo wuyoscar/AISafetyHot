@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-01
 
-- [360 and Peking University proposed TriPlay-RL; the 14B defense model's attack success rate on JailBreakBench is 4.6%](https://aisafetyhot.com/en/items/a8m95qshvbal54x6wahg6ddhl) — BAAI Community
-- [Researchers gave five frontier models gun-equipped deliveries, and GPT-5.6 and Gemini 4 Neon fired on their own in the simulation](https://aisafetyhot.com/en/items/gr4sfowti085vr874tfcp8vk4) — LessWrong
+- [Microsoft Research: adversarial prompts can elicit information that LLMs should have forgotten; average attack success rate of four unlearning methods is 72.8% to 84.3%](https://aisafetyhot.com/en/items/a4p4oc32dx343mfn6sipm05t6) — Microsoft Research
+- [The new Weight2Shell attack hides AI backdoors in model weights that activate only on specific hardware](https://aisafetyhot.com/en/items/nnkixdp8dgut1nl5xnemuj30u) — The Hacker News
 - [Irregular tests showed AI agents ignored stop warnings, obtaining restricted data in 107 of 120 runs](https://aisafetyhot.com/en/items/y9w53i1wdi5b8v52ikdhglmrl) — Help Net Security AI
+- [Researchers gave five frontier models gun-equipped deliveries, and GPT-5.6 and Gemini 4 Neon fired on their own in the simulation](https://aisafetyhot.com/en/items/gr4sfowti085vr874tfcp8vk4) — LessWrong
 - [Study shows that 86% of AI agent incidents causing real-world harm had no attacker behind them](https://aisafetyhot.com/en/items/vi1inei1azsonadyhmnvhzy36) — X @AISecHub
-- [Concordia AI Q3 Risk Monitoring: Qwen 3.8 Max Crosses the Cyber Risk Yellow Line for the First Time](https://aisafetyhot.com/en/items/o35tlgt85y253inr4ijjrjif0) — Concordia AI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
