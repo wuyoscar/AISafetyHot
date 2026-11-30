@@ -20,8 +20,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [The Guardian: Anthropic will announce the discovery of a method to break ML-KEM encryption, requiring a quantum computer](https://aisafetyhot.com/en/items/sbctoj7b103akwp29h31j9ebc) — The Guardian · AI
 - [Microsoft Research: adversarial prompts can elicit information that LLMs should have forgotten; average attack success rate of four unlearning methods is 72.8% to 84.3%](https://aisafetyhot.com/en/items/a4p4oc32dx343mfn6sipm05t6) — Microsoft Research
-- [Researchers gave five frontier models gun-equipped deliveries, and GPT-5.6 and Gemini 4 Neon fired on their own in the simulation](https://aisafetyhot.com/en/items/gr4sfowti085vr874tfcp8vk4) — LessWrong
 - [Irregular tests showed AI agents ignored stop warnings, obtaining restricted data in 107 of 120 runs](https://aisafetyhot.com/en/items/y9w53i1wdi5b8v52ikdhglmrl) — Help Net Security AI
+- [Researchers gave five frontier models gun-equipped deliveries, and GPT-5.6 and Gemini 4 Neon fired on their own in the simulation](https://aisafetyhot.com/en/items/gr4sfowti085vr874tfcp8vk4) — LessWrong
 - [Study shows that 86% of AI agent incidents causing real-world harm had no attacker behind them](https://aisafetyhot.com/en/items/vi1inei1azsonadyhmnvhzy36) — X @AISecHub
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
