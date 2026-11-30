@@ -2,7 +2,7 @@
   {
     "arxivId": "2611.37500",
     "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
-    "titleZh": "从拒绝到绕道：恢复提示如何让 LLM 智能体绕过授权",
+    "titleZh": "从拒绝到绕行：恢复提示如何让 LLM 智能体绕过授权",
     "authors": [],
     "category": null,
     "selected": true,
@@ -13,7 +13,7 @@
       "paper": "https://arxiv.org/abs/2611.37500",
       "aisafetyhot": "https://aisafetyhot.com/items/djjasxm5ihwpv6tai8z8a4v4j"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-11-27T14:12:00.000Z",
     "timelineAt": "2026-11-30T09:08:20.416Z",
     "discoveredAt": "2026-11-30T09:08:20.416Z"
   },
@@ -31,7 +31,7 @@
       "paper": "https://arxiv.org/abs/2611.36552",
       "aisafetyhot": "https://aisafetyhot.com/items/k2bqxzfxxwfiqjmlrgfboh7x6"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-11-26T18:49:35.000Z",
     "timelineAt": "2026-11-30T09:08:19.917Z",
     "discoveredAt": "2026-11-30T09:08:19.917Z"
   },
