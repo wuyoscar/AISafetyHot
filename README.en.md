@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Large model security weekly: agents' security obligations are silently lost during task recovery and compression](https://aisafetyhot.com/en/items/gwyoo9sdeoturtk989fghmjo9) — WeChat · LLM Security Research
 - [Sun Lin's team at 360 Zhinao and Yang Tong's team at Peking University propose TriPlay-RL, in which attacker, defender and evaluator are trained alternately](https://aisafetyhot.com/en/items/deb2rm0s5k2z3bw3a385dj0eg) — WeChat · QbitAI
 - [AI Safety: Why Anthropic Deliberately Lures Its Own Models into Traps](https://aisafetyhot.com/en/items/ppr9pl70uj4837aroeqh5tbnr) — t3n Magazin
-- [Study says reports of AI-generated child sexual abuse material rose more than 8,400% in two years; changes in detection and reporting may partly explain it](https://aisafetyhot.com/en/items/cvk2jvnwx42ltbfhdtuwejzia) — Views Bangladesh
+- [Microsoft says Chinese, North Korean and other hacking groups are abusing the ARTEX framework to attack](https://aisafetyhot.com/en/items/p0g34ys9sd52v7in2qlu9rlrh) — Microsoft Security
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
