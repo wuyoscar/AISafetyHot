@@ -3,14 +3,14 @@
     "id": "djjasxm5ihwpv6tai8z8a4v4j",
     "arxivId": "2611.37500",
     "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
-    "titleEn": "From Refusal to Detour: How Recovery Hints Let LLM Agents Bypass Authorization",
+    "titleEn": "From rejection to detour: how recovery hints let LLM agents bypass authorization",
     "summary": null,
     "quickRead": null,
     "links": {
       "paper": "https://arxiv.org/abs/2611.37500",
       "aisafetyhot": "https://aisafetyhot.com/en/items/djjasxm5ihwpv6tai8z8a4v4j"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-11-27T14:12:00.000Z",
     "timelineAt": "2026-11-30T09:08:20.416Z",
     "translation": {
       "locale": "en",
@@ -33,7 +33,7 @@
       "paper": "https://arxiv.org/abs/2611.36552",
       "aisafetyhot": "https://aisafetyhot.com/en/items/k2bqxzfxxwfiqjmlrgfboh7x6"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-11-26T18:49:35.000Z",
     "timelineAt": "2026-11-30T09:08:19.917Z",
     "translation": {
       "locale": "en",
@@ -72,7 +72,7 @@
     "id": "iu3jivvftsrpgwlti6iswtahl",
     "arxivId": "2611.35190",
     "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
-    "titleEn": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+    "titleEn": "Benign reinforcement learning can amplify latent backdoors",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 4,
-      "translated": 3,
-      "pending": 1,
-      "status": "partial"
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
