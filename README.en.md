@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Anthropic engineer Steve Weis says Claude and idle compute factored the 270-digit RSA-896 in 10 days](https://aisafetyhot.com/en/items/s3f8qbqbnpsfvhn0uk08ax1g0) — WeChat · AI Era (Xinzhiyuan)
 - [Large model security weekly: agents' security obligations are silently lost during task recovery and compression](https://aisafetyhot.com/en/items/gwyoo9sdeoturtk989fghmjo9) — WeChat · LLM Security Research
 - [Sun Lin's team at 360 Zhinao and Yang Tong's team at Peking University propose TriPlay-RL, in which attacker, defender and evaluator are trained alternately](https://aisafetyhot.com/en/items/deb2rm0s5k2z3bw3a385dj0eg) — WeChat · QbitAI
-- [AI Safety: Why Anthropic Deliberately Lures Its Own Models into Traps](https://aisafetyhot.com/en/items/ppr9pl70uj4837aroeqh5tbnr) — t3n Magazin
+- [Study shows that 86% of AI agent incidents causing real-world harm had no attacker behind them](https://aisafetyhot.com/en/items/vi1inei1azsonadyhmnvhzy36) — X @AISecHub
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
