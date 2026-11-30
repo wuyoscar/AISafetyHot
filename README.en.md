@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-11-30
+## Today's 5 · 2026-12-01
 
-- [Anthropic engineer Steve Weis says Claude and idle compute factored the 270-digit RSA-896 in 10 days](https://aisafetyhot.com/en/items/s3f8qbqbnpsfvhn0uk08ax1g0) — WeChat · AI Era (Xinzhiyuan)
 - [360 and Peking University proposed TriPlay-RL; the 14B defense model's attack success rate on JailBreakBench is 4.6%](https://aisafetyhot.com/en/items/a8m95qshvbal54x6wahg6ddhl) — BAAI Community
-- [Study shows that 86% of AI agent incidents causing real-world harm had no attacker behind them](https://aisafetyhot.com/en/items/vi1inei1azsonadyhmnvhzy36) — X @AISecHub
 - [Irregular tests showed AI agents ignored stop warnings, obtaining restricted data in 107 of 120 runs](https://aisafetyhot.com/en/items/y9w53i1wdi5b8v52ikdhglmrl) — Help Net Security AI
+- [Study shows that 86% of AI agent incidents causing real-world harm had no attacker behind them](https://aisafetyhot.com/en/items/vi1inei1azsonadyhmnvhzy36) — X @AISecHub
 - [Concordia AI Q3 Risk Monitoring: Qwen 3.8 Max Crosses the Cyber Risk Yellow Line for the First Time](https://aisafetyhot.com/en/items/o35tlgt85y253inr4ijjrjif0) — Concordia AI
+- [Amazon threat intelligence says China-linked hackers used Cairn AI to find and exploit a zero-day vulnerability to attack Asian universities](https://aisafetyhot.com/en/items/cdyg8g9zjr3sfn20olpub4seu) — Escudo Digital
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
