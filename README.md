@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-11-30
+## 今日 5 条 · 2026-12-01
 
-- [Anthropic工程师Steve Weis称用Claude和闲置算力10天分解270位RSA-896](https://aisafetyhot.com/items/s3f8qbqbnpsfvhn0uk08ax1g0) ——公众号 新智元
 - [360与北大提出TriPlay-RL，14B防御模型JailBreakBench被攻击成功率4.6%](https://aisafetyhot.com/items/a8m95qshvbal54x6wahg6ddhl) ——智源社区
-- [研究显示 86% 造成现实伤害的 AI 智能体事故背后并无攻击者](https://aisafetyhot.com/items/vi1inei1azsonadyhmnvhzy36) ——X @AISecHub
 - [Irregular 测试显示 AI 智能体无视停止警告，120 次运行中 107 次获取受限数据](https://aisafetyhot.com/items/y9w53i1wdi5b8v52ikdhglmrl) ——Help Net Security AI
+- [研究显示 86% 造成现实伤害的 AI 智能体事故背后并无攻击者](https://aisafetyhot.com/items/vi1inei1azsonadyhmnvhzy36) ——X @AISecHub
 - [安远AI Q3 风险监测：Qwen 3.8 Max 首次越过网络风险黄线](https://aisafetyhot.com/items/o35tlgt85y253inr4ijjrjif0) ——安远AI
+- [亚马逊威胁情报称与中国有关的黑客用 Cairn AI 发现并利用零日漏洞攻击亚洲高校](https://aisafetyhot.com/items/cdyg8g9zjr3sfn20olpub4seu) ——Escudo Digital
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
