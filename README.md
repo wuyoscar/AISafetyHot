@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-11-30
 
-- [Brava Security研究：逾2,300个日志收集器缺身份验证，恐借伪造日志误导AI调查](https://aisafetyhot.com/items/vcfveze6aku8rq2t0m91whiz2) ——iThome（台湾）
-- [Anthropic工程师Steve Weis称用Claude和闲置算力10天分解270位RSA-896](https://aisafetyhot.com/items/s3f8qbqbnpsfvhn0uk08ax1g0) ——公众号 新智元
 - [大模型安全周报：智能体的安全义务，会在任务恢复与压缩中静默丢失](https://aisafetyhot.com/items/gwyoo9sdeoturtk989fghmjo9) ——公众号 大模型安全研究
+- [Anthropic工程师Steve Weis称用Claude和闲置算力10天分解270位RSA-896](https://aisafetyhot.com/items/s3f8qbqbnpsfvhn0uk08ax1g0) ——公众号 新智元
 - [360与北大提出TriPlay-RL，14B防御模型JailBreakBench被攻击成功率4.6%](https://aisafetyhot.com/items/a8m95qshvbal54x6wahg6ddhl) ——智源社区
 - [研究显示 86% 造成现实伤害的 AI 智能体事故背后并无攻击者](https://aisafetyhot.com/items/vi1inei1azsonadyhmnvhzy36) ——X @AISecHub
+- [AI 安全：Anthropic 为何故意引诱自家模型落入陷阱](https://aisafetyhot.com/items/ppr9pl70uj4837aroeqh5tbnr) ——t3n Magazin
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
