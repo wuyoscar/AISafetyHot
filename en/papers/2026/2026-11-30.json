@@ -1,0 +1,117 @@
+[
+  {
+    "id": "djjasxm5ihwpv6tai8z8a4v4j",
+    "arxivId": "2611.37500",
+    "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+    "titleEn": "From Refusal to Detour: How Recovery Hints Let LLM Agents Bypass Authorization",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37500",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/djjasxm5ihwpv6tai8z8a4v4j"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-11-30T09:08:20.416Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "k2bqxzfxxwfiqjmlrgfboh7x6",
+    "arxivId": "2611.36552",
+    "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+    "titleEn": "Agent Smith in Action: Internet-Scale Automated Security Analysis of MCP Tools",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36552",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/k2bqxzfxxwfiqjmlrgfboh7x6"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-11-30T09:08:19.917Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "wmobk48238nsr869pl7k4pgwx",
+    "arxivId": "2611.35481",
+    "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+    "titleEn": "Who asked for my data? Revealing cross-app data exfiltration via mobile agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35481",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/wmobk48238nsr869pl7k4pgwx"
+    },
+    "publishedAt": "2026-11-26T03:41:42.000Z",
+    "timelineAt": "2026-11-30T09:08:19.244Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "iu3jivvftsrpgwlti6iswtahl",
+    "arxivId": "2611.35190",
+    "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+    "titleEn": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35190",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/iu3jivvftsrpgwlti6iswtahl"
+    },
+    "publishedAt": "2026-11-25T20:27:28.000Z",
+    "timelineAt": "2026-11-30T09:08:18.772Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 3,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "svbkhxobam4l7xlknkuam79ph",
+    "arxivId": "2611.35877",
+    "title": "\"@Grok Put Her in a Bunny Suit:\" An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X",
+    "titleEn": "“@Grok Put Her in a Bunny Suit”: An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35877",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/svbkhxobam4l7xlknkuam79ph"
+    },
+    "publishedAt": "2026-11-26T10:38:58.000Z",
+    "timelineAt": "2026-11-30T09:08:18.848Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  }
+]

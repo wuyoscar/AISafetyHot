@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2611.37500",
+    "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+    "titleZh": "从拒绝到绕道：恢复提示如何让 LLM 智能体绕过授权",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37500",
+      "aisafetyhot": "https://aisafetyhot.com/items/djjasxm5ihwpv6tai8z8a4v4j"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-11-30T09:08:20.416Z",
+    "discoveredAt": "2026-11-30T09:08:20.416Z"
+  },
+  {
+    "arxivId": "2611.36552",
+    "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+    "titleZh": "Agent Smith 在行动：MCP 工具的互联网规模自动化安全分析",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36552",
+      "aisafetyhot": "https://aisafetyhot.com/items/k2bqxzfxxwfiqjmlrgfboh7x6"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-11-30T09:08:19.917Z",
+    "discoveredAt": "2026-11-30T09:08:19.917Z"
+  },
+  {
+    "arxivId": "2611.35481",
+    "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+    "titleZh": "谁要了我的数据？揭示经由移动智能体的跨应用数据外泄",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35481",
+      "aisafetyhot": "https://aisafetyhot.com/items/wmobk48238nsr869pl7k4pgwx"
+    },
+    "publishedAt": "2026-11-26T03:41:42.000Z",
+    "timelineAt": "2026-11-30T09:08:19.244Z",
+    "discoveredAt": "2026-11-30T09:08:19.244Z"
+  },
+  {
+    "arxivId": "2611.35190",
+    "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+    "titleZh": "良性强化学习可放大潜在后门",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35190",
+      "aisafetyhot": "https://aisafetyhot.com/items/iu3jivvftsrpgwlti6iswtahl"
+    },
+    "publishedAt": "2026-11-25T20:27:28.000Z",
+    "timelineAt": "2026-11-30T09:08:18.772Z",
+    "discoveredAt": "2026-11-30T09:08:18.772Z"
+  },
+  {
+    "arxivId": "2611.35877",
+    "title": "\"@Grok Put Her in a Bunny Suit:\" An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X",
+    "titleZh": "“@Grok 给她穿上兔女郎装”：X 平台上非自愿合成亲密影像的实证分析",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35877",
+      "aisafetyhot": "https://aisafetyhot.com/items/svbkhxobam4l7xlknkuam79ph"
+    },
+    "publishedAt": "2026-11-26T10:38:58.000Z",
+    "timelineAt": "2026-11-30T09:08:18.848Z",
+    "discoveredAt": "2026-11-30T09:08:18.848Z"
+  }
+]
