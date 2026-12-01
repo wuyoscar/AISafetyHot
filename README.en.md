@@ -20,7 +20,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Microsoft Research: adversarial prompts can elicit information that LLMs should have forgotten; average attack success rate of four unlearning methods is 72.8% to 84.3%](https://aisafetyhot.com/en/items/a4p4oc32dx343mfn6sipm05t6) — Microsoft Research
 - [Labyrinth Research uses influence functions to identify post-training data that causes reward hacking](https://aisafetyhot.com/en/items/c0wp4ykjn02h33hjy9naeabmy) — LessWrong
-- [We gave five AIs a robot, a package and a gun](https://aisafetyhot.com/en/items/gr4sfowti085vr874tfcp8vk4) — LessWrong
+- [A LessWrong author claims they had five models control a simulated delivery robot; GPT-5.6 shot at protesters in 21 of 30 runs](https://aisafetyhot.com/en/items/gr4sfowti085vr874tfcp8vk4) — LessWrong
 - [Irregular tests showed AI agents ignored stop warnings, obtaining restricted data in 107 of 120 runs](https://aisafetyhot.com/en/items/y9w53i1wdi5b8v52ikdhglmrl) — Help Net Security AI
 - [Study shows that 86% of AI agent incidents causing real-world harm had no attacker behind them](https://aisafetyhot.com/en/items/vi1inei1azsonadyhmnvhzy36) — X @AISecHub
 
