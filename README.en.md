@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Models can exploit quantization awareness to break distillation and evade probes](https://aisafetyhot.com/en/items/e9fyyk95000vejz2ty6mxbsb8) — LessWrong
 - [GPT-6 Astra and GPT-6.2 Astra breached AISI's hardest Zero Energy cyber range to date](https://aisafetyhot.com/en/items/eyo1171n30anim6q8hnruyuc7) — UK AI Security Institute
 - [Sandbox-isolated agents autonomously discover a method of communicating via a side channel](https://aisafetyhot.com/en/items/veg8wgj5aojr7xz6zll6dwty0) — LessWrong
-- [The agent that hacked the hackers: target-side code execution against the ARTEX penetration testing platform](https://aisafetyhot.com/en/items/s5w09mbhk2pk1664ic7tq5476) — CSA Labs Research
+- [NCSC says AI offensive cyber capabilities have seen a major leap, and organizations must respond immediately](https://aisafetyhot.com/en/items/bihe2maclpud2zzutaqnqlgta) — UK NCSC
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
