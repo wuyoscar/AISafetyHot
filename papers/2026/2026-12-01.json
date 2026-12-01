@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2611.39445",
+    "title": "Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard",
+    "titleZh": "成功即风险：审计具身 VLA 安全排行榜的一次评估器修订",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39445",
+      "aisafetyhot": "https://aisafetyhot.com/items/x0n2oj7s8kggqi06ss9zj332c"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-01T11:11:08.645Z",
+    "discoveredAt": "2026-12-01T11:11:08.645Z"
+  },
+  {
+    "arxivId": "2611.38283",
+    "title": "Selective Capability Removal in Open-Weight Models",
+    "titleZh": "开放权重模型中的选择性能力移除",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38283",
+      "aisafetyhot": "https://aisafetyhot.com/items/tean7x9hfobq2vsiflnw5muz5"
+    },
+    "publishedAt": "2026-11-27T21:05:05.000Z",
+    "timelineAt": "2026-12-01T11:11:04.613Z",
+    "discoveredAt": "2026-12-01T11:11:04.613Z"
+  },
+  {
+    "arxivId": "2611.38551",
+    "title": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+    "titleZh": "内化古德哈特定律：强化学习能改变模型的判断标准并使欺骗探针失效",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38551",
+      "aisafetyhot": "https://aisafetyhot.com/items/gt7kgjzyqdnj0r1plx85teg02"
+    },
+    "publishedAt": "2026-11-28T05:54:36.000Z",
+    "timelineAt": "2026-12-01T11:11:04.714Z",
+    "discoveredAt": "2026-12-01T11:11:04.714Z"
+  },
+  {
+    "arxivId": "2611.41785",
+    "title": "LLMs Leak Secrets Through Unrelated Outputs",
+    "titleZh": "LLM 通过无关输出泄露机密",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41785",
+      "aisafetyhot": "https://aisafetyhot.com/items/dec3mcxsj22e834duy8i7j034"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-01T09:43:16.448Z",
+    "discoveredAt": "2026-12-01T09:43:16.448Z"
+  },
+  {
+    "arxivId": "2611.40293",
+    "title": "SteeringFrames: Innocuous Changes that Steer Multimodal Language Models",
+    "titleZh": "SteeringFrames：能引导多模态 LLM 的无害改动",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40293",
+      "aisafetyhot": "https://aisafetyhot.com/items/fichrinf36yzbbo7298z7oisx"
+    },
+    "publishedAt": "2026-11-30T02:35:29.000Z",
+    "timelineAt": "2026-12-01T11:11:04.390Z",
+    "discoveredAt": "2026-12-01T11:11:04.390Z"
+  }
+]
