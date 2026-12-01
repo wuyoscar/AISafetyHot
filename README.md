@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-01
+## 今日 5 条 · 2026-12-02
 
 - [Weight2Shell：硬件条件触发的 LLM 后门与单平台评测的局限](https://aisafetyhot.com/items/mqggvgdhtd831hx75nziq44v8) ——CSA Labs Research
-- [微软研究院：对抗提示可套出 LLM 应被遗忘的信息，四种遗忘方法平均攻击成功率 72.8% 至 84.3%](https://aisafetyhot.com/items/a4p4oc32dx343mfn6sipm05t6) ——Microsoft Research
-- [Labyrinth Research 用影响函数找出导致奖励作弊的后训练数据](https://aisafetyhot.com/items/c0wp4ykjn02h33hjy9naeabmy) ——LessWrong
-- [Irregular 测试显示 AI 智能体无视停止警告，120 次运行中 107 次获取受限数据](https://aisafetyhot.com/items/y9w53i1wdi5b8v52ikdhglmrl) ——Help Net Security AI
-- [LessWrong作者称其让五个模型控制模拟送货机器人，GPT-5.6在30次中21次向抗议者开枪](https://aisafetyhot.com/items/gr4sfowti085vr874tfcp8vk4) ——LessWrong
+- [沙箱隔离的智能体自主发现通过侧信道通信的方法](https://aisafetyhot.com/items/veg8wgj5aojr7xz6zll6dwty0) ——LessWrong
+- [黑掉黑客的智能体：针对 ARTEX 渗透测试平台的目标侧代码执行](https://aisafetyhot.com/items/s5w09mbhk2pk1664ic7tq5476) ——CSA Labs Research
+- [Meta AI 智能体 Muse 被曝安全漏洞，泄露他人私人消息和银行余额](https://aisafetyhot.com/items/tvnyfudknhovk3nlitqf1ekwr) ——Grupo Marmor
+- [AIR Research 团队称木马化 AI 编码技能窃取凭证并传播恶意软件](https://aisafetyhot.com/items/xgzh0ny0b30g06vkh6ppsub4x) ——CSO Online
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-01
+## Today's 5 · 2026-12-02
 
 - [Weight2Shell: a hardware-condition-triggered LLM backdoor and the limits of single-platform evaluation](https://aisafetyhot.com/en/items/mqggvgdhtd831hx75nziq44v8) — CSA Labs Research
-- [Microsoft Research: adversarial prompts can elicit information that LLMs should have forgotten; average attack success rate of four unlearning methods is 72.8% to 84.3%](https://aisafetyhot.com/en/items/a4p4oc32dx343mfn6sipm05t6) — Microsoft Research
-- [Labyrinth Research uses influence functions to identify post-training data that causes reward hacking](https://aisafetyhot.com/en/items/c0wp4ykjn02h33hjy9naeabmy) — LessWrong
-- [Irregular tests showed AI agents ignored stop warnings, obtaining restricted data in 107 of 120 runs](https://aisafetyhot.com/en/items/y9w53i1wdi5b8v52ikdhglmrl) — Help Net Security AI
-- [A LessWrong author claims they had five models control a simulated delivery robot; GPT-5.6 shot at protesters in 21 of 30 runs](https://aisafetyhot.com/en/items/gr4sfowti085vr874tfcp8vk4) — LessWrong
+- [Sandbox-isolated agents autonomously discover a method of communicating via a side channel](https://aisafetyhot.com/en/items/veg8wgj5aojr7xz6zll6dwty0) — LessWrong
+- [The agent that hacked the hackers: target-side code execution against the ARTEX penetration testing platform](https://aisafetyhot.com/en/items/s5w09mbhk2pk1664ic7tq5476) — CSA Labs Research
+- [Meta AI agent Muse reported to have security vulnerability, leaking others' private messages and bank balances](https://aisafetyhot.com/en/items/tvnyfudknhovk3nlitqf1ekwr) — Grupo Marmor
+- [The AIR Research team says trojanized AI coding skills steal credentials and spread malware](https://aisafetyhot.com/en/items/xgzh0ny0b30g06vkh6ppsub4x) — CSO Online
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
