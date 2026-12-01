@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-02
 
 - [Weight2Shell：硬件条件触发的 LLM 后门与单平台评测的局限](https://aisafetyhot.com/items/mqggvgdhtd831hx75nziq44v8) ——CSA Labs Research
+- [模型可利用量化感知破坏蒸馏并躲避 probe](https://aisafetyhot.com/items/e9fyyk95000vejz2ty6mxbsb8) ——LessWrong
+- [GPT-6 Astra 与 GPT-6.2 Astra 攻破 AISI 迄今最难的 Zero Energy 网络靶场](https://aisafetyhot.com/items/eyo1171n30anim6q8hnruyuc7) ——UK AI Security Institute
 - [沙箱隔离的智能体自主发现通过侧信道通信的方法](https://aisafetyhot.com/items/veg8wgj5aojr7xz6zll6dwty0) ——LessWrong
-- [GPT-6 Astra 与 GPT-6.2 Astra 攻克 AISI 迄今最难网络靶场 Zero Energy](https://aisafetyhot.com/items/qc6uoux4bwlejycb6jwdr5cvl) ——X @AISecurityInst
 - [黑掉黑客的智能体：针对 ARTEX 渗透测试平台的目标侧代码执行](https://aisafetyhot.com/items/s5w09mbhk2pk1664ic7tq5476) ——CSA Labs Research
-- [Meta AI 智能体 Muse 被曝安全漏洞，泄露他人私人消息和银行余额](https://aisafetyhot.com/items/tvnyfudknhovk3nlitqf1ekwr) ——Grupo Marmor
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
