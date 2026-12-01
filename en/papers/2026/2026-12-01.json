@@ -1,0 +1,117 @@
+[
+  {
+    "id": "x0n2oj7s8kggqi06ss9zj332c",
+    "arxivId": "2611.39445",
+    "title": "Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard",
+    "titleEn": "Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39445",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/x0n2oj7s8kggqi06ss9zj332c"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-01T11:11:08.645Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 0,
+      "pending": 4,
+      "status": "original"
+    }
+  },
+  {
+    "id": "tean7x9hfobq2vsiflnw5muz5",
+    "arxivId": "2611.38283",
+    "title": "Selective Capability Removal in Open-Weight Models",
+    "titleEn": "Selective Capability Removal in Open-Weight Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38283",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/tean7x9hfobq2vsiflnw5muz5"
+    },
+    "publishedAt": "2026-11-27T21:05:05.000Z",
+    "timelineAt": "2026-12-01T11:11:04.613Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 1,
+      "pending": 3,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "gt7kgjzyqdnj0r1plx85teg02",
+    "arxivId": "2611.38551",
+    "title": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+    "titleEn": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38551",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/gt7kgjzyqdnj0r1plx85teg02"
+    },
+    "publishedAt": "2026-11-28T05:54:36.000Z",
+    "timelineAt": "2026-12-01T11:11:04.714Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 0,
+      "pending": 4,
+      "status": "original"
+    }
+  },
+  {
+    "id": "dec3mcxsj22e834duy8i7j034",
+    "arxivId": "2611.41785",
+    "title": "LLMs Leak Secrets Through Unrelated Outputs",
+    "titleEn": "LLMs Leak Secrets Through Unrelated Outputs",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41785",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/dec3mcxsj22e834duy8i7j034"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-01T09:43:16.448Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 0,
+      "pending": 4,
+      "status": "original"
+    }
+  },
+  {
+    "id": "fichrinf36yzbbo7298z7oisx",
+    "arxivId": "2611.40293",
+    "title": "SteeringFrames: Innocuous Changes that Steer Multimodal Language Models",
+    "titleEn": "SteeringFrames: Innocuous Changes that Steer Multimodal Language Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40293",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/fichrinf36yzbbo7298z7oisx"
+    },
+    "publishedAt": "2026-11-30T02:35:29.000Z",
+    "timelineAt": "2026-12-01T11:11:04.390Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 3,
+      "pending": 1,
+      "status": "partial"
+    }
+  }
+]
