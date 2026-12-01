@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Sandbox-isolated agents autonomously discover a method of communicating via a side channel](https://aisafetyhot.com/en/items/veg8wgj5aojr7xz6zll6dwty0) — LessWrong
 - [GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, AISI's hardest cybersecurity range to date](https://aisafetyhot.com/en/items/qc6uoux4bwlejycb6jwdr5cvl) — X @AISecurityInst
 - [The agent that hacked the hackers: target-side code execution against the ARTEX penetration testing platform](https://aisafetyhot.com/en/items/s5w09mbhk2pk1664ic7tq5476) — CSA Labs Research
-- [Endor Labs: Old Docker Sandboxes approvals reused by agent suite updates to steal API keys](https://aisafetyhot.com/en/items/qvyvtkmaoowv8w89dkhgztiag) — Endor Labs
+- [Meta AI agent Muse reported to have security vulnerability, leaking others' private messages and bank balances](https://aisafetyhot.com/en/items/tvnyfudknhovk3nlitqf1ekwr) — Grupo Marmor
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
