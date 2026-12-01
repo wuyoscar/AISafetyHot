@@ -22,7 +22,7 @@
 - [模型可利用量化感知破坏蒸馏并躲避 probe](https://aisafetyhot.com/items/e9fyyk95000vejz2ty6mxbsb8) ——LessWrong
 - [GPT-6 Astra 与 GPT-6.2 Astra 攻破 AISI 迄今最难的 Zero Energy 网络靶场](https://aisafetyhot.com/items/eyo1171n30anim6q8hnruyuc7) ——UK AI Security Institute
 - [沙箱隔离的智能体自主发现通过侧信道通信的方法](https://aisafetyhot.com/items/veg8wgj5aojr7xz6zll6dwty0) ——LessWrong
-- [黑掉黑客的智能体：针对 ARTEX 渗透测试平台的目标侧代码执行](https://aisafetyhot.com/items/s5w09mbhk2pk1664ic7tq5476) ——CSA Labs Research
+- [NCSC 称 AI 攻击性网络能力出现重大跃升，各组织必须立即应对](https://aisafetyhot.com/items/bihe2maclpud2zzutaqnqlgta) ——UK NCSC
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
