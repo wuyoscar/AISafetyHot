@@ -3,14 +3,14 @@
     "id": "x0n2oj7s8kggqi06ss9zj332c",
     "arxivId": "2611.39445",
     "title": "Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard",
-    "titleEn": "Success Is Risk: Auditing an Evaluator Revision of an Embodied VLA Safety Leaderboard",
+    "titleEn": "Counting success as risk: auditing an evaluator revision of an embodied VLA safety leaderboard",
     "summary": null,
     "quickRead": null,
     "links": {
       "paper": "https://arxiv.org/abs/2611.39445",
       "aisafetyhot": "https://aisafetyhot.com/en/items/x0n2oj7s8kggqi06ss9zj332c"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-11-29T08:14:19.000Z",
     "timelineAt": "2026-12-01T11:11:08.645Z",
     "translation": {
       "locale": "en",
@@ -72,23 +72,23 @@
     "id": "dec3mcxsj22e834duy8i7j034",
     "arxivId": "2611.41785",
     "title": "LLMs Leak Secrets Through Unrelated Outputs",
-    "titleEn": "LLMs Leak Secrets Through Irrelevant Outputs",
+    "titleEn": "LLMs Leak Secrets Through Unrelated Outputs",
     "summary": null,
     "quickRead": null,
     "links": {
       "paper": "https://arxiv.org/abs/2611.41785",
       "aisafetyhot": "https://aisafetyhot.com/en/items/dec3mcxsj22e834duy8i7j034"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-11-30T18:16:34.000Z",
     "timelineAt": "2026-12-01T09:43:16.448Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
-      "pending": 0,
-      "status": "complete"
+      "total": 38,
+      "translated": 37,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 46,
+      "translated": 46,
       "pending": 0,
       "status": "complete"
     }
