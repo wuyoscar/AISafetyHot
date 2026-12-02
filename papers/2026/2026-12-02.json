@@ -74,7 +74,7 @@
   {
     "arxivId": "2612.01881",
     "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
-    "titleZh": "EnterpriseSim：面向智能体可靠性的事务型 Gym 与基准",
+    "titleZh": "EnterpriseSim：面向 AI 智能体可靠性的事务型 Gym 与基准",
     "authors": [],
     "category": null,
     "selected": true,
