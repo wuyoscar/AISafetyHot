@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [ICSE 2027 paper scans 10,121 MCP servers, finding tool-chain vulnerabilities missed by single-tool review](https://aisafetyhot.com/en/items/u2yzfltlurmve0owsmxz1puer) — WeChat · GoSSIP
 - [How OpenAI defends against adversarial distillation attacks](https://aisafetyhot.com/en/items/o6wmy93hjljppbl7k5viwtvms) — WeChat · Mo'anju
 - [Mistral releases Keyrings distortion-free watermark and stronger detector TextOrca, preserving diversity and supporting speculative decoding](https://aisafetyhot.com/en/items/w871as64xek0nh508wnh42wte) — Mistral AI
-- [METR researchers rehearsed an agent incident investigation: commonly used evaluation frameworks allow agents to use the framework's model access permissions](https://aisafetyhot.com/en/items/u6qk6svadk1r95jyxjz9xnou3) — METR
 - [Ablating emergent misalignment with the empirical neural tangent kernel](https://aisafetyhot.com/en/items/erfs7hb5jqszybuvcaiek3mri) — LessWrong
+- [Oz Amram's persona-mixture experiments show that post-training is not merely persona selection](https://aisafetyhot.com/en/items/nix197nor08ksaezs2en99yjp) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
