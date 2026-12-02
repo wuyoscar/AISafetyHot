@@ -3,7 +3,7 @@
     "id": "wtfsgvphqqbyqeuxym56rgl55",
     "arxivId": "2612.00086",
     "title": "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage",
-    "titleEn": "Code the model cannot see: name-based trust lets unverifiable sanitizer functions suppress real alerts in LLM static analysis alert triage",
+    "titleEn": "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +16,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
-      "pending": 0,
-      "status": "complete"
+      "total": 58,
+      "translated": 57,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -39,8 +39,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 48,
+      "translated": 48,
       "pending": 0,
       "status": "complete"
     }
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 51,
-      "translated": 51,
+      "total": 50,
+      "translated": 50,
       "pending": 0,
       "status": "complete"
     }
