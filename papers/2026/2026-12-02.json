@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.00086",
+    "title": "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage",
+    "titleZh": "模型看不见的代码：基于名称的信任让不可验证的净化函数在 LLM 静态分析告警分诊中压制真实告警",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00086",
+      "aisafetyhot": "https://aisafetyhot.com/items/wtfsgvphqqbyqeuxym56rgl55"
+    },
+    "publishedAt": "2026-11-30T14:54:41.000Z",
+    "timelineAt": "2026-12-02T07:06:01.662Z",
+    "discoveredAt": "2026-12-02T07:06:01.662Z"
+  },
+  {
+    "arxivId": "2612.00105",
+    "title": "Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks",
+    "titleZh": "不可理解的思维链：密码学基础与智能体风险",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00105",
+      "aisafetyhot": "https://aisafetyhot.com/items/tzevrmmreb583p28kuvkizqxd"
+    },
+    "publishedAt": "2026-11-30T17:15:03.000Z",
+    "timelineAt": "2026-12-02T07:06:01.763Z",
+    "discoveredAt": "2026-12-02T07:06:01.763Z"
+  },
+  {
+    "arxivId": "2612.00864",
+    "title": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+    "titleZh": "被说服的智能体说服不了检查器：恶意请求者面前 LLM 智能体的经验证差分隐私配置",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00864",
+      "aisafetyhot": "https://aisafetyhot.com/items/ti2yclxt9vmcbyoefrhzn49h6"
+    },
+    "publishedAt": "2026-12-01T03:50:16.000Z",
+    "timelineAt": "2026-12-02T07:06:01.926Z",
+    "discoveredAt": "2026-12-02T07:06:01.926Z"
+  },
+  {
+    "arxivId": "2612.00549",
+    "title": "Recovering LoRA Adapter Weights from Log-Probabilities",
+    "titleZh": "从 log-probabilities 恢复 LoRA 适配器权重",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00549",
+      "aisafetyhot": "https://aisafetyhot.com/items/aend86n6pnlwh6831uh77w2db"
+    },
+    "publishedAt": "2026-11-30T23:32:28.000Z",
+    "timelineAt": "2026-12-02T07:06:02.382Z",
+    "discoveredAt": "2026-12-02T07:06:02.382Z"
+  },
+  {
+    "arxivId": "2612.01881",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "titleZh": "EnterpriseSim：面向智能体可靠性的事务型 Gym 与基准",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01881",
+      "aisafetyhot": "https://aisafetyhot.com/items/kp2khs0xziomd1rz3p5v3r4ni"
+    },
+    "publishedAt": "2026-12-01T14:19:13.000Z",
+    "timelineAt": "2026-12-02T07:06:03.136Z",
+    "discoveredAt": "2026-12-02T07:06:03.136Z"
+  }
+]
