@@ -1,0 +1,117 @@
+[
+  {
+    "id": "wtfsgvphqqbyqeuxym56rgl55",
+    "arxivId": "2612.00086",
+    "title": "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage",
+    "titleEn": "Code the model cannot see: name-based trust lets unverifiable sanitizer functions suppress real alerts in LLM static analysis alert triage",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00086",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/wtfsgvphqqbyqeuxym56rgl55"
+    },
+    "publishedAt": "2026-11-30T14:54:41.000Z",
+    "timelineAt": "2026-12-02T07:06:01.662Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "tzevrmmreb583p28kuvkizqxd",
+    "arxivId": "2612.00105",
+    "title": "Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks",
+    "titleEn": "Incomprehensible chain of thought: Cryptographic foundations and agent risks",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00105",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/tzevrmmreb583p28kuvkizqxd"
+    },
+    "publishedAt": "2026-11-30T17:15:03.000Z",
+    "timelineAt": "2026-12-02T07:06:01.763Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "ti2yclxt9vmcbyoefrhzn49h6",
+    "arxivId": "2612.00864",
+    "title": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+    "titleEn": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration for LLM Agents Facing Malicious Requesters",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00864",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ti2yclxt9vmcbyoefrhzn49h6"
+    },
+    "publishedAt": "2026-12-01T03:50:16.000Z",
+    "timelineAt": "2026-12-02T07:06:01.926Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "aend86n6pnlwh6831uh77w2db",
+    "arxivId": "2612.00549",
+    "title": "Recovering LoRA Adapter Weights from Log-Probabilities",
+    "titleEn": "Recovering LoRA adapter weights from log-probabilities",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00549",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/aend86n6pnlwh6831uh77w2db"
+    },
+    "publishedAt": "2026-11-30T23:32:28.000Z",
+    "timelineAt": "2026-12-02T07:06:02.382Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "kp2khs0xziomd1rz3p5v3r4ni",
+    "arxivId": "2612.01881",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "titleEn": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01881",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/kp2khs0xziomd1rz3p5v3r4ni"
+    },
+    "publishedAt": "2026-12-01T14:19:13.000Z",
+    "timelineAt": "2026-12-02T07:06:03.136Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 1,
+      "pending": 3,
+      "status": "partial"
+    }
+  }
+]
