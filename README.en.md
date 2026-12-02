@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [How OpenAI defends against adversarial distillation attacks](https://aisafetyhot.com/en/items/o6wmy93hjljppbl7k5viwtvms) — WeChat · Mo'anju
 - [Mistral releases Keyrings distortion-free watermark and stronger detector TextOrca, preserving diversity and supporting speculative decoding](https://aisafetyhot.com/en/items/w871as64xek0nh508wnh42wte) — Mistral AI
 - [METR researchers rehearsed an agent incident investigation: commonly used evaluation frameworks allow agents to use the framework's model access permissions](https://aisafetyhot.com/en/items/u6qk6svadk1r95jyxjz9xnou3) — METR
-- [UK AISI: how AI systems are becoming increasingly difficult to monitor](https://aisafetyhot.com/en/items/k54rsg09d0zjtndj74274u32u) — UK AI Security Institute
 - [OpenAI GPT-6.2 Astra passed in as little as about 5 hours a cyberattack test that the UK AISI took 5 months to design](https://aisafetyhot.com/en/items/wtn5t8l3ylkew97fxdzclhc9j) — AI Times (Korea)
+- [UK AISI: how AI systems are becoming increasingly difficult to monitor](https://aisafetyhot.com/en/items/k54rsg09d0zjtndj74274u32u) — UK AI Security Institute
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
