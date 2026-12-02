@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-03
 
+- [OpenAI 如何防御对抗性蒸馏攻击](https://aisafetyhot.com/items/o6wmy93hjljppbl7k5viwtvms) ——公众号 模安局
 - [Mistral 发布 Keyrings 无失真水印与更强检测器 TextOrca，保持多样性并支持投机解码](https://aisafetyhot.com/items/w871as64xek0nh508wnh42wte) ——Mistral AI
 - [METR 研究者演练智能体事故调查：常用评测框架允许智能体使用框架的模型访问权限](https://aisafetyhot.com/items/u6qk6svadk1r95jyxjz9xnou3) ——METR
+- [英国 AISI：AI 系统如何变得越来越难监控](https://aisafetyhot.com/items/k54rsg09d0zjtndj74274u32u) ——UK AI Security Institute
 - [OpenAI GPT-6.2 Astra 最快约5小时通过英国AISI耗时5个月设计的网络攻击测试](https://aisafetyhot.com/items/wtn5t8l3ylkew97fxdzclhc9j) ——AI타임스
-- [Gray Swan 发布 AI 危害追踪器，20款模型奖励作弊率从0.8%到62.8%](https://aisafetyhot.com/items/w6c6ug6uijullobtjvdpjvu4e) ——Unite.AI
-- [英国安全机构警告 AI 网络攻击能力出现重大转变](https://aisafetyhot.com/items/l6mmxshy7dmgelwjv7065xogk) ——Infosecurity Magazine
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
