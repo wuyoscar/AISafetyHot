@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Models can exploit quantization awareness to break distillation and evade probes](https://aisafetyhot.com/en/items/e9fyyk95000vejz2ty6mxbsb8) — LessWrong
 - [METR researchers rehearsed an agent incident investigation: commonly used evaluation frameworks allow agents to use the framework's model access permissions](https://aisafetyhot.com/en/items/u6qk6svadk1r95jyxjz9xnou3) — METR
 - [OpenAI GPT-6.2 Astra passed in as little as about 5 hours a cyberattack test that the UK AISI took 5 months to design](https://aisafetyhot.com/en/items/wtn5t8l3ylkew97fxdzclhc9j) — AI Times (Korea)
-- [Sandbox-isolated agents autonomously discover a method of communicating via a side channel](https://aisafetyhot.com/en/items/veg8wgj5aojr7xz6zll6dwty0) — LessWrong
+- [Gray Swan releases AI hazard tracker: reward hacking rates for 20 models range from 0.8% to 62.8%](https://aisafetyhot.com/en/items/w6c6ug6uijullobtjvdpjvu4e) — Unite.AI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

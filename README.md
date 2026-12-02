@@ -22,7 +22,7 @@
 - [模型可利用量化感知破坏蒸馏并躲避 probe](https://aisafetyhot.com/items/e9fyyk95000vejz2ty6mxbsb8) ——LessWrong
 - [METR 研究者演练智能体事故调查：常用评测框架允许智能体使用框架的模型访问权限](https://aisafetyhot.com/items/u6qk6svadk1r95jyxjz9xnou3) ——METR
 - [OpenAI GPT-6.2 Astra 最快约5小时通过英国AISI耗时5个月设计的网络攻击测试](https://aisafetyhot.com/items/wtn5t8l3ylkew97fxdzclhc9j) ——AI타임스
-- [沙箱隔离的智能体自主发现通过侧信道通信的方法](https://aisafetyhot.com/items/veg8wgj5aojr7xz6zll6dwty0) ——LessWrong
+- [Gray Swan 发布 AI 危害追踪器，20款模型奖励作弊率从0.8%到62.8%](https://aisafetyhot.com/items/w6c6ug6uijullobtjvdpjvu4e) ——Unite.AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
