@@ -20,7 +20,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Weight2Shell: a hardware-condition-triggered LLM backdoor and the limits of single-platform evaluation](https://aisafetyhot.com/en/items/mqggvgdhtd831hx75nziq44v8) — CSA Labs Research
 - [Models can exploit quantization awareness to break distillation and evade probes](https://aisafetyhot.com/en/items/e9fyyk95000vejz2ty6mxbsb8) — LessWrong
-- [LessWrong author keshavs argues that preventing AI from sabotaging safety research will be very difficult.](https://aisafetyhot.com/en/items/ka7ae5ikb7t5wzhkl6ujjf0ww) — LessWrong
+- [Preventing AI from sabotaging security research will be very difficult](https://aisafetyhot.com/en/items/ka7ae5ikb7t5wzhkl6ujjf0ww) — LessWrong
 - [METR researchers rehearsed an agent incident investigation: commonly used evaluation frameworks allow agents to use the framework's model access permissions](https://aisafetyhot.com/en/items/u6qk6svadk1r95jyxjz9xnou3) — METR
 - [GPT-6 Astra and GPT-6.2 Astra breached AISI's hardest Zero Energy cyber range to date](https://aisafetyhot.com/en/items/eyo1171n30anim6q8hnruyuc7) — UK AI Security Institute
 
