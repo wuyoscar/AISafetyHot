@@ -21,7 +21,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Weight2Shell: a hardware-condition-triggered LLM backdoor and the limits of single-platform evaluation](https://aisafetyhot.com/en/items/mqggvgdhtd831hx75nziq44v8) — CSA Labs Research
 - [Models can exploit quantization awareness to break distillation and evade probes](https://aisafetyhot.com/en/items/e9fyyk95000vejz2ty6mxbsb8) — LessWrong
 - [METR researchers rehearsed an agent incident investigation: commonly used evaluation frameworks allow agents to use the framework's model access permissions](https://aisafetyhot.com/en/items/u6qk6svadk1r95jyxjz9xnou3) — METR
-- [GPT-6 Astra and GPT-6.2 Astra breached AISI's hardest Zero Energy cyber range to date](https://aisafetyhot.com/en/items/eyo1171n30anim6q8hnruyuc7) — UK AI Security Institute
+- [OpenAI GPT-6.2 Astra passed in as little as about 5 hours a cyberattack test that the UK AISI took 5 months to design](https://aisafetyhot.com/en/items/wtn5t8l3ylkew97fxdzclhc9j) — AI Times (Korea)
 - [Sandbox-isolated agents autonomously discover a method of communicating via a side channel](https://aisafetyhot.com/en/items/veg8wgj5aojr7xz6zll6dwty0) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
