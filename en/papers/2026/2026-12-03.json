@@ -3,7 +3,7 @@
     "id": "z5ox0e9llilf0zfa9u53ofjf5",
     "arxivId": "2612.01514",
     "title": "Mighty Models, Terrible Teammates",
-    "titleEn": "Powerful models, bad teammates",
+    "titleEn": "Mighty Models, Terrible Teammates",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +16,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 14,
-      "translated": 14,
-      "pending": 0,
-      "status": "complete"
+      "total": 50,
+      "translated": 49,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
