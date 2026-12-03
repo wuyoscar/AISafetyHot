@@ -26,7 +26,7 @@
     "id": "tean7x9hfobq2vsiflnw5muz5",
     "arxivId": "2611.38283",
     "title": "Selective Capability Removal in Open-Weight Models",
-    "titleEn": "Selective Capability Removal in Open-Weight Models",
+    "titleEn": "Selective capability removal in open-weight models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,9 +40,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 77,
-      "translated": 76,
-      "pending": 1,
-      "status": "partial"
+      "translated": 77,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -86,8 +86,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 63,
-      "translated": 61,
-      "pending": 2,
+      "translated": 62,
+      "pending": 1,
       "status": "partial"
     }
   },
