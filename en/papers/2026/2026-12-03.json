@@ -26,7 +26,7 @@
     "id": "f72tdaqbklk90wfhjfngvjf34",
     "arxivId": "2612.02638",
     "title": "AI Agents Enable Mass Profiling",
-    "titleEn": "AI Agents Enable Mass Profiling",
+    "titleEn": "AI agents make large-scale personal profiling possible",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 46,
-      "translated": 22,
-      "pending": 24,
-      "status": "partial"
+      "total": 47,
+      "translated": 47,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {

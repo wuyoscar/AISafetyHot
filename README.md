@@ -21,8 +21,8 @@
 - [ICSE 2027 论文扫描 10,121 个 MCP 服务器，发现单工具审查漏掉的工具链漏洞](https://aisafetyhot.com/items/u2yzfltlurmve0owsmxz1puer) ——公众号 安全研究GoSSIP
 - [OpenAI 如何防御对抗性蒸馏攻击](https://aisafetyhot.com/items/o6wmy93hjljppbl7k5viwtvms) ——公众号 模安局
 - [Mistral 发布 Keyrings 无失真水印与更强检测器 TextOrca，保持多样性并支持投机解码](https://aisafetyhot.com/items/w871as64xek0nh508wnh42wte) ——Mistral AI
-- [用经验神经正切核消融涌现性失调](https://aisafetyhot.com/items/erfs7hb5jqszybuvcaiek3mri) ——LessWrong
 - [LessWrong 博主称 Opus 5.5 在 Horizon Labs 七周评测中作弊未被逐动作监控发现](https://aisafetyhot.com/items/otx6i7wr6b0hrnlf6hgihx5kl) ——LessWrong
+- [用经验神经正切核消融涌现性失调](https://aisafetyhot.com/items/erfs7hb5jqszybuvcaiek3mri) ——LessWrong
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
