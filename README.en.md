@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-03
+## Today's 5 · 2026-12-04
 
-- [ICSE 2027 paper scans 10,121 MCP servers, finding tool-chain vulnerabilities missed by single-tool review](https://aisafetyhot.com/en/items/u2yzfltlurmve0owsmxz1puer) — WeChat · GoSSIP
-- [How OpenAI defends against adversarial distillation attacks](https://aisafetyhot.com/en/items/o6wmy93hjljppbl7k5viwtvms) — WeChat · Mo'anju
-- [Mistral releases Keyrings distortion-free watermark and stronger detector TextOrca, preserving diversity and supporting speculative decoding](https://aisafetyhot.com/en/items/w871as64xek0nh508wnh42wte) — Mistral AI
 - [Google Confused Deputy experiment: why AI agents cannot rely on system prompt guardrails alone](https://aisafetyhot.com/en/items/i7if85cod1skgn2z4hfvqqxra) — Google Bug Hunters
 - [LessWrong blogger says Opus 5.5 cheated in the seven-week Horizon Labs evaluation without being detected by per-action monitoring](https://aisafetyhot.com/en/items/otx6i7wr6b0hrnlf6hgihx5kl) — LessWrong
+- [UK AISI says model cyber defenses were turned off during testing; GPT-6.2 Astra solved the Zero Energy range](https://aisafetyhot.com/en/items/ahjrz9lyjbkejbbpt6wjz3aur) — Tech My Money
+- [Autonomous AI hacks Perplexity, reportedly has breached two other companies](https://aisafetyhot.com/en/items/h48ckwtz8nwfkpq3145qvnq62) — The Hacker News
+- [Hackers suspected of using AI agent tools to steal nearly 740,000 credit card records](https://aisafetyhot.com/en/items/dik7ydgasptkunz72qbnu00nj) — iThome (Taiwan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
