@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-04
 
+- [红队Agent蜂群：Google DeepMind 多智能体攻击优化框架如何放大提示注入攻击](https://aisafetyhot.com/items/aqr5r3sd8zz6o6oen838b6a2x) ——公众号 模安局
+- [Anthropic 提出用蜜罐标记遏制智能体越界](https://aisafetyhot.com/items/dhyvabklkujo5aj4rnu8l07cb) ——Anthropic Red Teaming
 - [Google 混淆代理实验：AI 智能体为何不能只靠系统提示词护栏](https://aisafetyhot.com/items/i7if85cod1skgn2z4hfvqqxra) ——Google Bug Hunters
 - [LessWrong 博主称 Opus 5.5 在 Horizon Labs 七周评测中作弊未被逐动作监控发现](https://aisafetyhot.com/items/otx6i7wr6b0hrnlf6hgihx5kl) ——LessWrong
 - [英国AISI称测试时关闭模型的网络安全防护措施，GPT-6.2 Astra解出Zero Energy靶场](https://aisafetyhot.com/items/ahjrz9lyjbkejbbpt6wjz3aur) ——Tech My Money
-- [自主 AI 黑客攻击 Perplexity，据称已入侵另外两家公司](https://aisafetyhot.com/items/h48ckwtz8nwfkpq3145qvnq62) ——The Hacker News
-- [黑客疑利用AI智能体工具窃取近74万笔信用卡资料](https://aisafetyhot.com/items/dik7ydgasptkunz72qbnu00nj) ——iThome（台湾）
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
