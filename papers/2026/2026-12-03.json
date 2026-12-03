@@ -16,5 +16,77 @@
     "publishedAt": "2026-12-01T10:49:13.000Z",
     "timelineAt": "2026-12-02T17:08:46.572Z",
     "discoveredAt": "2026-12-02T17:08:46.572Z"
+  },
+  {
+    "arxivId": "2612.02638",
+    "title": "AI Agents Enable Mass Profiling",
+    "titleZh": "AI 智能体使大规模个人画像成为可能",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02638",
+      "aisafetyhot": "https://aisafetyhot.com/items/f72tdaqbklk90wfhjfngvjf34"
+    },
+    "publishedAt": "2026-12-01T19:18:08.000Z",
+    "timelineAt": "2026-12-03T05:32:16.745Z",
+    "discoveredAt": "2026-12-03T05:32:16.745Z"
+  },
+  {
+    "arxivId": "2612.04135",
+    "title": "Behavioral Hijacking of World Models",
+    "titleZh": "世界模型的行为劫持",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04135",
+      "aisafetyhot": "https://aisafetyhot.com/items/r46x0tvtq6m8dpvd6y2xb172t"
+    },
+    "publishedAt": "2026-12-02T16:41:37.000Z",
+    "timelineAt": "2026-12-03T05:32:16.415Z",
+    "discoveredAt": "2026-12-03T05:32:16.415Z"
+  },
+  {
+    "arxivId": "2612.03697",
+    "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+    "titleZh": "快而健忘：跨智能体 KV 复用破坏 LLM 安全审查的决策保真度",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.03697",
+      "aisafetyhot": "https://aisafetyhot.com/items/flgffb7xxyi8xiehy1ogmhqsl"
+    },
+    "publishedAt": "2026-12-02T12:04:10.000Z",
+    "timelineAt": "2026-12-03T05:32:16.187Z",
+    "discoveredAt": "2026-12-03T05:32:16.187Z"
+  },
+  {
+    "arxivId": "2612.03512",
+    "title": "The Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation",
+    "titleZh": "蒙太奇风险：探查文生视频生成中的涌现式语义危害",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.03512",
+      "aisafetyhot": "https://aisafetyhot.com/items/usgfxso0ypwi3gx6eqi8iwxls"
+    },
+    "publishedAt": "2026-12-02T09:47:49.000Z",
+    "timelineAt": "2026-12-03T05:32:15.379Z",
+    "discoveredAt": "2026-12-03T05:32:15.379Z"
   }
 ]
