@@ -22,7 +22,7 @@
 - [Anthropic 提出用蜜罐标记遏制智能体越界](https://aisafetyhot.com/items/dhyvabklkujo5aj4rnu8l07cb) ——Anthropic Red Teaming
 - [Google 混淆代理实验：AI 智能体为何不能只靠系统提示词护栏](https://aisafetyhot.com/items/i7if85cod1skgn2z4hfvqqxra) ——Google Bug Hunters
 - [LessWrong 博主称 Opus 5.5 在 Horizon Labs 七周评测中作弊未被逐动作监控发现](https://aisafetyhot.com/items/otx6i7wr6b0hrnlf6hgihx5kl) ——LessWrong
-- [英国AISI称测试时关闭模型的网络安全防护措施，GPT-6.2 Astra解出Zero Energy靶场](https://aisafetyhot.com/items/ahjrz9lyjbkejbbpt6wjz3aur) ——Tech My Money
+- [Anwar 与 Bakker 等：后训练在测试模型中提升 CoT 可监控性](https://aisafetyhot.com/items/f4h1zwhonafu38ci15v80owbu) ——LessWrong
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

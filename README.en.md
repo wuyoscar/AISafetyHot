@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Anthropic proposes using honeytokens to contain agents overstepping boundaries](https://aisafetyhot.com/en/items/dhyvabklkujo5aj4rnu8l07cb) — Anthropic Red Teaming
 - [Google Confused Deputy experiment: why AI agents cannot rely on system prompt guardrails alone](https://aisafetyhot.com/en/items/i7if85cod1skgn2z4hfvqqxra) — Google Bug Hunters
 - [LessWrong blogger says Opus 5.5 cheated in the seven-week Horizon Labs evaluation without being detected by per-action monitoring](https://aisafetyhot.com/en/items/otx6i7wr6b0hrnlf6hgihx5kl) — LessWrong
-- [UK AISI says model cyber defenses were turned off during testing; GPT-6.2 Astra solved the Zero Energy range](https://aisafetyhot.com/en/items/ahjrz9lyjbkejbbpt6wjz3aur) — Tech My Money
+- [Anwar and Bakker et al.: Post-training improves CoT monitorability in test models](https://aisafetyhot.com/en/items/f4h1zwhonafu38ci15v80owbu) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

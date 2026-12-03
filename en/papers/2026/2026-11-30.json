@@ -49,7 +49,7 @@
     "id": "wmobk48238nsr869pl7k4pgwx",
     "arxivId": "2611.35481",
     "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
-    "titleEn": "Who asked for my data? Revealing cross-app data exfiltration via mobile agents",
+    "titleEn": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,16 +63,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 66,
-      "translated": 66,
-      "pending": 0,
-      "status": "complete"
+      "translated": 65,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "iu3jivvftsrpgwlti6iswtahl",
     "arxivId": "2611.35190",
     "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
-    "titleEn": "Benign reinforcement learning can amplify latent backdoors",
+    "titleEn": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,10 +85,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 83,
-      "translated": 83,
-      "pending": 0,
-      "status": "complete"
+      "total": 82,
+      "translated": 81,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
