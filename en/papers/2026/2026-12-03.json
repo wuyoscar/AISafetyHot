@@ -72,7 +72,7 @@
     "id": "flgffb7xxyi8xiehy1ogmhqsl",
     "arxivId": "2612.03697",
     "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
-    "titleEn": "Fast but forgetful: cross-agent KV reuse undermines the decision fidelity of LLM safety review",
+    "titleEn": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,10 +85,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 6,
-      "translated": 6,
-      "pending": 0,
-      "status": "complete"
+      "total": 66,
+      "translated": 43,
+      "pending": 23,
+      "status": "partial"
     }
   },
   {
