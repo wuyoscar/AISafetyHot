@@ -26,7 +26,7 @@
     "id": "f72tdaqbklk90wfhjfngvjf34",
     "arxivId": "2612.02638",
     "title": "AI Agents Enable Mass Profiling",
-    "titleEn": "AI agents make large-scale personal profiling possible",
+    "titleEn": "AI Agents Enable Mass Profiling",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 12,
-      "translated": 12,
-      "pending": 0,
-      "status": "complete"
+      "total": 46,
+      "translated": 22,
+      "pending": 24,
+      "status": "partial"
     }
   },
   {
@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 15,
-      "translated": 15,
+      "total": 50,
+      "translated": 50,
       "pending": 0,
       "status": "complete"
     }
@@ -72,7 +72,7 @@
     "id": "flgffb7xxyi8xiehy1ogmhqsl",
     "arxivId": "2612.03697",
     "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
-    "titleEn": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+    "titleEn": "Fast but forgetful: cross-agent KV reuse undermines the decision fidelity of LLM safety review",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,17 +85,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 66,
-      "translated": 43,
-      "pending": 23,
-      "status": "partial"
+      "total": 67,
+      "translated": 67,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "usgfxso0ypwi3gx6eqi8iwxls",
     "arxivId": "2612.03512",
     "title": "The Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation",
-    "titleEn": "Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation",
+    "titleEn": "The Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 13,
-      "translated": 13,
-      "pending": 0,
-      "status": "complete"
+      "total": 69,
+      "translated": 68,
+      "pending": 1,
+      "status": "partial"
     }
   }
 ]
