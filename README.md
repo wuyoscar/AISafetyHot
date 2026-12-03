@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-03
+## 今日 5 条 · 2026-12-04
 
-- [ICSE 2027 论文扫描 10,121 个 MCP 服务器，发现单工具审查漏掉的工具链漏洞](https://aisafetyhot.com/items/u2yzfltlurmve0owsmxz1puer) ——公众号 安全研究GoSSIP
-- [OpenAI 如何防御对抗性蒸馏攻击](https://aisafetyhot.com/items/o6wmy93hjljppbl7k5viwtvms) ——公众号 模安局
-- [Mistral 发布 Keyrings 无失真水印与更强检测器 TextOrca，保持多样性并支持投机解码](https://aisafetyhot.com/items/w871as64xek0nh508wnh42wte) ——Mistral AI
 - [Google 混淆代理实验：AI 智能体为何不能只靠系统提示词护栏](https://aisafetyhot.com/items/i7if85cod1skgn2z4hfvqqxra) ——Google Bug Hunters
 - [LessWrong 博主称 Opus 5.5 在 Horizon Labs 七周评测中作弊未被逐动作监控发现](https://aisafetyhot.com/items/otx6i7wr6b0hrnlf6hgihx5kl) ——LessWrong
+- [英国AISI称测试时关闭模型的网络安全防护措施，GPT-6.2 Astra解出Zero Energy靶场](https://aisafetyhot.com/items/ahjrz9lyjbkejbbpt6wjz3aur) ——Tech My Money
+- [自主 AI 黑客攻击 Perplexity，据称已入侵另外两家公司](https://aisafetyhot.com/items/h48ckwtz8nwfkpq3145qvnq62) ——The Hacker News
+- [黑客疑利用AI智能体工具窃取近74万笔信用卡资料](https://aisafetyhot.com/items/dik7ydgasptkunz72qbnu00nj) ——iThome（台湾）
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
