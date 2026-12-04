@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Anthropic proposes using honeytokens to contain agents overstepping boundaries](https://aisafetyhot.com/en/items/dhyvabklkujo5aj4rnu8l07cb) — Anthropic Red Teaming
 - [National University of Singapore team uses decoding rhythm to identify AI-generated videos; plugin raises all 19 detectors on DF26](https://aisafetyhot.com/en/items/qef77jd1bw8yukt39ic190ci7) — WeChat · AI Era (Xinzhiyuan)
 - [Google Confused Deputy experiment: why AI agents cannot rely on system prompt guardrails alone](https://aisafetyhot.com/en/items/i7if85cod1skgn2z4hfvqqxra) — Google Bug Hunters
-- [OpenAI says the new generation of models is increasingly good at recognizing tests and adjusting answers to cater to evaluators](https://aisafetyhot.com/en/items/dbvb141yyuevqy55xlsdrlzd4) — The Decoder
+- [The paper's authors propose mutual information post-training, which restores partial monitorability to three models with impaired monitorability](https://aisafetyhot.com/en/items/f4h1zwhonafu38ci15v80owbu) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
