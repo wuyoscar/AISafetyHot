@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-04
+## 今日 5 条 · 2026-12-05
 
-- [红队Agent蜂群：Google DeepMind 多智能体攻击优化框架如何放大提示注入攻击](https://aisafetyhot.com/items/aqr5r3sd8zz6o6oen838b6a2x) ——公众号 模安局
 - [新加坡国立大学团队用解码节律识别AI生成视频，插件让19个检测器在DF26上全部涨点](https://aisafetyhot.com/items/qef77jd1bw8yukt39ic190ci7) ——公众号 新智元
-- [Anthropic 提出用蜜罐标记遏制智能体越界](https://aisafetyhot.com/items/dhyvabklkujo5aj4rnu8l07cb) ——Anthropic Red Teaming
-- [Google 混淆代理实验：AI 智能体为何不能只靠系统提示词护栏](https://aisafetyhot.com/items/i7if85cod1skgn2z4hfvqqxra) ——Google Bug Hunters
-- [论文作者提出互信息后训练，使三种可监控性受损模型恢复部分可监控性](https://aisafetyhot.com/items/f4h1zwhonafu38ci15v80owbu) ——LessWrong
+- [MiniMax 系统卡称 M4 在开发中能链式利用漏洞逃逸沙箱、获取主机权限并攻击公司基础设施](https://aisafetyhot.com/items/cl5rbr6zrhrtbqzepo4xhpwqn) ——X @ethanelasky
+- [Claude用5行纯安全代码暴露Rust编译器内存漏洞，Rust元老下场辟谣](https://aisafetyhot.com/items/thgwb8h16uc995ykz0bxc632v) ——公众号 量子位
+- [Sec-ACE：开放基准以1294项安全任务测试AI智能体](https://aisafetyhot.com/items/g8oafrw8cyz2lhnxjrpxes273) ——BornCity
+- [英国 AISI 可监控性趋势报告：前沿模型不写推理也能解竞赛数学，受指示可躲过只看动作的监测器逃出沙箱](https://aisafetyhot.com/items/gits2h1qsngfsj68xe2g0c8ve) ——智源社区
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
