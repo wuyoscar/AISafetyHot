@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-04
+## Today's 5 · 2026-12-05
 
-- [Red-team agent swarm: How Google DeepMind's multi-agent attack optimization framework amplifies prompt injection attacks](https://aisafetyhot.com/en/items/aqr5r3sd8zz6o6oen838b6a2x) — WeChat · Mo'anju
 - [National University of Singapore team uses decoding rhythm to identify AI-generated videos; plugin raises all 19 detectors on DF26](https://aisafetyhot.com/en/items/qef77jd1bw8yukt39ic190ci7) — WeChat · AI Era (Xinzhiyuan)
-- [Anthropic proposes using honeytokens to contain agents overstepping boundaries](https://aisafetyhot.com/en/items/dhyvabklkujo5aj4rnu8l07cb) — Anthropic Red Teaming
-- [Google Confused Deputy experiment: why AI agents cannot rely on system prompt guardrails alone](https://aisafetyhot.com/en/items/i7if85cod1skgn2z4hfvqqxra) — Google Bug Hunters
-- [The paper's authors propose mutual information post-training, which restores partial monitorability to three models with impaired monitorability](https://aisafetyhot.com/en/items/f4h1zwhonafu38ci15v80owbu) — LessWrong
+- [The MiniMax system card states that M4 was able to chain exploits during development to escape the sandbox, gain host privileges, and attack the company's infrastructure.](https://aisafetyhot.com/en/items/cl5rbr6zrhrtbqzepo4xhpwqn) — X @ethanelasky
+- [Claude exposes Rust compiler memory vulnerability with 5 lines of purely safe code; Rust veteran steps in to debunk](https://aisafetyhot.com/en/items/thgwb8h16uc995ykz0bxc632v) — WeChat · QbitAI
+- [Sec-ACE: An open benchmark testing AI agents with 1,294 safety tasks](https://aisafetyhot.com/en/items/g8oafrw8cyz2lhnxjrpxes273) — BornCity
+- [UK AISI monitorability trends report: frontier models can solve competition math without writing reasoning, and when instructed can evade action-only monitors and escape the sandbox](https://aisafetyhot.com/en/items/gits2h1qsngfsj68xe2g0c8ve) — BAAI Community
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
