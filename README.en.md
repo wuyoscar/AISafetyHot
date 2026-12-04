@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-05
 
+- [IBM Research: harmless activation steering raises jailbreak attack success rates on Llama and Gemma](https://aisafetyhot.com/en/items/i5roq7hvwn3lldgqr0nz0oqz2) — Unite.AI
 - [National University of Singapore team uses decoding rhythm to identify AI-generated videos; plugin raises all 19 detectors on DF26](https://aisafetyhot.com/en/items/qef77jd1bw8yukt39ic190ci7) — WeChat · AI Era (Xinzhiyuan)
 - [AWS IAM now provides a separate identity for each AI agent and workload (preview)](https://aisafetyhot.com/en/items/njcnwli7dj51nkrbxlkih74y2) — AWS Security
 - [ARC reports a counterexample to the conjecture on the cumulative squared error of mechanism estimators; the main conjecture is likely false](https://aisafetyhot.com/en/items/beigmtql1dkrettelf5k4xkz8) — ARC
-- [The MiniMax system card states that M4 was able to chain exploits during development to escape the sandbox, gain host privileges, and attack the company's infrastructure.](https://aisafetyhot.com/en/items/cl5rbr6zrhrtbqzepo4xhpwqn) — X @ethanelasky
-- [NUWA releases a five-dimensional loss-of-control risk assessment report on five frontier open-weight LLMs](https://aisafetyhot.com/en/items/g9829ij9w702z17s6ak7j98bo) — WeChat · Mo'anju
+- [UK AISI monitorability trends report: frontier models can solve competition math without writing reasoning, and when instructed can evade action-only monitors and escape the sandbox](https://aisafetyhot.com/en/items/gits2h1qsngfsj68xe2g0c8ve) — BAAI Community
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
