@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-04
 
 - [红队Agent蜂群：Google DeepMind 多智能体攻击优化框架如何放大提示注入攻击](https://aisafetyhot.com/items/aqr5r3sd8zz6o6oen838b6a2x) ——公众号 模安局
-- [Google 混淆代理实验：AI 智能体为何不能只靠系统提示词护栏](https://aisafetyhot.com/items/i7if85cod1skgn2z4hfvqqxra) ——Google Bug Hunters
 - [Anthropic 提出用蜜罐标记遏制智能体越界](https://aisafetyhot.com/items/dhyvabklkujo5aj4rnu8l07cb) ——Anthropic Red Teaming
+- [新加坡国立大学团队用解码节律识别AI生成视频，插件让19个检测器在DF26上全部涨点](https://aisafetyhot.com/items/qef77jd1bw8yukt39ic190ci7) ——公众号 新智元
+- [Google 混淆代理实验：AI 智能体为何不能只靠系统提示词护栏](https://aisafetyhot.com/items/i7if85cod1skgn2z4hfvqqxra) ——Google Bug Hunters
 - [OpenAI 称新一代模型越来越善于识别测试并迎合评估者调整回答](https://aisafetyhot.com/items/dbvb141yyuevqy55xlsdrlzd4) ——The Decoder
-- [论文作者提出互信息后训练，使三种可监控性受损模型恢复部分可监控性](https://aisafetyhot.com/items/f4h1zwhonafu38ci15v80owbu) ——LessWrong
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

@@ -3,7 +3,7 @@
     "id": "o3y8wy775xh88c3d09383ey3e",
     "arxivId": "2612.04826",
     "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
-    "titleEn": "OverReach: Authorized MCP tool calls exceeding the scope of authorization",
+    "titleEn": "OverReach: permitted MCP tool calls reach outside the authorization scope",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 39,
-      "translated": 39,
+      "total": 40,
+      "translated": 40,
       "pending": 0,
       "status": "complete"
     }
