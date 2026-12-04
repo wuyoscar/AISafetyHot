@@ -1,5 +1,74 @@
 [
   {
+    "id": "o3y8wy775xh88c3d09383ey3e",
+    "arxivId": "2612.04826",
+    "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+    "titleEn": "OverReach: Authorized MCP tool calls exceeding the scope of authorization",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04826",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/o3y8wy775xh88c3d09383ey3e"
+    },
+    "publishedAt": "2026-12-03T02:04:51.000Z",
+    "timelineAt": "2026-12-04T05:35:19.435Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 25,
+      "translated": 25,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "e5pyd4daz7oyvnsd5mpbmtn0h",
+    "arxivId": "2612.04546",
+    "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+    "titleEn": "Hyenas: Scalable Repository-Level Vulnerability Discovery with Collaborative Agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04546",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/e5pyd4daz7oyvnsd5mpbmtn0h"
+    },
+    "publishedAt": "2026-12-02T19:30:05.000Z",
+    "timelineAt": "2026-12-04T05:35:19.217Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "kfe5nl3d2b2j4ld2cl99w3i4d",
+    "arxivId": "2612.05484",
+    "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+    "titleEn": "Can LLM agents safely program models? Exploring autonomous safety control in weight space",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05484",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/kfe5nl3d2b2j4ld2cl99w3i4d"
+    },
+    "publishedAt": "2026-12-03T11:09:57.000Z",
+    "timelineAt": "2026-12-04T05:35:19.568Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 11,
+      "translated": 11,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
     "id": "lngvkk9auudjllbf0xzevudps",
     "arxivId": "2612.05654",
     "title": "TensorLean: Formal Verification of Production GPU Kernels",
@@ -16,8 +85,31 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 6,
-      "translated": 6,
+      "total": 39,
+      "translated": 39,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "fr3kuncfre5zs8njjh95x1rz9",
+    "arxivId": "2612.04866",
+    "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+    "titleEn": "When small tool-using agents flag corrupted results but still use them: the knowledge–action gap on table and SQL tools",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04866",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/fr3kuncfre5zs8njjh95x1rz9"
+    },
+    "publishedAt": "2026-12-03T02:53:56.000Z",
+    "timelineAt": "2026-12-04T05:35:19.176Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
       "pending": 0,
       "status": "complete"
     }
