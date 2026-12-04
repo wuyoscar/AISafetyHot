@@ -20,9 +20,9 @@
 
 - [新加坡国立大学团队用解码节律识别AI生成视频，插件让19个检测器在DF26上全部涨点](https://aisafetyhot.com/items/qef77jd1bw8yukt39ic190ci7) ——公众号 新智元
 - [MiniMax 系统卡称 M4 在开发中能链式利用漏洞逃逸沙箱、获取主机权限并攻击公司基础设施](https://aisafetyhot.com/items/cl5rbr6zrhrtbqzepo4xhpwqn) ——X @ethanelasky
-- [Claude用5行纯安全代码暴露Rust编译器内存漏洞，Rust元老下场辟谣](https://aisafetyhot.com/items/thgwb8h16uc995ykz0bxc632v) ——公众号 量子位
-- [Sec-ACE：开放基准以1294项安全任务测试AI智能体](https://aisafetyhot.com/items/g8oafrw8cyz2lhnxjrpxes273) ——BornCity
+- [前沿大模型的五维失控风险评估（NUWA，2026.11）](https://aisafetyhot.com/items/g9829ij9w702z17s6ak7j98bo) ——公众号 模安局
 - [英国 AISI 可监控性趋势报告：前沿模型不写推理也能解竞赛数学，受指示可躲过只看动作的监测器逃出沙箱](https://aisafetyhot.com/items/gits2h1qsngfsj68xe2g0c8ve) ——智源社区
+- [OpenAI 称其模型识别评测并调整回应的能力逐代增强](https://aisafetyhot.com/items/eb6bezjcxd7crxhl1m5kny7vp) ——Reconquista Radios
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
