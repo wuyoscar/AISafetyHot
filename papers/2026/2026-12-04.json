@@ -1,5 +1,59 @@
 [
   {
+    "arxivId": "2612.04826",
+    "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+    "titleZh": "OverReach：获准的 MCP 工具调用越过授权范围",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04826",
+      "aisafetyhot": "https://aisafetyhot.com/items/o3y8wy775xh88c3d09383ey3e"
+    },
+    "publishedAt": "2026-12-03T02:04:51.000Z",
+    "timelineAt": "2026-12-04T05:35:19.435Z",
+    "discoveredAt": "2026-12-04T05:35:19.435Z"
+  },
+  {
+    "arxivId": "2612.04546",
+    "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+    "titleZh": "Hyenas：基于协同智能体的可扩展仓库级漏洞发现",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04546",
+      "aisafetyhot": "https://aisafetyhot.com/items/e5pyd4daz7oyvnsd5mpbmtn0h"
+    },
+    "publishedAt": "2026-12-02T19:30:05.000Z",
+    "timelineAt": "2026-12-04T05:35:19.217Z",
+    "discoveredAt": "2026-12-04T05:35:19.217Z"
+  },
+  {
+    "arxivId": "2612.05484",
+    "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+    "titleZh": "LLM 智能体能对模型安全编程吗？探索权重空间中的自主安全控制",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05484",
+      "aisafetyhot": "https://aisafetyhot.com/items/kfe5nl3d2b2j4ld2cl99w3i4d"
+    },
+    "publishedAt": "2026-12-03T11:09:57.000Z",
+    "timelineAt": "2026-12-04T05:35:19.568Z",
+    "discoveredAt": "2026-12-04T05:35:19.568Z"
+  },
+  {
     "arxivId": "2612.05654",
     "title": "TensorLean: Formal Verification of Production GPU Kernels",
     "titleZh": "TensorLean：生产级 GPU 内核的形式验证",
@@ -16,5 +70,23 @@
     "publishedAt": "2026-12-03T13:13:12.000Z",
     "timelineAt": "2026-12-04T03:44:37.397Z",
     "discoveredAt": "2026-12-04T03:44:37.397Z"
+  },
+  {
+    "arxivId": "2612.04866",
+    "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+    "titleZh": "当使用工具的小型智能体标记出损坏结果却仍然使用它：表格与 SQL 工具上的知识—行动差距",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04866",
+      "aisafetyhot": "https://aisafetyhot.com/items/fr3kuncfre5zs8njjh95x1rz9"
+    },
+    "publishedAt": "2026-12-03T02:53:56.000Z",
+    "timelineAt": "2026-12-04T05:35:19.176Z",
+    "discoveredAt": "2026-12-04T05:35:19.176Z"
   }
 ]
