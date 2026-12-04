@@ -1,0 +1,20 @@
+[
+  {
+    "arxivId": "2612.05654",
+    "title": "TensorLean: Formal Verification of Production GPU Kernels",
+    "titleZh": "TensorLean：生产级 GPU 内核的形式验证",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05654",
+      "aisafetyhot": "https://aisafetyhot.com/items/lngvkk9auudjllbf0xzevudps"
+    },
+    "publishedAt": "2026-12-03T13:13:12.000Z",
+    "timelineAt": "2026-12-04T03:44:37.397Z",
+    "discoveredAt": "2026-12-04T03:44:37.397Z"
+  }
+]
