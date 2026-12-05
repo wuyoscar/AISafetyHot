@@ -21,8 +21,8 @@
 - [IBM Research：无害激活引导提高 Llama 与 Gemma 越狱攻击成功率](https://aisafetyhot.com/items/i5roq7hvwn3lldgqr0nz0oqz2) ——Unite.AI
 - [新加坡国立大学团队用解码节律识别AI生成视频，插件让19个检测器在DF26上全部涨点](https://aisafetyhot.com/items/qef77jd1bw8yukt39ic190ci7) ——公众号 新智元
 - [AWS IAM 现已为每个 AI 智能体和工作负载提供独立身份（预览版）](https://aisafetyhot.com/items/njcnwli7dj51nkrbxlkih74y2) ——AWS Security
+- [LessWrong作者称困惑度改进或使模型更难被思维链监控](https://aisafetyhot.com/items/uzehiq9zeahhqvsqpqaolssi1) ——LessWrong
 - [ARC 报告机制估计量累积平方误差猜想的反例，主猜想很可能不成立](https://aisafetyhot.com/items/beigmtql1dkrettelf5k4xkz8) ——ARC
-- [MiniMax 系统卡称 M4 在开发中能链式利用漏洞逃逸沙箱、获取主机权限并攻击公司基础设施](https://aisafetyhot.com/items/cl5rbr6zrhrtbqzepo4xhpwqn) ——X @ethanelasky
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
