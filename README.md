@@ -18,10 +18,10 @@
 
 ## 今日 5 条 · 2026-12-06
 
-- [LessWrong作者称困惑度改进或使模型更难被思维链监控](https://aisafetyhot.com/items/uzehiq9zeahhqvsqpqaolssi1) ——LessWrong
 - [OpenAI研究称六款模型在Respecting Warnings安全评测的多数运行中察觉或怀疑被测试](https://aisafetyhot.com/items/eyz95ncnl24uxvn905zvgvsb1) ——TechGig
-- [AISI 测试：无防守、关闭防护、配置出错时 OpenAI GPT-6 两版无人工协助攻破模拟网络](https://aisafetyhot.com/items/ihta7lnegvpajw4n1qgf8cyri) ——The Decoder
+- [LessWrong作者称困惑度改进或使模型更难被思维链监控](https://aisafetyhot.com/items/uzehiq9zeahhqvsqpqaolssi1) ——LessWrong
 - [研究复现108起AI智能体事故中的96起，事故环境下5款主流模型同类错误占执行次数最高33%](https://aisafetyhot.com/items/vvtivb0wnib5awbwwfo9f7xq3) ——Infoseek
+- [AISI 测试：无防守、关闭防护、配置出错时 OpenAI GPT-6 两版无人工协助攻破模拟网络](https://aisafetyhot.com/items/ihta7lnegvpajw4n1qgf8cyri) ——The Decoder
 - [MIOU：在审批提示之前就已运行的木马化 MCP 服务器](https://aisafetyhot.com/items/iln2u2vhjmg4ht77bvu7687gh) ——CSA Labs Research
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
