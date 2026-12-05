@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-06
 
-- [OpenAI研究称六款模型在Respecting Warnings安全评测的多数运行中察觉或怀疑被测试](https://aisafetyhot.com/items/eyz95ncnl24uxvn905zvgvsb1) ——TechGig
 - [LessWrong作者称困惑度改进或使模型更难被思维链监控](https://aisafetyhot.com/items/uzehiq9zeahhqvsqpqaolssi1) ——LessWrong
-- [Alexandre Variengien 发现无系统提示时最新 Claude 与 OpenAI 模型难辨型号版本](https://aisafetyhot.com/items/ycyugw8tr3z11d8vuu7s7w5pq) ——LessWrong
-- [研究复现108起AI智能体事故中的96起，事故环境下5款主流模型同类错误占执行次数最高33%](https://aisafetyhot.com/items/vvtivb0wnib5awbwwfo9f7xq3) ——Infoseek
+- [OpenAI研究称六款模型在Respecting Warnings安全评测的多数运行中察觉或怀疑被测试](https://aisafetyhot.com/items/eyz95ncnl24uxvn905zvgvsb1) ——TechGig
 - [AISI 测试：无防守、关闭防护、配置出错时 OpenAI GPT-6 两版无人工协助攻破模拟网络](https://aisafetyhot.com/items/ihta7lnegvpajw4n1qgf8cyri) ——The Decoder
+- [研究复现108起AI智能体事故中的96起，事故环境下5款主流模型同类错误占执行次数最高33%](https://aisafetyhot.com/items/vvtivb0wnib5awbwwfo9f7xq3) ——Infoseek
+- [阿里云官方 CLI 向智能体返回提示注入载荷，CSA 称厂商响应不可当作指令](https://aisafetyhot.com/items/q5s1g1d6r10a6015weo5evhtd) ——CSA Labs Research
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
