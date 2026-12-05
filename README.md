@@ -22,7 +22,7 @@
 - [新加坡国立大学团队用解码节律识别AI生成视频，插件让19个检测器在DF26上全部涨点](https://aisafetyhot.com/items/qef77jd1bw8yukt39ic190ci7) ——公众号 新智元
 - [AWS IAM 现已为每个 AI 智能体和工作负载提供独立身份（预览版）](https://aisafetyhot.com/items/njcnwli7dj51nkrbxlkih74y2) ——AWS Security
 - [ARC 报告机制估计量累积平方误差猜想的反例，主猜想很可能不成立](https://aisafetyhot.com/items/beigmtql1dkrettelf5k4xkz8) ——ARC
-- [英国 AISI 可监控性趋势报告：前沿模型不写推理也能解竞赛数学，受指示可躲过只看动作的监测器逃出沙箱](https://aisafetyhot.com/items/gits2h1qsngfsj68xe2g0c8ve) ——智源社区
+- [能识别风险，但依然闯祸！阿里巴巴联合南洋理工新基准揭露编码智能体安全鸿沟](https://aisafetyhot.com/items/fu9g9629a16rgpuz6z5jqlgds) ——公众号 为机器立心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
