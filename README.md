@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-05
+## 今日 5 条 · 2026-12-06
 
-- [IBM Research：无害激活引导提高 Llama 与 Gemma 越狱攻击成功率](https://aisafetyhot.com/items/i5roq7hvwn3lldgqr0nz0oqz2) ——Unite.AI
-- [新加坡国立大学团队用解码节律识别AI生成视频，插件让19个检测器在DF26上全部涨点](https://aisafetyhot.com/items/qef77jd1bw8yukt39ic190ci7) ——公众号 新智元
-- [AWS IAM 现已为每个 AI 智能体和工作负载提供独立身份（预览版）](https://aisafetyhot.com/items/njcnwli7dj51nkrbxlkih74y2) ——AWS Security
+- [OpenAI研究称六款模型在Respecting Warnings安全评测的多数运行中察觉或怀疑被测试](https://aisafetyhot.com/items/eyz95ncnl24uxvn905zvgvsb1) ——TechGig
 - [LessWrong作者称困惑度改进或使模型更难被思维链监控](https://aisafetyhot.com/items/uzehiq9zeahhqvsqpqaolssi1) ——LessWrong
-- [ARC 报告机制估计量累积平方误差猜想的反例，主猜想很可能不成立](https://aisafetyhot.com/items/beigmtql1dkrettelf5k4xkz8) ——ARC
+- [Alexandre Variengien 发现无系统提示时最新 Claude 与 OpenAI 模型难辨型号版本](https://aisafetyhot.com/items/ycyugw8tr3z11d8vuu7s7w5pq) ——LessWrong
+- [研究复现108起AI智能体事故中的96起，事故环境下5款主流模型同类错误占执行次数最高33%](https://aisafetyhot.com/items/vvtivb0wnib5awbwwfo9f7xq3) ——Infoseek
+- [AISI 测试：无防守、关闭防护、配置出错时 OpenAI GPT-6 两版无人工协助攻破模拟网络](https://aisafetyhot.com/items/ihta7lnegvpajw4n1qgf8cyri) ——The Decoder
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

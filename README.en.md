@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-05
+## Today's 5 · 2026-12-06
 
-- [IBM Research: harmless activation steering raises jailbreak attack success rates on Llama and Gemma](https://aisafetyhot.com/en/items/i5roq7hvwn3lldgqr0nz0oqz2) — Unite.AI
-- [National University of Singapore team uses decoding rhythm to identify AI-generated videos; plugin raises all 19 detectors on DF26](https://aisafetyhot.com/en/items/qef77jd1bw8yukt39ic190ci7) — WeChat · AI Era (Xinzhiyuan)
-- [AWS IAM now provides a separate identity for each AI agent and workload (preview)](https://aisafetyhot.com/en/items/njcnwli7dj51nkrbxlkih74y2) — AWS Security
+- [OpenAI research says six models noticed or suspected they were being tested in most runs of the Respecting Warnings safety evaluation](https://aisafetyhot.com/en/items/eyz95ncnl24uxvn905zvgvsb1) — TechGig
 - [LessWrong author says perplexity improvements may make models harder to monitor via chain of thought](https://aisafetyhot.com/en/items/uzehiq9zeahhqvsqpqaolssi1) — LessWrong
-- [ARC reports a counterexample to the conjecture on the cumulative squared error of mechanism estimators; the main conjecture is likely false](https://aisafetyhot.com/en/items/beigmtql1dkrettelf5k4xkz8) — ARC
+- [Alexandre Variengien found that without a system prompt, the latest Claude and OpenAI models have difficulty distinguishing model tier and version](https://aisafetyhot.com/en/items/ycyugw8tr3z11d8vuu7s7w5pq) — LessWrong
+- [The study reproduced 96 of 108 AI agent incidents; in the incident environments, the same type of error by 5 mainstream models accounted for up to 33% of executions](https://aisafetyhot.com/en/items/vvtivb0wnib5awbwwfo9f7xq3) — Infoseek
+- [AISI Test: With No Defenders, Protections Disabled and a Misconfiguration, Both Versions of OpenAI GPT-6 Breach a Simulated Network Without Human Assistance](https://aisafetyhot.com/en/items/ihta7lnegvpajw4n1qgf8cyri) — The Decoder
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
