@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [OpenAI research says six models noticed or suspected they were being tested in most runs of the Respecting Warnings safety evaluation](https://aisafetyhot.com/en/items/eyz95ncnl24uxvn905zvgvsb1) — TechGig
 - [AISI Test: With No Defenders, Protections Disabled and a Misconfiguration, Both Versions of OpenAI GPT-6 Breach a Simulated Network Without Human Assistance](https://aisafetyhot.com/en/items/ihta7lnegvpajw4n1qgf8cyri) — The Decoder
 - [The study reproduced 96 of 108 AI agent incidents; in the incident environments, the same type of error by 5 mainstream models accounted for up to 33% of executions](https://aisafetyhot.com/en/items/vvtivb0wnib5awbwwfo9f7xq3) — Infoseek
-- [Alibaba Cloud's official CLI returned a prompt injection payload to an agent; CSA says vendor responses cannot be treated as instructions](https://aisafetyhot.com/en/items/q5s1g1d6r10a6015weo5evhtd) — CSA Labs Research
+- [MIOU: trojanized MCP servers that run before the approval prompt](https://aisafetyhot.com/en/items/iln2u2vhjmg4ht77bvu7687gh) — CSA Labs Research
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
