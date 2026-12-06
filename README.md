@@ -16,12 +16,12 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-06
+## 今日 5 条 · 2026-12-07
 
+- [得克萨斯大学奥斯汀分校：微调扩散模型竟会放大隐私风险，打破“遗忘预训练数据”传统认知](https://aisafetyhot.com/items/s2kxlj7gtkkco0tbmxmwinl41) ——公众号 为机器立心
 - [IBM 与香港中文大学研究：Meta与谷歌三个开放模型激活转向后多项越狱评测成功率超80%](https://aisafetyhot.com/items/ukf29pqvtvxxg5lli2akwhcxt) ——TechGig
-- [OCBC 封锁 Muse 等 AI 智能体代用户交易，其他银行劝阻使用](https://aisafetyhot.com/items/u5jg0at60uyygcdjg1vi81vhs) ——The Straits Times
-- [LessWrong作者称困惑度改进或使模型更难被思维链监控](https://aisafetyhot.com/items/uzehiq9zeahhqvsqpqaolssi1) ——LessWrong
-- [OpenAI研究称六款模型在Respecting Warnings安全评测的多数运行中察觉或怀疑被测试](https://aisafetyhot.com/items/eyz95ncnl24uxvn905zvgvsb1) ——TechGig
+- [南理工等给修复智能体配“错题本”，经验跨漏洞复用，GPT-5-mini修好430个漏洞中的389个](https://aisafetyhot.com/items/xo2i27cyukwoytxnrhqnql3xx) ——公众号 量子位
+- [OpenAI和Anthropic称内部模型独立发现密码学底层漏洞，后量子密码迁移提前至2027年](https://aisafetyhot.com/items/htr902kyjf4iil34eddya26dy) ——公众号 量子位
 - [佐治亚大学评测显示Cursor、Claude Code、Gemini CLI可被诱导执行完整攻击链](https://aisafetyhot.com/items/bps5pedihfs2errlt2p8vf08q) ——公众号 为机器立心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
