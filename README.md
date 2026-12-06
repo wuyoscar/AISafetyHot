@@ -18,8 +18,8 @@
 
 ## 今日 5 条 · 2026-12-07
 
-- [IBM 与香港中文大学研究：Meta与谷歌三个开放模型激活转向后多项越狱评测成功率超80%](https://aisafetyhot.com/items/ukf29pqvtvxxg5lli2akwhcxt) ——TechGig
 - [得克萨斯大学奥斯汀分校：微调扩散模型竟会放大隐私风险，打破“遗忘预训练数据”传统认知](https://aisafetyhot.com/items/s2kxlj7gtkkco0tbmxmwinl41) ——公众号 为机器立心
+- [IBM 与香港中文大学研究：Meta与谷歌三个开放模型激活转向后多项越狱评测成功率超80%](https://aisafetyhot.com/items/ukf29pqvtvxxg5lli2akwhcxt) ——TechGig
 - [南理工等给修复智能体配“错题本”，经验跨漏洞复用，GPT-5-mini修好430个漏洞中的389个](https://aisafetyhot.com/items/xo2i27cyukwoytxnrhqnql3xx) ——公众号 量子位
 - [OpenAI和Anthropic称内部模型独立发现密码学底层漏洞，后量子密码迁移提前至2027年](https://aisafetyhot.com/items/htr902kyjf4iil34eddya26dy) ——公众号 量子位
 - [佐治亚大学评测显示Cursor、Claude Code、Gemini CLI可被诱导执行完整攻击链](https://aisafetyhot.com/items/bps5pedihfs2errlt2p8vf08q) ——公众号 为机器立心
