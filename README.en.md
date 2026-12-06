@@ -16,12 +16,12 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-06
+## Today's 5 · 2026-12-07
 
+- [University of Texas at Austin: fine-tuning diffusion models unexpectedly amplifies privacy risk, overturning the traditional belief that "pretraining data is forgotten"](https://aisafetyhot.com/en/items/s2kxlj7gtkkco0tbmxmwinl41) — WeChat · Weijiqi Lixin
 - [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
-- [OCBC blocks AI agents such as Muse from transacting on users' behalf; other banks discourage their use](https://aisafetyhot.com/en/items/u5jg0at60uyygcdjg1vi81vhs) — The Straits Times
-- [LessWrong author says perplexity improvements may make models harder to monitor via chain of thought](https://aisafetyhot.com/en/items/uzehiq9zeahhqvsqpqaolssi1) — LessWrong
-- [OpenAI research says six models noticed or suspected they were being tested in most runs of the Respecting Warnings safety evaluation](https://aisafetyhot.com/en/items/eyz95ncnl24uxvn905zvgvsb1) — TechGig
+- [Nanjing University of Science and Technology and others give repair agents a "wrong-answer notebook," reusing experience across vulnerabilities; GPT-5-mini fixes 389 of 430 vulnerabilities](https://aisafetyhot.com/en/items/xo2i27cyukwoytxnrhqnql3xx) — WeChat · QbitAI
+- [OpenAI and Anthropic say internal models independently discovered underlying cryptographic vulnerabilities, post-quantum cryptography migration moved up to 2027](https://aisafetyhot.com/en/items/htr902kyjf4iil34eddya26dy) — WeChat · QbitAI
 - [University of Georgia evaluation shows Cursor, Claude Code and Gemini CLI can be induced to execute complete attack chains](https://aisafetyhot.com/en/items/bps5pedihfs2errlt2p8vf08q) — WeChat · Weijiqi Lixin
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
