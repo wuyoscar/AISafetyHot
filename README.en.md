@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [University of Texas at Austin: fine-tuning diffusion models unexpectedly amplifies privacy risk, overturning the traditional belief that "pretraining data is forgotten"](https://aisafetyhot.com/en/items/s2kxlj7gtkkco0tbmxmwinl41) — WeChat · Weijiqi Lixin
 - [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
-- [Nanjing University of Science and Technology and others give repair agents a "wrong-answer notebook," reusing experience across vulnerabilities; GPT-5-mini fixes 389 of 430 vulnerabilities](https://aisafetyhot.com/en/items/xo2i27cyukwoytxnrhqnql3xx) — WeChat · QbitAI
-- [OpenAI and Anthropic say internal models independently discovered underlying cryptographic vulnerabilities, post-quantum cryptography migration moved up to 2027](https://aisafetyhot.com/en/items/htr902kyjf4iil34eddya26dy) — WeChat · QbitAI
 - [University of Georgia evaluation shows Cursor, Claude Code and Gemini CLI can be induced to execute complete attack chains](https://aisafetyhot.com/en/items/bps5pedihfs2errlt2p8vf08q) — WeChat · Weijiqi Lixin
+- [Jonathan Ouyang says Mythos 5.1's protein folding performance relies on memory, not reasoning](https://aisafetyhot.com/en/items/bqye6zu3j3btctavktwcxogk9) — LessWrong
+- [AWS MadPot telemetry: exploitation attempts against known vulnerabilities in AI software increased by about 800% from Q1 to Q3 2026](https://aisafetyhot.com/en/items/uwil8sc0ay0b6qu3b606l2cf4) — CSA Labs Research
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
