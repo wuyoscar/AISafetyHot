@@ -1,8 +1,44 @@
 [
   {
+    "arxivId": "2612.07857",
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "titleZh": "学习行为即环境权限：约束自进化 LLM 智能体中的跨上下文披露漂移",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07857",
+      "aisafetyhot": "https://aisafetyhot.com/items/j9zbrnok2ag9vmkxba3kajg1v"
+    },
+    "publishedAt": "2026-12-04T17:36:43.000Z",
+    "timelineAt": "2026-12-07T05:30:27.648Z",
+    "discoveredAt": "2026-12-07T05:30:27.648Z"
+  },
+  {
+    "arxivId": "2612.06370",
+    "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+    "titleZh": "WiREBench：评估 AI 智能体在真实世界中逆向工程黑盒应用的能力",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06370",
+      "aisafetyhot": "https://aisafetyhot.com/items/s32mqhrz30oxq6a2n2p7pmnam"
+    },
+    "publishedAt": "2026-12-02T21:55:34.000Z",
+    "timelineAt": "2026-12-07T05:30:27.822Z",
+    "discoveredAt": "2026-12-07T05:30:27.822Z"
+  },
+  {
     "arxivId": "2612.06374",
     "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
-    "titleZh": "守住这个秘密：保密指令如何重塑上下文中的秘密泄露",
+    "titleZh": "保守这个秘密：保密指令如何重塑上下文中的秘密泄露",
     "authors": [],
     "category": null,
     "selected": true,
@@ -16,5 +52,41 @@
     "publishedAt": "2026-12-03T06:39:00.000Z",
     "timelineAt": "2026-12-07T05:33:14.121Z",
     "discoveredAt": "2026-12-07T05:33:14.121Z"
+  },
+  {
+    "arxivId": "2612.06851",
+    "title": "Asynchronous Agentic Poisoning",
+    "titleZh": "异步智能体投毒",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06851",
+      "aisafetyhot": "https://aisafetyhot.com/items/x8tk4poyr3hd664go6mtxe508"
+    },
+    "publishedAt": "2026-12-04T04:29:26.000Z",
+    "timelineAt": "2026-12-07T05:33:13.871Z",
+    "discoveredAt": "2026-12-07T05:33:13.871Z"
+  },
+  {
+    "arxivId": "2612.06673",
+    "title": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
+    "titleZh": "我该现在还是稍后为你解除审查？Abliteration 与量化的故事",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06673",
+      "aisafetyhot": "https://aisafetyhot.com/items/cysze2p0onj72cjvp93oie2t3"
+    },
+    "publishedAt": "2026-12-04T00:55:47.000Z",
+    "timelineAt": "2026-12-07T05:33:14.223Z",
+    "discoveredAt": "2026-12-07T05:33:14.223Z"
   }
 ]
