@@ -20,9 +20,9 @@
 
 - [USENIX Security 2025｜PoisonedRAG：首次揭示检索增强生成系统的知识腐败攻击](https://aisafetyhot.com/items/n88x7ivtfvyd7ejom6500p4cy) ——公众号 为机器立心
 - [IBM 与香港中文大学研究：Meta与谷歌三个开放模型激活转向后多项越狱评测成功率超80%](https://aisafetyhot.com/items/ukf29pqvtvxxg5lli2akwhcxt) ——TechGig
-- [Anthropic与OpenAI：未发布模型发现部分现行密码学弱点](https://aisafetyhot.com/items/g7hl49op6zq6snqdup3moj6ni) ——iThome（台湾）
+- [Anthropic 测试用数字绊线拦截逃逸沙箱的 AI 智能体](https://aisafetyhot.com/items/qztx9k05iurmnktkdg3chagvi) ——Help Net Security AI
 - [佐治亚大学评测显示Cursor、Claude Code、Gemini CLI可被诱导执行完整攻击链](https://aisafetyhot.com/items/bps5pedihfs2errlt2p8vf08q) ——公众号 为机器立心
-- [Jonathan Ouyang称Mythos 5.1蛋白质折叠表现靠记忆非推理](https://aisafetyhot.com/items/bqye6zu3j3btctavktwcxogk9) ——LessWrong
+- [Anthropic与OpenAI：未发布模型发现部分现行密码学弱点](https://aisafetyhot.com/items/g7hl49op6zq6snqdup3moj6ni) ——iThome（台湾）
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
