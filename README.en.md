@@ -18,8 +18,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-07
 
-- [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
 - [University of Texas at Austin: fine-tuning diffusion models unexpectedly amplifies privacy risk, overturning the traditional belief that "pretraining data is forgotten"](https://aisafetyhot.com/en/items/s2kxlj7gtkkco0tbmxmwinl41) — WeChat · Weijiqi Lixin
+- [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
 - [University of Georgia evaluation shows Cursor, Claude Code and Gemini CLI can be induced to execute complete attack chains](https://aisafetyhot.com/en/items/bps5pedihfs2errlt2p8vf08q) — WeChat · Weijiqi Lixin
 - [Jonathan Ouyang says Mythos 5.1's protein folding performance relies on memory, not reasoning](https://aisafetyhot.com/en/items/bqye6zu3j3btctavktwcxogk9) — LessWrong
 - [AWS MadPot telemetry: exploitation attempts against known vulnerabilities in AI software increased by about 800% from Q1 to Q3 2026](https://aisafetyhot.com/en/items/uwil8sc0ay0b6qu3b606l2cf4) — CSA Labs Research
