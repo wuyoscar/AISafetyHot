@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-07
 
+- [USENIX Security 2025｜PoisonedRAG：首次揭示检索增强生成系统的知识腐败攻击](https://aisafetyhot.com/items/n88x7ivtfvyd7ejom6500p4cy) ——公众号 为机器立心
 - [IBM 与香港中文大学研究：Meta与谷歌三个开放模型激活转向后多项越狱评测成功率超80%](https://aisafetyhot.com/items/ukf29pqvtvxxg5lli2akwhcxt) ——TechGig
+- [反击智能体入侵！ArtexPot蜜罐反制工具利用ARTEX设计弱点，反向入侵攻击者环境](https://aisafetyhot.com/items/g65s79jh2lqmbwtbfws8pvenq) ——iThome（台湾）
 - [Anthropic与OpenAI：未发布模型发现部分现行密码学弱点](https://aisafetyhot.com/items/g7hl49op6zq6snqdup3moj6ni) ——iThome（台湾）
 - [佐治亚大学评测显示Cursor、Claude Code、Gemini CLI可被诱导执行完整攻击链](https://aisafetyhot.com/items/bps5pedihfs2errlt2p8vf08q) ——公众号 为机器立心
-- [Jonathan Ouyang称Mythos 5.1蛋白质折叠表现靠记忆非推理](https://aisafetyhot.com/items/bqye6zu3j3btctavktwcxogk9) ——LessWrong
-- [AWS MadPot 遥测：针对 AI 软件已知漏洞的利用尝试 2026 年一季度至三季度增约 800%](https://aisafetyhot.com/items/uwil8sc0ay0b6qu3b606l2cf4) ——CSA Labs Research
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
