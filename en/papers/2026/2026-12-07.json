@@ -26,7 +26,7 @@
     "id": "s32mqhrz30oxq6a2n2p7pmnam",
     "arxivId": "2612.06370",
     "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
-    "titleEn": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+    "titleEn": "WiREBench: Evaluating AI agents' ability to reverse engineer black-box applications in the real world",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,16 +40,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 61,
-      "translated": 60,
-      "pending": 1,
-      "status": "partial"
+      "translated": 61,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "vpvmh9191dq8ygez4c12amrr6",
     "arxivId": "2612.06374",
     "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
-    "titleEn": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
+    "titleEn": "Keep this secret: how confidentiality instructions reshape secret leakage in context",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,17 +62,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 63,
-      "translated": 62,
-      "pending": 1,
-      "status": "partial"
+      "total": 64,
+      "translated": 64,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "x8tk4poyr3hd664go6mtxe508",
     "arxivId": "2612.06851",
     "title": "Asynchronous Agentic Poisoning",
-    "titleEn": "Asynchronous Agentic Poisoning",
+    "titleEn": "Asynchronous agent poisoning",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 93,
-      "translated": 92,
-      "pending": 1,
-      "status": "partial"
+      "translated": 93,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 89,
-      "translated": 89,
+      "total": 87,
+      "translated": 87,
       "pending": 0,
       "status": "complete"
     }
