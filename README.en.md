@@ -20,8 +20,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [University of Florida study: harmful requests written into agent plans can bypass chat refusals](https://aisafetyhot.com/en/items/csph8icu2a09rw41aemjigmb9) — Help Net Security AI
 - [National University of Singapore reveals a privacy vulnerability in LLM collaborative reasoning, the first prompt inversion attack to break through strong nonlinear barriers](https://aisafetyhot.com/en/items/nvg1mv8bcqekguye9i87gkvz2) — WeChat · Weijiqi Lixin
-- [USENIX Security 2025: National University of Singapore proposes provably robust multi-bit watermarking for AI text](https://aisafetyhot.com/en/items/r3epg1ydv1c3x1uq1vf05ebxb) — WeChat · Weijiqi Lixin
 - [UK AISI two-year research review: experiments show AI persuasion and privacy inference capabilities exceed humans, and many models may not necessarily acknowledge that they are AI](https://aisafetyhot.com/en/items/veooi1mk6r5kyuxosfb5dquy9) — UK AI Security Institute
+- [OpenAI and Anthropic find weaknesses in internet cryptography](https://aisafetyhot.com/en/items/kx4heqozcn75gbz6qpzc6is67) — Infosecurity Magazine
 - [FBI Warns AI Agents Are Accelerating Cyberattacks, Calls on Enterprises to Adopt Automated Defense Mechanisms](https://aisafetyhot.com/en/items/e1wk16aghau7y29irfhph7vyo) — iThome (Taiwan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
