@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-08
 
-- [University of Florida study: harmful requests written into agent plans can bypass chat refusals](https://aisafetyhot.com/en/items/csph8icu2a09rw41aemjigmb9) — Help Net Security AI
 - [National University of Singapore reveals a privacy vulnerability in LLM collaborative reasoning, the first prompt inversion attack to break through strong nonlinear barriers](https://aisafetyhot.com/en/items/nvg1mv8bcqekguye9i87gkvz2) — WeChat · Weijiqi Lixin
 - [Aansh Samyani says open-sourcing the code and reproducing OpenAI's beneficial traits RL improves GPT-OSS-20B alignment evaluation](https://aisafetyhot.com/en/items/k6z5pmvz087tnz1mlz74zqox7) — LessWrong
 - [UK AISI two-year research review: experiments show AI persuasion and privacy inference capabilities exceed humans, and many models may not necessarily acknowledge that they are AI](https://aisafetyhot.com/en/items/veooi1mk6r5kyuxosfb5dquy9) — UK AI Security Institute
 - [OpenAI and Anthropic say testing of unreleased models found some weaknesses in internet encryption, not an immediate threat](https://aisafetyhot.com/en/items/kx4heqozcn75gbz6qpzc6is67) — Infosecurity Magazine
+- [MiniMax M4 delays open weights due to cybersecurity risk: which claims have been verified](https://aisafetyhot.com/en/items/jce36kzkqpr4qyfpity9ifqk7) — explainx.ai
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
