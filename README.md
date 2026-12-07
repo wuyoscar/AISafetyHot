@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-07
+## 今日 5 条 · 2026-12-08
 
-- [USENIX Security 2025｜PoisonedRAG：首次揭示检索增强生成系统的知识腐败攻击](https://aisafetyhot.com/items/n88x7ivtfvyd7ejom6500p4cy) ——公众号 为机器立心
-- [IBM 与香港中文大学研究：Meta与谷歌三个开放模型激活转向后多项越狱评测成功率超80%](https://aisafetyhot.com/items/ukf29pqvtvxxg5lli2akwhcxt) ——TechGig
-- [Anthropic 测试用数字绊线拦截逃逸沙箱的 AI 智能体](https://aisafetyhot.com/items/qztx9k05iurmnktkdg3chagvi) ——Help Net Security AI
-- [Anthropic与OpenAI：未发布模型发现部分现行密码学弱点](https://aisafetyhot.com/items/g7hl49op6zq6snqdup3moj6ni) ——iThome（台湾）
-- [佐治亚大学评测显示Cursor、Claude Code、Gemini CLI可被诱导执行完整攻击链](https://aisafetyhot.com/items/bps5pedihfs2errlt2p8vf08q) ——公众号 为机器立心
+- [新加坡国立大学揭示大模型协同推理隐私漏洞，首个提示词反演攻击突破强非线性壁垒](https://aisafetyhot.com/items/nvg1mv8bcqekguye9i87gkvz2) ——公众号 为机器立心
+- [佛罗里达大学研究：有害请求写进智能体计划可绕过聊天拒答](https://aisafetyhot.com/items/csph8icu2a09rw41aemjigmb9) ——Help Net Security AI
+- [USENIX Security 2025：新加坡国立大学提出可证明鲁棒的AI文本多位水印](https://aisafetyhot.com/items/r3epg1ydv1c3x1uq1vf05ebxb) ——公众号 为机器立心
+- [宾夕法尼亚州立大学提出首个可证明鲁棒的少样本分类防御方法 FCert，抵御数据投毒攻击](https://aisafetyhot.com/items/z4wudqrb2h4jglk9vb0bhcisy) ——公众号 为机器立心
+- [FBI示警AI智能体加速网络攻击，呼吁企业采用自动化防御机制](https://aisafetyhot.com/items/e1wk16aghau7y29irfhph7vyo) ——iThome（台湾）
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

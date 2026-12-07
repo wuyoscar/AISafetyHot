@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-07
+## Today's 5 · 2026-12-08
 
-- [USENIX Security 2025 \| PoisonedRAG: first to reveal knowledge corruption attacks on retrieval-augmented generation systems](https://aisafetyhot.com/en/items/n88x7ivtfvyd7ejom6500p4cy) — WeChat · Weijiqi Lixin
-- [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
-- [Anthropic tests using digital tripwires to intercept AI agents escaping the sandbox](https://aisafetyhot.com/en/items/qztx9k05iurmnktkdg3chagvi) — Help Net Security AI
-- [Anthropic and OpenAI: unreleased models found weaknesses in some current cryptography](https://aisafetyhot.com/en/items/g7hl49op6zq6snqdup3moj6ni) — iThome (Taiwan)
-- [University of Georgia evaluation shows Cursor, Claude Code and Gemini CLI can be induced to execute complete attack chains](https://aisafetyhot.com/en/items/bps5pedihfs2errlt2p8vf08q) — WeChat · Weijiqi Lixin
+- [National University of Singapore reveals a privacy vulnerability in LLM collaborative reasoning, the first prompt inversion attack to break through strong nonlinear barriers](https://aisafetyhot.com/en/items/nvg1mv8bcqekguye9i87gkvz2) — WeChat · Weijiqi Lixin
+- [University of Florida study: harmful requests written into agent plans can bypass chat refusals](https://aisafetyhot.com/en/items/csph8icu2a09rw41aemjigmb9) — Help Net Security AI
+- [USENIX Security 2025: National University of Singapore proposes provably robust multi-bit watermarking for AI text](https://aisafetyhot.com/en/items/r3epg1ydv1c3x1uq1vf05ebxb) — WeChat · Weijiqi Lixin
+- [Pennsylvania State University proposes FCert, the first provably robust defense method for few-shot classification, defending against data poisoning attacks](https://aisafetyhot.com/en/items/z4wudqrb2h4jglk9vb0bhcisy) — WeChat · Weijiqi Lixin
+- [FBI Warns AI Agents Are Accelerating Cyberattacks, Calls on Enterprises to Adopt Automated Defense Mechanisms](https://aisafetyhot.com/en/items/e1wk16aghau7y29irfhph7vyo) — iThome (Taiwan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
