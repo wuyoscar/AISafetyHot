@@ -20,7 +20,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [USENIX Security 2025 \| PoisonedRAG: first to reveal knowledge corruption attacks on retrieval-augmented generation systems](https://aisafetyhot.com/en/items/n88x7ivtfvyd7ejom6500p4cy) — WeChat · Weijiqi Lixin
 - [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
-- [Striking back at agent intrusions! The ArtexPot honeypot countermeasure tool exploits ARTEX design weaknesses to intrude in reverse into the attacker's environment](https://aisafetyhot.com/en/items/g65s79jh2lqmbwtbfws8pvenq) — iThome (Taiwan)
+- [NebuSec open-sources the honeypot ArtexPot, claiming that in tests it exploited ARTEX design weaknesses to hack back into AI agent environments](https://aisafetyhot.com/en/items/g65s79jh2lqmbwtbfws8pvenq) — iThome (Taiwan)
 - [Anthropic and OpenAI: unreleased models found weaknesses in some current cryptography](https://aisafetyhot.com/en/items/g7hl49op6zq6snqdup3moj6ni) — iThome (Taiwan)
 - [University of Georgia evaluation shows Cursor, Claude Code and Gemini CLI can be induced to execute complete attack chains](https://aisafetyhot.com/en/items/bps5pedihfs2errlt2p8vf08q) — WeChat · Weijiqi Lixin
 
