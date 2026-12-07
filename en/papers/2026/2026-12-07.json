@@ -1,9 +1,55 @@
 [
   {
+    "id": "j9zbrnok2ag9vmkxba3kajg1v",
+    "arxivId": "2612.07857",
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "titleEn": "Learning behavior is environmental permission: constraining cross-context disclosure drift in self-evolving LLM agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07857",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/j9zbrnok2ag9vmkxba3kajg1v"
+    },
+    "publishedAt": "2026-12-04T17:36:43.000Z",
+    "timelineAt": "2026-12-07T05:30:27.648Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 27,
+      "translated": 27,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "s32mqhrz30oxq6a2n2p7pmnam",
+    "arxivId": "2612.06370",
+    "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+    "titleEn": "WiREBench: Evaluating AI agents' ability to reverse engineer black-box applications in the real world",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06370",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/s32mqhrz30oxq6a2n2p7pmnam"
+    },
+    "publishedAt": "2026-12-02T21:55:34.000Z",
+    "timelineAt": "2026-12-07T05:30:27.822Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 13,
+      "translated": 13,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
     "id": "vpvmh9191dq8ygez4c12amrr6",
     "arxivId": "2612.06374",
     "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
-    "titleEn": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
+    "titleEn": "Keep this secret: how confidentiality instructions reshape secret leakage in context",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +62,56 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 0,
-      "pending": 4,
-      "status": "original"
+      "total": 11,
+      "translated": 11,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "x8tk4poyr3hd664go6mtxe508",
+    "arxivId": "2612.06851",
+    "title": "Asynchronous Agentic Poisoning",
+    "titleEn": "Asynchronous Agentic Poisoning",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06851",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/x8tk4poyr3hd664go6mtxe508"
+    },
+    "publishedAt": "2026-12-04T04:29:26.000Z",
+    "timelineAt": "2026-12-07T05:33:13.871Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 19,
+      "translated": 18,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "cysze2p0onj72cjvp93oie2t3",
+    "arxivId": "2612.06673",
+    "title": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
+    "titleEn": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06673",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/cysze2p0onj72cjvp93oie2t3"
+    },
+    "publishedAt": "2026-12-04T00:55:47.000Z",
+    "timelineAt": "2026-12-07T05:33:14.223Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 25,
+      "translated": 24,
+      "pending": 1,
+      "status": "partial"
     }
   }
 ]
