@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-07
 
 - [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
+- [Anthropic and OpenAI: unreleased models found weaknesses in some current cryptography](https://aisafetyhot.com/en/items/g7hl49op6zq6snqdup3moj6ni) — iThome (Taiwan)
 - [University of Georgia evaluation shows Cursor, Claude Code and Gemini CLI can be induced to execute complete attack chains](https://aisafetyhot.com/en/items/bps5pedihfs2errlt2p8vf08q) — WeChat · Weijiqi Lixin
 - [Jonathan Ouyang says Mythos 5.1's protein folding performance relies on memory, not reasoning](https://aisafetyhot.com/en/items/bqye6zu3j3btctavktwcxogk9) — LessWrong
 - [AWS MadPot telemetry: exploitation attempts against known vulnerabilities in AI software increased by about 800% from Q1 to Q3 2026](https://aisafetyhot.com/en/items/uwil8sc0ay0b6qu3b606l2cf4) — CSA Labs Research
-- [FBI warns hackers are using AI to launch automated cyberattacks worldwide](https://aisafetyhot.com/en/items/l8p09cqag45ldp62d2j27ule7) — International Business Times, Singapore Edition
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
