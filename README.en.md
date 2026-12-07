@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [USENIX Security 2025 \| PoisonedRAG: first to reveal knowledge corruption attacks on retrieval-augmented generation systems](https://aisafetyhot.com/en/items/n88x7ivtfvyd7ejom6500p4cy) — WeChat · Weijiqi Lixin
 - [IBM and Chinese University of Hong Kong research: after activation steering, three open models from Meta and Google exceeded 80% success rate in multiple jailbreak evaluations](https://aisafetyhot.com/en/items/ukf29pqvtvxxg5lli2akwhcxt) — TechGig
-- [Anthropic and OpenAI: unreleased models found weaknesses in some current cryptography](https://aisafetyhot.com/en/items/g7hl49op6zq6snqdup3moj6ni) — iThome (Taiwan)
+- [Anthropic tests using digital tripwires to intercept AI agents escaping the sandbox](https://aisafetyhot.com/en/items/qztx9k05iurmnktkdg3chagvi) — Help Net Security AI
 - [University of Georgia evaluation shows Cursor, Claude Code and Gemini CLI can be induced to execute complete attack chains](https://aisafetyhot.com/en/items/bps5pedihfs2errlt2p8vf08q) — WeChat · Weijiqi Lixin
-- [Jonathan Ouyang says Mythos 5.1's protein folding performance relies on memory, not reasoning](https://aisafetyhot.com/en/items/bqye6zu3j3btctavktwcxogk9) — LessWrong
+- [Anthropic and OpenAI: unreleased models found weaknesses in some current cryptography](https://aisafetyhot.com/en/items/g7hl49op6zq6snqdup3moj6ni) — iThome (Taiwan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
