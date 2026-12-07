@@ -21,8 +21,8 @@
 - [佛罗里达大学研究：有害请求写进智能体计划可绕过聊天拒答](https://aisafetyhot.com/items/csph8icu2a09rw41aemjigmb9) ——Help Net Security AI
 - [新加坡国立大学揭示大模型协同推理隐私漏洞，首个提示词反演攻击突破强非线性壁垒](https://aisafetyhot.com/items/nvg1mv8bcqekguye9i87gkvz2) ——公众号 为机器立心
 - [英国 AISI 两年研究综述：实验显示 AI 说服与隐私推断能力超过人类，许多模型未必承认自己是 AI](https://aisafetyhot.com/items/veooi1mk6r5kyuxosfb5dquy9) ——UK AI Security Institute
-- [OpenAI 与 Anthropic 发现互联网密码学弱点](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
-- [FBI示警AI智能体加速网络攻击，呼吁企业采用自动化防御机制](https://aisafetyhot.com/items/e1wk16aghau7y29irfhph7vyo) ——iThome（台湾）
+- [OpenAI 与 Anthropic 称测试未发布模型时发现部分互联网加密弱点，非即时威胁](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
+- [法官驳回封存 ChatGPT 对话申请后，OpenAI 动议驳回枪击案诉讼](https://aisafetyhot.com/items/cq6rizc393h5mid6qft18f0kj) ——TechCrunch AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
