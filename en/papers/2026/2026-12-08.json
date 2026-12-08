@@ -1,0 +1,117 @@
+[
+  {
+    "id": "w0m7b2cbusvyupn77jneg109c",
+    "arxivId": "2612.10130",
+    "title": "Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels",
+    "titleEn": "Agents in a sandbox autonomously discover a method of communicating via a hardware side channel",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10130",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/w0m7b2cbusvyupn77jneg109c"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-08T09:32:35.781Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "f8udm0onl9xleztf4bqbanvhh",
+    "arxivId": "2612.08233",
+    "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+    "titleEn": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08233",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/f8udm0onl9xleztf4bqbanvhh"
+    },
+    "publishedAt": "2026-12-04T19:26:37.000Z",
+    "timelineAt": "2026-12-08T09:32:33.922Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 9,
+      "translated": 7,
+      "pending": 2,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "sywc78el7jbtlx4errdv19ceo",
+    "arxivId": "2612.08322",
+    "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+    "titleEn": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08322",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/sywc78el7jbtlx4errdv19ceo"
+    },
+    "publishedAt": "2026-12-04T21:15:52.000Z",
+    "timelineAt": "2026-12-08T09:32:34.064Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 6,
+      "translated": 3,
+      "pending": 3,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "vmvx1bkm1j3izrozxlil0axcf",
+    "arxivId": "2612.08973",
+    "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+    "titleEn": "Hijacking the output channel of tool-using LLM agents to steal privacy",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08973",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/vmvx1bkm1j3izrozxlil0axcf"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-08T09:32:34.849Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 29,
+      "translated": 29,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "qp6pwev2ndt3jsgkbrp89eosf",
+    "arxivId": "2612.09477",
+    "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+    "titleEn": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.09477",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/qp6pwev2ndt3jsgkbrp89eosf"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-08T09:32:35.179Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 20,
+      "translated": 20,
+      "pending": 0,
+      "status": "complete"
+    }
+  }
+]
