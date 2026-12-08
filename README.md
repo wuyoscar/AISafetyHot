@@ -18,10 +18,10 @@
 
 ## 今日 5 条 · 2026-12-08
 
-- [新加坡国立大学揭示大模型协同推理隐私漏洞，首个提示词反演攻击突破强非线性壁垒](https://aisafetyhot.com/items/nvg1mv8bcqekguye9i87gkvz2) ——公众号 为机器立心
 - [英国 AISI 两年研究综述：实验显示 AI 说服与隐私推断能力超过人类，许多模型未必承认自己是 AI](https://aisafetyhot.com/items/veooi1mk6r5kyuxosfb5dquy9) ——UK AI Security Institute
 - [OpenAI 与 Anthropic 称测试未发布模型时发现部分互联网加密弱点，非即时威胁](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
 - [MiniMax 称 M4 因自报网络安全风险推迟开放权重，待安全评估完成，风险未获外部验证](https://aisafetyhot.com/items/jce36kzkqpr4qyfpity9ifqk7) ——explainx.ai
+- [OpenAI 寻求驳回校园枪击案诉讼，法官拒绝封存 ChatGPT 记录但保留有限删节](https://aisafetyhot.com/items/cq6rizc393h5mid6qft18f0kj) ——TechCrunch AI
 - [FBI 警告 AI 攻击框架 Artex 快于人工响应，建议核心遏制动作自动执行](https://aisafetyhot.com/items/um3914otao27fq9h2w2k3csa5) ——Dark Reading
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
