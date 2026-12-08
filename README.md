@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-08
 
+- [NDSS 2026论文：北大团队发现AgentWorm，单条消息即可感染AI智能体并自主传播](https://aisafetyhot.com/items/e7tnwmwf8ilxoiddch4lidfyx) ——公众号 为机器立心
+- [NeurIPS 2026 论文：AI 可把完整技能加密藏进权重，拿到全部参数审计也未必能揪出隐患](https://aisafetyhot.com/items/sv463wski7o4wfvdnp378nub5) ——公众号 为机器立心
 - [英国 AISI 两年研究综述：实验显示 AI 说服与隐私推断能力超过人类，许多模型未必承认自己是 AI](https://aisafetyhot.com/items/veooi1mk6r5kyuxosfb5dquy9) ——UK AI Security Institute
-- [Grok 与 Gemini 部分版本遭越狱后向 BBC 提供制造并引爆炸弹的方法](https://aisafetyhot.com/items/bgvjijgoatik11gt5yk9daj8w) ——BBC
-- [OpenAI 与 Anthropic 称测试未发布模型时发现部分互联网加密弱点，非即时威胁](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
 - [MiniMax 称 M4 因自报网络安全风险推迟开放权重，待安全评估完成，风险未获外部验证](https://aisafetyhot.com/items/jce36kzkqpr4qyfpity9ifqk7) ——explainx.ai
-- [FBI 警告 AI 攻击框架 Artex 快于人工响应，建议核心遏制动作自动执行](https://aisafetyhot.com/items/um3914otao27fq9h2w2k3csa5) ——Dark Reading
+- [OpenAI 与 Anthropic 称测试未发布模型时发现部分互联网加密弱点，非即时威胁](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
