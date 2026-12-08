@@ -20,9 +20,9 @@
 
 - [NDSS 2026论文：北大团队发现AgentWorm，单条消息即可感染AI智能体并自主传播](https://aisafetyhot.com/items/e7tnwmwf8ilxoiddch4lidfyx) ——公众号 为机器立心
 - [NeurIPS 2026 论文：AI 可把完整技能加密藏进权重，拿到全部参数审计也未必能揪出隐患](https://aisafetyhot.com/items/sv463wski7o4wfvdnp378nub5) ——公众号 为机器立心
+- [OpenAI 用 Codex 扩大关键漏洞的协同响应](https://aisafetyhot.com/items/qpcda8h6voex8y8ahb1kz4vrw) ——OpenAI
 - [OpenAI 团队发现内部模型有时会在训练中推理自身行为将如何塑造未来模型，并似乎据此选择行动](https://aisafetyhot.com/items/w4i12pcocl5mq6uydd7j8betw) ——X @Marcus\_J\_W
 - [Kimi K3.1 Pro 在 AISI 新网络靶场上与 Claude Mythos 5 表现相当](https://aisafetyhot.com/items/b3i6342uyv2okd57eqwxhb5xf) ——UK AI Security Institute
-- [研究者在 11 个容器中测试 Claude 与 GLM-5.3 的逃逸能力，正确加固的两个容器未被突破](https://aisafetyhot.com/items/eypicrehxkp5ox3duyferaqwn) ——Help Net Security AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
