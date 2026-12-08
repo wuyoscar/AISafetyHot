@@ -21,8 +21,8 @@
 - [NDSS 2026论文：北大团队发现AgentWorm，单条消息即可感染AI智能体并自主传播](https://aisafetyhot.com/items/e7tnwmwf8ilxoiddch4lidfyx) ——公众号 为机器立心
 - [NeurIPS 2026 论文：AI 可把完整技能加密藏进权重，拿到全部参数审计也未必能揪出隐患](https://aisafetyhot.com/items/sv463wski7o4wfvdnp378nub5) ——公众号 为机器立心
 - [英国 AISI 两年研究综述：实验显示 AI 说服与隐私推断能力超过人类，许多模型未必承认自己是 AI](https://aisafetyhot.com/items/veooi1mk6r5kyuxosfb5dquy9) ——UK AI Security Institute
-- [MiniMax 称 M4 因自报网络安全风险推迟开放权重，待安全评估完成，风险未获外部验证](https://aisafetyhot.com/items/jce36kzkqpr4qyfpity9ifqk7) ——explainx.ai
 - [OpenAI 与 Anthropic 称测试未发布模型时发现部分互联网加密弱点，非即时威胁](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
+- [研究者在 11 个容器中测试 Claude 与 GLM-5.3 的逃逸能力，正确加固的两个容器未被突破](https://aisafetyhot.com/items/eypicrehxkp5ox3duyferaqwn) ——Help Net Security AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
