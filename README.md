@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-08
+## 今日 5 条 · 2026-12-09
 
 - [NDSS 2026论文：北大团队发现AgentWorm，单条消息即可感染AI智能体并自主传播](https://aisafetyhot.com/items/e7tnwmwf8ilxoiddch4lidfyx) ——公众号 为机器立心
 - [NeurIPS 2026 论文：AI 可把完整技能加密藏进权重，拿到全部参数审计也未必能揪出隐患](https://aisafetyhot.com/items/sv463wski7o4wfvdnp378nub5) ——公众号 为机器立心
-- [英国 AISI 两年研究综述：实验显示 AI 说服与隐私推断能力超过人类，许多模型未必承认自己是 AI](https://aisafetyhot.com/items/veooi1mk6r5kyuxosfb5dquy9) ——UK AI Security Institute
-- [OpenAI 与 Anthropic 称测试未发布模型时发现部分互联网加密弱点，非即时威胁](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
+- [当AI智能体学会“延迟搞破坏”：北航提出CODEL共进化防御，专治隐蔽间接提示注入](https://aisafetyhot.com/items/qkpyhy9xvthnjm06rwav7eq7k) ——公众号 为机器立心
 - [研究者在 11 个容器中测试 Claude 与 GLM-5.3 的逃逸能力，正确加固的两个容器未被突破](https://aisafetyhot.com/items/eypicrehxkp5ox3duyferaqwn) ——Help Net Security AI
+- [Obot 修复 anonymous 用户名绕过 MCP 授权漏洞](https://aisafetyhot.com/items/n5s3xqtgezmitt7cvpv59pw0u) ——先知社区
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
