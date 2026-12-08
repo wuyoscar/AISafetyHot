@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [NDSS 2026 paper: Peking University team discovers AgentWorm, a single message can infect AI agents and spread autonomously](https://aisafetyhot.com/en/items/e7tnwmwf8ilxoiddch4lidfyx) — WeChat · Weijiqi Lixin
 - [NeurIPS 2026 paper: AI can encrypt and hide a complete skill in weights; even with all parameters for auditing, hidden risks may not be uncovered](https://aisafetyhot.com/en/items/sv463wski7o4wfvdnp378nub5) — WeChat · Weijiqi Lixin
-- [When AI agents learn to "cause damage with a delay": Beihang proposes CODEL co-evolution defense, targeting covert indirect prompt injection](https://aisafetyhot.com/en/items/qkpyhy9xvthnjm06rwav7eq7k) — WeChat · Weijiqi Lixin
+- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on AISI's new cyber range](https://aisafetyhot.com/en/items/b3i6342uyv2okd57eqwxhb5xf) — UK AI Security Institute
 - [Researchers tested the escape capabilities of Claude and GLM-5.3 in 11 containers; the two correctly hardened containers were not breached](https://aisafetyhot.com/en/items/eypicrehxkp5ox3duyferaqwn) — Help Net Security AI
-- [Obot fixes anonymous username MCP authorization bypass vulnerability](https://aisafetyhot.com/en/items/n5s3xqtgezmitt7cvpv59pw0u) — Xianzhi Community (Aliyun)
+- [mobile-mcp SSE mode exposes the network without authentication via --port; the default stdio is unaffected; fixed in 0.0.51](https://aisafetyhot.com/en/items/ylkjpfr6d89kebokmkbaspf0k) — GitHub Security Advisories
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
