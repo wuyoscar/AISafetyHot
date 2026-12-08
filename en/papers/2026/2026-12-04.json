@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 72,
-      "translated": 72,
+      "total": 73,
+      "translated": 73,
       "pending": 0,
       "status": "complete"
     }
@@ -39,8 +39,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 51,
-      "translated": 51,
+      "total": 52,
+      "translated": 52,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "kfe5nl3d2b2j4ld2cl99w3i4d",
     "arxivId": "2612.05484",
     "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
-    "titleEn": "Can LLM agents safely program models? Exploring autonomous safety control in weight space",
+    "titleEn": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,10 +62,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 78,
-      "translated": 78,
-      "pending": 0,
-      "status": "complete"
+      "total": 82,
+      "translated": 81,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 55,
-      "translated": 55,
+      "total": 53,
+      "translated": 53,
       "pending": 0,
       "status": "complete"
     }
