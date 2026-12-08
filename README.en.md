@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-08
+## Today's 5 · 2026-12-09
 
 - [NDSS 2026 paper: Peking University team discovers AgentWorm, a single message can infect AI agents and spread autonomously](https://aisafetyhot.com/en/items/e7tnwmwf8ilxoiddch4lidfyx) — WeChat · Weijiqi Lixin
 - [NeurIPS 2026 paper: AI can encrypt and hide a complete skill in weights; even with all parameters for auditing, hidden risks may not be uncovered](https://aisafetyhot.com/en/items/sv463wski7o4wfvdnp378nub5) — WeChat · Weijiqi Lixin
-- [UK AISI two-year research review: experiments show AI persuasion and privacy inference capabilities exceed humans, and many models may not necessarily acknowledge that they are AI](https://aisafetyhot.com/en/items/veooi1mk6r5kyuxosfb5dquy9) — UK AI Security Institute
-- [OpenAI and Anthropic say testing of unreleased models found some weaknesses in internet encryption, not an immediate threat](https://aisafetyhot.com/en/items/kx4heqozcn75gbz6qpzc6is67) — Infosecurity Magazine
+- [When AI agents learn to "cause damage with a delay": Beihang proposes CODEL co-evolution defense, targeting covert indirect prompt injection](https://aisafetyhot.com/en/items/qkpyhy9xvthnjm06rwav7eq7k) — WeChat · Weijiqi Lixin
 - [Researchers tested the escape capabilities of Claude and GLM-5.3 in 11 containers; the two correctly hardened containers were not breached](https://aisafetyhot.com/en/items/eypicrehxkp5ox3duyferaqwn) — Help Net Security AI
+- [Obot fixes anonymous username MCP authorization bypass vulnerability](https://aisafetyhot.com/en/items/n5s3xqtgezmitt7cvpv59pw0u) — Xianzhi Community (Aliyun)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
