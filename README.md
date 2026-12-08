@@ -21,8 +21,8 @@
 - [新加坡国立大学揭示大模型协同推理隐私漏洞，首个提示词反演攻击突破强非线性壁垒](https://aisafetyhot.com/items/nvg1mv8bcqekguye9i87gkvz2) ——公众号 为机器立心
 - [Aansh Samyani 称开源代码并复现 OpenAI 有益特质 RL，GPT-OSS-20B 对齐评测提升](https://aisafetyhot.com/items/k6z5pmvz087tnz1mlz74zqox7) ——LessWrong
 - [英国 AISI 两年研究综述：实验显示 AI 说服与隐私推断能力超过人类，许多模型未必承认自己是 AI](https://aisafetyhot.com/items/veooi1mk6r5kyuxosfb5dquy9) ——UK AI Security Institute
-- [MiniMax M4 因网络安全风险推迟开放权重：哪些说法已获验证](https://aisafetyhot.com/items/jce36kzkqpr4qyfpity9ifqk7) ——explainx.ai
 - [OpenAI 与 Anthropic 称测试未发布模型时发现部分互联网加密弱点，非即时威胁](https://aisafetyhot.com/items/kx4heqozcn75gbz6qpzc6is67) ——Infosecurity Magazine
+- [MiniMax 称 M4 因自报网络安全风险推迟开放权重，待安全评估完成，风险未获外部验证](https://aisafetyhot.com/items/jce36kzkqpr4qyfpity9ifqk7) ——explainx.ai
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
