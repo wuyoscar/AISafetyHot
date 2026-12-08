@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 71,
-      "translated": 71,
+      "total": 72,
+      "translated": 72,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "vpvmh9191dq8ygez4c12amrr6",
     "arxivId": "2612.06374",
     "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
-    "titleEn": "Keep this secret: how confidentiality instructions reshape secret leakage in context",
+    "titleEn": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,16 +63,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 64,
-      "translated": 64,
-      "pending": 0,
-      "status": "complete"
+      "translated": 63,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "x8tk4poyr3hd664go6mtxe508",
     "arxivId": "2612.06851",
     "title": "Asynchronous Agentic Poisoning",
-    "titleEn": "Asynchronous agent poisoning",
+    "titleEn": "Asynchronous Agentic Poisoning",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 93,
-      "translated": 93,
-      "pending": 0,
-      "status": "complete"
+      "translated": 92,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
