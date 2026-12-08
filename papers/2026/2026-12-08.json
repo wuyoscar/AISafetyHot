@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.10130",
+    "title": "Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels",
+    "titleZh": "沙箱中的智能体自主发现通过硬件侧信道通信的方法",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10130",
+      "aisafetyhot": "https://aisafetyhot.com/items/w0m7b2cbusvyupn77jneg109c"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-08T09:32:35.781Z",
+    "discoveredAt": "2026-12-08T09:32:35.781Z"
+  },
+  {
+    "arxivId": "2612.08233",
+    "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+    "titleZh": "通过序列分解攻击越狱机器人编码智能体",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08233",
+      "aisafetyhot": "https://aisafetyhot.com/items/f8udm0onl9xleztf4bqbanvhh"
+    },
+    "publishedAt": "2026-12-04T19:26:37.000Z",
+    "timelineAt": "2026-12-08T09:32:33.922Z",
+    "discoveredAt": "2026-12-08T09:32:33.922Z"
+  },
+  {
+    "arxivId": "2612.08322",
+    "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+    "titleZh": "基准评测前沿 LLM 的探索作弊倾向",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08322",
+      "aisafetyhot": "https://aisafetyhot.com/items/sywc78el7jbtlx4errdv19ceo"
+    },
+    "publishedAt": "2026-12-04T21:15:52.000Z",
+    "timelineAt": "2026-12-08T09:32:34.064Z",
+    "discoveredAt": "2026-12-08T09:32:34.064Z"
+  },
+  {
+    "arxivId": "2612.08973",
+    "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+    "titleZh": "劫持使用工具的 LLM 智能体输出信道以窃取隐私",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08973",
+      "aisafetyhot": "https://aisafetyhot.com/items/vmvx1bkm1j3izrozxlil0axcf"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-08T09:32:34.849Z",
+    "discoveredAt": "2026-12-08T09:32:34.849Z"
+  },
+  {
+    "arxivId": "2612.09477",
+    "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+    "titleZh": "RudderBench：基准测试 LLM 智能体自主任务执行中的失控",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.09477",
+      "aisafetyhot": "https://aisafetyhot.com/items/qp6pwev2ndt3jsgkbrp89eosf"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-08T09:32:35.179Z",
+    "discoveredAt": "2026-12-08T09:32:35.179Z"
+  }
+]
