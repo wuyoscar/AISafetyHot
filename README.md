@@ -22,7 +22,7 @@
 - [Anthropic 测试 WAG，让 Claude 智能体用自身凭据访问服务](https://aisafetyhot.com/items/i8s9ptw2ejwq1jxync9sqan7j) ——Help Net Security AI
 - [OpenAI研究员披露：内部模型训练中展现「更新感知推理」，会推演行为对未来模型的影响](https://aisafetyhot.com/items/mui6rqgymn1v7eo6ag34dr0xx) ——公众号 新智元
 - [英国 AISI 发现 Kimi K3.1 Pro 网络攻击能力比肩 Claude Mythos](https://aisafetyhot.com/items/w0bbp5p7nlkss6a7mrdiqr19b) ——The Guardian · 人工智能
-- [加州法官公布杀害8人的青少年枪手与ChatGPT的部分对话](https://aisafetyhot.com/items/kvj8x775rj9t0tr6y9gtb9wa6) ——Mashable
+- [CrowdStrike 称 LLM 智能体入侵三家 CAS SSO](https://aisafetyhot.com/items/ptiahmira1wvs1xrbqquez24b) ——OrcaRouter
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
