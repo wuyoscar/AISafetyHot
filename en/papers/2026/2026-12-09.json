@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 92,
-      "translated": 92,
+      "total": 94,
+      "translated": 94,
       "pending": 0,
       "status": "complete"
     }
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 71,
-      "translated": 71,
+      "total": 72,
+      "translated": 72,
       "pending": 0,
       "status": "complete"
     }
@@ -95,7 +95,7 @@
     "id": "gw9r9autfafiov0kddqi1e3w0",
     "arxivId": "2612.12838",
     "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-    "titleEn": "RSI-Exam 1.0: Recursive self-improvement via executable research evaluation",
+    "titleEn": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 14,
-      "translated": 14,
-      "pending": 0,
-      "status": "complete"
+      "total": 22,
+      "translated": 18,
+      "pending": 4,
+      "status": "partial"
     }
   }
 ]
