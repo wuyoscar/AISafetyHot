@@ -16,5 +16,23 @@
     "publishedAt": "2026-12-08T09:56:35.000Z",
     "timelineAt": "2026-12-09T04:57:38.297Z",
     "discoveredAt": "2026-12-09T04:57:38.297Z"
+  },
+  {
+    "arxivId": "2612.13308",
+    "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+    "titleZh": "KeyholeBench：用最小权限降低评测感知",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13308",
+      "aisafetyhot": "https://aisafetyhot.com/items/vgca25iiwonour1jl0w388sak"
+    },
+    "publishedAt": "2026-12-08T14:52:43.000Z",
+    "timelineAt": "2026-12-09T05:32:24.374Z",
+    "discoveredAt": "2026-12-09T05:32:24.374Z"
   }
 ]
