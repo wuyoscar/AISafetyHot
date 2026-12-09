@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-09
+## Today's 5 · 2026-12-10
 
-- [NDSS 2026 paper: Peking University team discovers AgentWorm, a single message can infect AI agents and spread autonomously](https://aisafetyhot.com/en/items/e7tnwmwf8ilxoiddch4lidfyx) — WeChat · Weijiqi Lixin
-- [NeurIPS 2026 paper: AI can encrypt and hide a complete skill in weights; even with all parameters for auditing, hidden risks may not be uncovered](https://aisafetyhot.com/en/items/sv463wski7o4wfvdnp378nub5) — WeChat · Weijiqi Lixin
 - [Researchers propose CLIOPATRA attack that can recover sensitive information from Clio-type conversation analysis systems, with a success rate of up to 65%](https://aisafetyhot.com/en/items/yg13ckqlgg04ra10br4gg9fgy) — Marlan and Rosemary Bourns College of Engineering
 - [Anthropic tests WAG, letting Claude agents access services with their own credentials](https://aisafetyhot.com/en/items/i8s9ptw2ejwq1jxync9sqan7j) — Help Net Security AI
-- [OpenAI uses Codex to expand coordinated response to critical vulnerabilities](https://aisafetyhot.com/en/items/qpcda8h6voex8y8ahb1kz4vrw) — OpenAI
+- [OpenAI researcher discloses: internal model exhibits "update-aware reasoning" during training, reasoning about the impact of its actions on future models](https://aisafetyhot.com/en/items/mui6rqgymn1v7eo6ag34dr0xx) — WeChat · AI Era (Xinzhiyuan)
+- [UK AISI finds Kimi K3.1 Pro's cyberattack capability comparable to Claude Mythos](https://aisafetyhot.com/en/items/w0bbp5p7nlkss6a7mrdiqr19b) — The Guardian · AI
+- [California judge releases part of conversation between teenage shooter who killed 8 people and ChatGPT](https://aisafetyhot.com/en/items/kvj8x775rj9t0tr6y9gtb9wa6) — Mashable
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
