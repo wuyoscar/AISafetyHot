@@ -1,0 +1,25 @@
+[
+  {
+    "id": "gw9r9autfafiov0kddqi1e3w0",
+    "arxivId": "2612.12838",
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "titleEn": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12838",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/gw9r9autfafiov0kddqi1e3w0"
+    },
+    "publishedAt": "2026-12-08T09:56:35.000Z",
+    "timelineAt": "2026-12-09T04:57:38.297Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 14,
+      "translated": 10,
+      "pending": 4,
+      "status": "partial"
+    }
+  }
+]
