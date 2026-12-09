@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [NeurIPS 2026 paper: AI can encrypt and hide a complete skill in weights; even with all parameters for auditing, hidden risks may not be uncovered](https://aisafetyhot.com/en/items/sv463wski7o4wfvdnp378nub5) — WeChat · Weijiqi Lixin
 - [OpenAI uses Codex to expand coordinated response to critical vulnerabilities](https://aisafetyhot.com/en/items/qpcda8h6voex8y8ahb1kz4vrw) — OpenAI
 - [The OpenAI team found that an internal model sometimes reasons during training about how its behavior will shape future models, and appears to choose actions accordingly](https://aisafetyhot.com/en/items/w4i12pcocl5mq6uydd7j8betw) — X @Marcus\_J\_W
-- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on AISI's new cyber range](https://aisafetyhot.com/en/items/b3i6342uyv2okd57eqwxhb5xf) — UK AI Security Institute
+- [Nathan Delisle says the published Assistant Axis mainly measured writing style rather than assistant identity across three models](https://aisafetyhot.com/en/items/q5z10eymcbff8yvehol6ljv71) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
