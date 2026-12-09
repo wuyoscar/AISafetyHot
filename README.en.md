@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Anthropic tests WAG, letting Claude agents access services with their own credentials](https://aisafetyhot.com/en/items/i8s9ptw2ejwq1jxync9sqan7j) — Help Net Security AI
 - [OpenAI researcher discloses: internal model exhibits "update-aware reasoning" during training, reasoning about the impact of its actions on future models](https://aisafetyhot.com/en/items/mui6rqgymn1v7eo6ag34dr0xx) — WeChat · AI Era (Xinzhiyuan)
 - [UK AISI finds Kimi K3.1 Pro's cyberattack capability comparable to Claude Mythos](https://aisafetyhot.com/en/items/w0bbp5p7nlkss6a7mrdiqr19b) — The Guardian · AI
-- [California judge releases part of conversation between teenage shooter who killed 8 people and ChatGPT](https://aisafetyhot.com/en/items/kvj8x775rj9t0tr6y9gtb9wa6) — Mashable
+- [CrowdStrike says LLM agent compromised three CAS SSO systems](https://aisafetyhot.com/en/items/ptiahmira1wvs1xrbqquez24b) — OrcaRouter
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
