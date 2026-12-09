@@ -21,8 +21,8 @@
 - [研究者提出 CLIOPATRA 攻击，可从 Clio 类对话分析系统还原敏感信息，成功率最高 65%](https://aisafetyhot.com/items/yg13ckqlgg04ra10br4gg9fgy) ——Marlan and Rosemary Bourns College of Engineering
 - [Anthropic 测试 WAG，让 Claude 智能体用自身凭据访问服务](https://aisafetyhot.com/items/i8s9ptw2ejwq1jxync9sqan7j) ——Help Net Security AI
 - [OpenAI研究员披露：内部模型训练中展现「更新感知推理」，会推演行为对未来模型的影响](https://aisafetyhot.com/items/mui6rqgymn1v7eo6ag34dr0xx) ——公众号 新智元
+- [Anthropic：多智能体治理的政治经济学](https://aisafetyhot.com/items/w3oq8ch4pvqdez9hz251cav9x) ——Anthropic Research
 - [英国 AI 安全研究所发现中国开源权重模型 Kimi K3.1 Pro 的网络攻击能力与受限美国模型相当](https://aisafetyhot.com/items/w0bbp5p7nlkss6a7mrdiqr19b) ——The Guardian · 人工智能
-- [CrowdStrike 称 LLM 智能体入侵三家 CAS SSO](https://aisafetyhot.com/items/ptiahmira1wvs1xrbqquez24b) ——OrcaRouter
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Researchers propose CLIOPATRA attack that can recover sensitive information from Clio-type conversation analysis systems, with a success rate of up to 65%](https://aisafetyhot.com/en/items/yg13ckqlgg04ra10br4gg9fgy) — Marlan and Rosemary Bourns College of Engineering
 - [Anthropic tests WAG, letting Claude agents access services with their own credentials](https://aisafetyhot.com/en/items/i8s9ptw2ejwq1jxync9sqan7j) — Help Net Security AI
 - [OpenAI researcher discloses: internal model exhibits "update-aware reasoning" during training, reasoning about the impact of its actions on future models](https://aisafetyhot.com/en/items/mui6rqgymn1v7eo6ag34dr0xx) — WeChat · AI Era (Xinzhiyuan)
+- [Anthropic: The political economy of multi-agent governance](https://aisafetyhot.com/en/items/w3oq8ch4pvqdez9hz251cav9x) — Anthropic Research
 - [UK AI Security Institute finds that Chinese open-weight model Kimi K3.1 Pro's cyberattack capabilities are comparable to restricted US models](https://aisafetyhot.com/en/items/w0bbp5p7nlkss6a7mrdiqr19b) — The Guardian · AI
-- [CrowdStrike says LLM agent compromised three CAS SSO systems](https://aisafetyhot.com/en/items/ptiahmira1wvs1xrbqquez24b) — OrcaRouter
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
