@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-09
 
+- [研究者提出 CLIOPATRA 攻击，可从 Clio 类对话分析系统还原敏感信息，成功率最高 65%](https://aisafetyhot.com/items/yg13ckqlgg04ra10br4gg9fgy) ——Marlan and Rosemary Bourns College of Engineering
 - [NDSS 2026论文：北大团队发现AgentWorm，单条消息即可感染AI智能体并自主传播](https://aisafetyhot.com/items/e7tnwmwf8ilxoiddch4lidfyx) ——公众号 为机器立心
 - [NeurIPS 2026 论文：AI 可把完整技能加密藏进权重，拿到全部参数审计也未必能揪出隐患](https://aisafetyhot.com/items/sv463wski7o4wfvdnp378nub5) ——公众号 为机器立心
-- [研究者提出 CLIOPATRA 攻击，可从 Clio 类对话分析系统还原敏感信息，成功率最高 65%](https://aisafetyhot.com/items/yg13ckqlgg04ra10br4gg9fgy) ——Marlan and Rosemary Bourns College of Engineering
+- [Anthropic 测试 WAG，让 Claude 智能体用自身凭据访问服务](https://aisafetyhot.com/items/i8s9ptw2ejwq1jxync9sqan7j) ——Help Net Security AI
 - [OpenAI 用 Codex 扩大关键漏洞的协同响应](https://aisafetyhot.com/items/qpcda8h6voex8y8ahb1kz4vrw) ——OpenAI
-- [OpenAI研究员披露：内部模型训练中展现「更新感知推理」，会推演行为对未来模型的影响](https://aisafetyhot.com/items/mui6rqgymn1v7eo6ag34dr0xx) ——公众号 新智元
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
