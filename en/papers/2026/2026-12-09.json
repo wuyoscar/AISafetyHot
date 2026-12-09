@@ -1,5 +1,97 @@
 [
   {
+    "id": "vlfu5dpoc9kfwkn1qluvrfcpk",
+    "arxivId": "2612.12108",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "titleEn": "Write-path coordination leakage in shared agent memory",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12108",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/vlfu5dpoc9kfwkn1qluvrfcpk"
+    },
+    "publishedAt": "2026-12-07T21:27:37.000Z",
+    "timelineAt": "2026-12-09T05:32:24.530Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 10,
+      "translated": 10,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "sou0idwfb76wclud1fmc4aobu",
+    "arxivId": "2612.13623",
+    "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+    "titleEn": "Mismeasuring toxicity: most published scores cannot be identified, reproduced, or verified",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13623",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/sou0idwfb76wclud1fmc4aobu"
+    },
+    "publishedAt": "2026-12-08T18:12:27.000Z",
+    "timelineAt": "2026-12-09T05:32:24.622Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 10,
+      "translated": 10,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "jqndznmojobyvit7ajhvz6kj8",
+    "arxivId": "2612.12830",
+    "title": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
+    "titleEn": "LLM sycophancy follows who claims to know, not who is judged to know",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12830",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/jqndznmojobyvit7ajhvz6kj8"
+    },
+    "publishedAt": "2026-12-08T09:51:53.000Z",
+    "timelineAt": "2026-12-09T05:32:24.593Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 24,
+      "translated": 24,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "ufbymzjao3hlw322exvq593eu",
+    "arxivId": "2612.13306",
+    "title": "Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention",
+    "titleEn": "Explain first, abstain less: how reasoning RL bypasses format-bound abstention",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13306",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ufbymzjao3hlw322exvq593eu"
+    },
+    "publishedAt": "2026-12-08T14:49:49.000Z",
+    "timelineAt": "2026-12-09T05:32:25.231Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 72,
+      "translated": 72,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
     "id": "gw9r9autfafiov0kddqi1e3w0",
     "arxivId": "2612.12838",
     "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
@@ -20,29 +112,6 @@
       "translated": 14,
       "pending": 0,
       "status": "complete"
-    }
-  },
-  {
-    "id": "vgca25iiwonour1jl0w388sak",
-    "arxivId": "2612.13308",
-    "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
-    "titleEn": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.13308",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/vgca25iiwonour1jl0w388sak"
-    },
-    "publishedAt": "2026-12-08T14:52:43.000Z",
-    "timelineAt": "2026-12-09T05:32:24.374Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 2,
-      "pending": 2,
-      "status": "partial"
     }
   }
 ]

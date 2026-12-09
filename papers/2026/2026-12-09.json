@@ -1,5 +1,77 @@
 [
   {
+    "arxivId": "2612.12108",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "titleZh": "共享智能体记忆中的写路径协调泄露",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12108",
+      "aisafetyhot": "https://aisafetyhot.com/items/vlfu5dpoc9kfwkn1qluvrfcpk"
+    },
+    "publishedAt": "2026-12-07T21:27:37.000Z",
+    "timelineAt": "2026-12-09T05:32:24.530Z",
+    "discoveredAt": "2026-12-09T05:32:24.530Z"
+  },
+  {
+    "arxivId": "2612.13623",
+    "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+    "titleZh": "毒性的误测：多数已发表的分数无法识别、复现或验证",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13623",
+      "aisafetyhot": "https://aisafetyhot.com/items/sou0idwfb76wclud1fmc4aobu"
+    },
+    "publishedAt": "2026-12-08T18:12:27.000Z",
+    "timelineAt": "2026-12-09T05:32:24.622Z",
+    "discoveredAt": "2026-12-09T05:32:24.622Z"
+  },
+  {
+    "arxivId": "2612.12830",
+    "title": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
+    "titleZh": "LLM 的谄媚跟随谁自称知道，而非谁被判断为知道",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12830",
+      "aisafetyhot": "https://aisafetyhot.com/items/jqndznmojobyvit7ajhvz6kj8"
+    },
+    "publishedAt": "2026-12-08T09:51:53.000Z",
+    "timelineAt": "2026-12-09T05:32:24.593Z",
+    "discoveredAt": "2026-12-09T05:32:24.593Z"
+  },
+  {
+    "arxivId": "2612.13306",
+    "title": "Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention",
+    "titleZh": "先解释，少弃答：推理 RL 如何绕过格式绑定的弃答",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13306",
+      "aisafetyhot": "https://aisafetyhot.com/items/ufbymzjao3hlw322exvq593eu"
+    },
+    "publishedAt": "2026-12-08T14:49:49.000Z",
+    "timelineAt": "2026-12-09T05:32:25.231Z",
+    "discoveredAt": "2026-12-09T05:32:25.231Z"
+  },
+  {
     "arxivId": "2612.12838",
     "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
     "titleZh": "RSI-Exam 1.0：通过可执行研究评测递归自我改进",
@@ -16,23 +88,5 @@
     "publishedAt": "2026-12-08T09:56:35.000Z",
     "timelineAt": "2026-12-09T04:57:38.297Z",
     "discoveredAt": "2026-12-09T04:57:38.297Z"
-  },
-  {
-    "arxivId": "2612.13308",
-    "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
-    "titleZh": "KeyholeBench：用最小权限降低评测感知",
-    "authors": [],
-    "category": null,
-    "selected": true,
-    "attention": null,
-    "summaryZh": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.13308",
-      "aisafetyhot": "https://aisafetyhot.com/items/vgca25iiwonour1jl0w388sak"
-    },
-    "publishedAt": "2026-12-08T14:52:43.000Z",
-    "timelineAt": "2026-12-09T05:32:24.374Z",
-    "discoveredAt": "2026-12-09T05:32:24.374Z"
   }
 ]
