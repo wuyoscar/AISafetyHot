@@ -2,7 +2,7 @@
   {
     "arxivId": "2612.14954",
     "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
-    "titleZh": "Steering by Osmosis：通过上下文隐式引导 LLM 行为",
+    "titleZh": "渗透式引导：通过上下文隐式引导 LLM 行为",
     "authors": [],
     "category": null,
     "selected": true,
@@ -18,6 +18,42 @@
     "discoveredAt": "2026-12-10T05:32:15.226Z"
   },
   {
+    "arxivId": "2612.14107",
+    "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+    "titleZh": "智能体运行在 Ring 3：面向 LLM 智能体的操作系统内核（AaOS）",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14107",
+      "aisafetyhot": "https://aisafetyhot.com/items/r4lwit33osmf9o3flbbpxlwc8"
+    },
+    "publishedAt": "2026-12-09T00:00:04.000Z",
+    "timelineAt": "2026-12-10T05:32:15.729Z",
+    "discoveredAt": "2026-12-10T05:32:15.729Z"
+  },
+  {
+    "arxivId": "2612.15395",
+    "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+    "titleZh": "编码智能体可在模型权重中隐藏并恢复事实",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15395",
+      "aisafetyhot": "https://aisafetyhot.com/items/nps0d5wctysc3sdla42xaqnoj"
+    },
+    "publishedAt": "2026-12-09T18:06:25.000Z",
+    "timelineAt": "2026-12-10T05:32:16.317Z",
+    "discoveredAt": "2026-12-10T05:32:16.317Z"
+  },
+  {
     "arxivId": "2612.14246",
     "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
     "titleZh": "BadCarrier：利用 GraphRAG 检索接口进行提示注入",
@@ -31,8 +67,26 @@
       "paper": "https://arxiv.org/abs/2612.14246",
       "aisafetyhot": "https://aisafetyhot.com/items/dlo1e6yeg08mmqrdb6ew1xtmb"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-09T03:25:25.000Z",
     "timelineAt": "2026-12-10T05:32:15.285Z",
     "discoveredAt": "2026-12-10T05:32:15.285Z"
+  },
+  {
+    "arxivId": "2612.15274",
+    "title": "Authorizing Agent Tool Calls on Clean Model State",
+    "titleZh": "在干净模型状态上授权智能体工具调用",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15274",
+      "aisafetyhot": "https://aisafetyhot.com/items/txyhtk45yisf9ahxxtyrc7yze"
+    },
+    "publishedAt": "2026-12-09T16:39:27.000Z",
+    "timelineAt": "2026-12-10T05:32:15.380Z",
+    "discoveredAt": "2026-12-10T05:32:15.380Z"
   }
 ]

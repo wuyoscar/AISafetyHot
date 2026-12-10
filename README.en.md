@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-10
 
+- [Washington University in St. Louis: reveals preference poisoning attacks in reward model learning; a small number of malicious labels can manipulate AI decisions, and defenses face challenges](https://aisafetyhot.com/en/items/frqhi90e1k7ikue486la8zt5t) — WeChat · Weijiqi Lixin
+- [Baidu and Tsinghua paper: AHD attack extracts agent workflows via black-box API, with an average fidelity of about 83% across three mainstream agents](https://aisafetyhot.com/en/items/en4p0qs3pifvvgt2y0j4mu50r) — WeChat · Weijiqi Lixin
+- [360 AI Security Lab proposes four-panel jailbreak, inducing image editing models to write prohibited answers into images, with an average attack success rate over 70%](https://aisafetyhot.com/en/items/oijxe9ricff3x4fvgux16u2uu) — WeChat · Weijiqi Lixin
 - [Researchers propose CLIOPATRA attack that can recover sensitive information from Clio-type conversation analysis systems, with a success rate of up to 65%](https://aisafetyhot.com/en/items/yg13ckqlgg04ra10br4gg9fgy) — Marlan and Rosemary Bourns College of Engineering
 - [Anthropic tests WAG, letting Claude agents access services with their own credentials](https://aisafetyhot.com/en/items/i8s9ptw2ejwq1jxync9sqan7j) — Help Net Security AI
-- [OpenAI researcher discloses: internal model exhibits "update-aware reasoning" during training, reasoning about the impact of its actions on future models](https://aisafetyhot.com/en/items/mui6rqgymn1v7eo6ag34dr0xx) — WeChat · AI Era (Xinzhiyuan)
-- [Anthropic: The political economy of multi-agent governance](https://aisafetyhot.com/en/items/w3oq8ch4pvqdez9hz251cav9x) — Anthropic Research
-- [Anthropic publishes alignment science blog post, presenting multiple lines of evidence that pretraining data can cause model misalignment](https://aisafetyhot.com/en/items/qbelx0d7y0yl1sf4qh5zwhiby) — X @AnthropicAI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
