@@ -1,0 +1,38 @@
+[
+  {
+    "arxivId": "2612.14954",
+    "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+    "titleZh": "Steering by Osmosis：通过上下文隐式引导 LLM 行为",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14954",
+      "aisafetyhot": "https://aisafetyhot.com/items/dpz501c509q5iqeymsk19clxo"
+    },
+    "publishedAt": "2026-12-09T13:19:40.000Z",
+    "timelineAt": "2026-12-10T05:32:15.226Z",
+    "discoveredAt": "2026-12-10T05:32:15.226Z"
+  },
+  {
+    "arxivId": "2612.14246",
+    "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+    "titleZh": "BadCarrier：利用 GraphRAG 检索接口进行提示注入",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14246",
+      "aisafetyhot": "https://aisafetyhot.com/items/dlo1e6yeg08mmqrdb6ew1xtmb"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-10T05:32:15.285Z",
+    "discoveredAt": "2026-12-10T05:32:15.285Z"
+  }
+]
