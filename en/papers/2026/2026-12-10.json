@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 65,
-      "translated": 65,
+      "total": 67,
+      "translated": 67,
       "pending": 0,
       "status": "complete"
     }
@@ -26,7 +26,7 @@
     "id": "r4lwit33osmf9o3flbbpxlwc8",
     "arxivId": "2612.14107",
     "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
-    "titleEn": "Agents Run in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+    "titleEn": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 14,
-      "translated": 14,
-      "pending": 0,
-      "status": "complete"
+      "total": 70,
+      "translated": 46,
+      "pending": 24,
+      "status": "partial"
     }
   },
   {
@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 17,
-      "translated": 17,
+      "total": 68,
+      "translated": 68,
       "pending": 0,
       "status": "complete"
     }
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 90,
-      "translated": 90,
+      "total": 97,
+      "translated": 97,
       "pending": 0,
       "status": "complete"
     }
