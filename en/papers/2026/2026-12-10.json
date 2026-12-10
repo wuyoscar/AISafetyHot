@@ -1,5 +1,28 @@
 [
   {
+    "id": "yf03hm0ncbd5u6oje49qu6yva",
+    "arxivId": "2612.14376",
+    "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+    "titleEn": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14376",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/yf03hm0ncbd5u6oje49qu6yva"
+    },
+    "publishedAt": "2026-12-09T05:39:50.000Z",
+    "timelineAt": "2026-12-10T08:49:26.601Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 12,
+      "translated": 8,
+      "pending": 4,
+      "status": "partial"
+    }
+  },
+  {
     "id": "dpz501c509q5iqeymsk19clxo",
     "arxivId": "2612.14954",
     "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
@@ -26,7 +49,7 @@
     "id": "r4lwit33osmf9o3flbbpxlwc8",
     "arxivId": "2612.14107",
     "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
-    "titleEn": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+    "titleEn": "Agents Run in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,9 +63,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 70,
-      "translated": 46,
-      "pending": 24,
-      "status": "partial"
+      "translated": 70,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -62,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 68,
-      "translated": 68,
+      "total": 69,
+      "translated": 69,
       "pending": 0,
       "status": "complete"
     }
@@ -85,31 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
-      "pending": 0,
-      "status": "complete"
-    }
-  },
-  {
-    "id": "txyhtk45yisf9ahxxtyrc7yze",
-    "arxivId": "2612.15274",
-    "title": "Authorizing Agent Tool Calls on Clean Model State",
-    "titleEn": "Authorizing agent tool calls on clean model states",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.15274",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/txyhtk45yisf9ahxxtyrc7yze"
-    },
-    "publishedAt": "2026-12-09T16:39:27.000Z",
-    "timelineAt": "2026-12-10T05:32:15.380Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 97,
-      "translated": 97,
+      "total": 66,
+      "translated": 66,
       "pending": 0,
       "status": "complete"
     }

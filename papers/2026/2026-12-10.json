@@ -1,5 +1,23 @@
 [
   {
+    "arxivId": "2612.14376",
+    "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+    "titleZh": "AuthorityKV：防止 KV 缓存压缩中的权威反转",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14376",
+      "aisafetyhot": "https://aisafetyhot.com/items/yf03hm0ncbd5u6oje49qu6yva"
+    },
+    "publishedAt": "2026-12-09T05:39:50.000Z",
+    "timelineAt": "2026-12-10T08:49:26.601Z",
+    "discoveredAt": "2026-12-10T08:49:26.601Z"
+  },
+  {
     "arxivId": "2612.14954",
     "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
     "titleZh": "渗透式引导：通过上下文隐式引导 LLM 行为",
@@ -70,23 +88,5 @@
     "publishedAt": "2026-12-09T03:25:25.000Z",
     "timelineAt": "2026-12-10T05:32:15.285Z",
     "discoveredAt": "2026-12-10T05:32:15.285Z"
-  },
-  {
-    "arxivId": "2612.15274",
-    "title": "Authorizing Agent Tool Calls on Clean Model State",
-    "titleZh": "在干净模型状态上授权智能体工具调用",
-    "authors": [],
-    "category": null,
-    "selected": true,
-    "attention": null,
-    "summaryZh": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.15274",
-      "aisafetyhot": "https://aisafetyhot.com/items/txyhtk45yisf9ahxxtyrc7yze"
-    },
-    "publishedAt": "2026-12-09T16:39:27.000Z",
-    "timelineAt": "2026-12-10T05:32:15.380Z",
-    "discoveredAt": "2026-12-10T05:32:15.380Z"
   }
 ]
