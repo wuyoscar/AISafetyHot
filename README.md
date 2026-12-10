@@ -22,7 +22,7 @@
 - [Anthropic 测试 WAG，让 Claude 智能体用自身凭据访问服务](https://aisafetyhot.com/items/i8s9ptw2ejwq1jxync9sqan7j) ——Help Net Security AI
 - [OpenAI研究员披露：内部模型训练中展现「更新感知推理」，会推演行为对未来模型的影响](https://aisafetyhot.com/items/mui6rqgymn1v7eo6ag34dr0xx) ——公众号 新智元
 - [Anthropic：多智能体治理的政治经济学](https://aisafetyhot.com/items/w3oq8ch4pvqdez9hz251cav9x) ——Anthropic Research
-- [英国 AISI 评测发现中国开放权重 AI 的网络攻击能力与受限制的美国模型相当](https://aisafetyhot.com/items/w0bbp5p7nlkss6a7mrdiqr19b) ——The Guardian · 人工智能
+- [欧盟委员会发布报告评估 AI 模型的操纵风险](https://aisafetyhot.com/items/z1mtgcgx9t495rxhp1waqxtqu) ——欧盟委员会
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
