@@ -19,8 +19,8 @@
 ## 今日 5 条 · 2026-12-10
 
 - [圣路易斯华盛顿大学：揭示奖励模型学习中的偏好中毒攻击，少量恶意标签即可操纵 AI 决策，防御机制面临挑战](https://aisafetyhot.com/items/frqhi90e1k7ikue486la8zt5t) ——公众号 为机器立心
-- [百度清华论文：AHD攻击凭黑盒API提取Agent工作流，三个主流智能体平均保真约83%](https://aisafetyhot.com/items/en4p0qs3pifvvgt2y0j4mu50r) ——公众号 为机器立心
 - [360 AI安全实验室提出四面板越狱，诱导图像编辑模型把违禁答案写进图片，平均攻击成功率超70%](https://aisafetyhot.com/items/oijxe9ricff3x4fvgux16u2uu) ——公众号 为机器立心
+- [百度清华论文：AHD攻击凭黑盒API提取Agent工作流，三个主流智能体平均保真约83%](https://aisafetyhot.com/items/en4p0qs3pifvvgt2y0j4mu50r) ——公众号 为机器立心
 - [研究者提出 CLIOPATRA 攻击，可从 Clio 类对话分析系统还原敏感信息，成功率最高 65%](https://aisafetyhot.com/items/yg13ckqlgg04ra10br4gg9fgy) ——Marlan and Rosemary Bourns College of Engineering
 - [Anthropic 测试 WAG，让 Claude 智能体用自身凭据访问服务](https://aisafetyhot.com/items/i8s9ptw2ejwq1jxync9sqan7j) ——Help Net Security AI
 
