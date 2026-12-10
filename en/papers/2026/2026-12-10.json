@@ -3,7 +3,7 @@
     "id": "yf03hm0ncbd5u6oje49qu6yva",
     "arxivId": "2612.14376",
     "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
-    "titleEn": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+    "titleEn": "AuthorityKV: Preventing Authority Reversal in KV-Cache Compression",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +16,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 12,
-      "translated": 8,
-      "pending": 4,
-      "status": "partial"
+      "total": 75,
+      "translated": 75,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 70,
-      "translated": 70,
+      "total": 71,
+      "translated": 71,
       "pending": 0,
       "status": "complete"
     }
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 66,
-      "translated": 66,
+      "total": 69,
+      "translated": 69,
       "pending": 0,
       "status": "complete"
     }
