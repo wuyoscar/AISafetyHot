@@ -1,0 +1,48 @@
+[
+  {
+    "id": "dpz501c509q5iqeymsk19clxo",
+    "arxivId": "2612.14954",
+    "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+    "titleEn": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14954",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/dpz501c509q5iqeymsk19clxo"
+    },
+    "publishedAt": "2026-12-09T13:19:40.000Z",
+    "timelineAt": "2026-12-10T05:32:15.226Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 1,
+      "pending": 3,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "dlo1e6yeg08mmqrdb6ew1xtmb",
+    "arxivId": "2612.14246",
+    "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+    "titleEn": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14246",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/dlo1e6yeg08mmqrdb6ew1xtmb"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-10T05:32:15.285Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 3,
+      "pending": 1,
+      "status": "partial"
+    }
+  }
+]
