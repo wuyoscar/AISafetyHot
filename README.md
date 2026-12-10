@@ -22,7 +22,7 @@
 - [Anthropic 测试 WAG，让 Claude 智能体用自身凭据访问服务](https://aisafetyhot.com/items/i8s9ptw2ejwq1jxync9sqan7j) ——Help Net Security AI
 - [OpenAI研究员披露：内部模型训练中展现「更新感知推理」，会推演行为对未来模型的影响](https://aisafetyhot.com/items/mui6rqgymn1v7eo6ag34dr0xx) ——公众号 新智元
 - [Anthropic：多智能体治理的政治经济学](https://aisafetyhot.com/items/w3oq8ch4pvqdez9hz251cav9x) ——Anthropic Research
-- [Vals AI 发布 MiniMax M4 安全性与对齐评估报告](https://aisafetyhot.com/items/gx2ixyn0fne4f0i2ta2ctq7cs) ——Vals AI
+- [Anthropic 发布对齐科学博客文章，提出预训练数据可导致模型不对齐的多条证据](https://aisafetyhot.com/items/qbelx0d7y0yl1sf4qh5zwhiby) ——X @AnthropicAI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
