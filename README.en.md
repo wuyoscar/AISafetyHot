@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-10
+## Today's 5 · 2026-12-11
 
-- [Washington University in St. Louis: reveals preference poisoning attacks in reward model learning; a small number of malicious labels can manipulate AI decisions, and defenses face challenges](https://aisafetyhot.com/en/items/frqhi90e1k7ikue486la8zt5t) — WeChat · Weijiqi Lixin
 - [Baidu and Tsinghua paper: AHD attack extracts agent workflows via black-box API, with an average fidelity of about 83% across three mainstream agents](https://aisafetyhot.com/en/items/en4p0qs3pifvvgt2y0j4mu50r) — WeChat · Weijiqi Lixin
+- [Washington University in St. Louis: reveals preference poisoning attacks in reward model learning; a small number of malicious labels can manipulate AI decisions, and defenses face challenges](https://aisafetyhot.com/en/items/frqhi90e1k7ikue486la8zt5t) — WeChat · Weijiqi Lixin
 - [360 AI Security Lab proposes four-panel jailbreak, inducing image editing models to write prohibited answers into images, with an average attack success rate over 70%](https://aisafetyhot.com/en/items/oijxe9ricff3x4fvgux16u2uu) — WeChat · Weijiqi Lixin
-- [Researchers propose CLIOPATRA attack that can recover sensitive information from Clio-type conversation analysis systems, with a success rate of up to 65%](https://aisafetyhot.com/en/items/yg13ckqlgg04ra10br4gg9fgy) — Marlan and Rosemary Bourns College of Engineering
-- [Anthropic tests WAG, letting Claude agents access services with their own credentials](https://aisafetyhot.com/en/items/i8s9ptw2ejwq1jxync9sqan7j) — Help Net Security AI
+- [Anthropic research: Claude agent teams show resource grabbing, arbitrary rule-making and other collaboration problems common in human workplaces](https://aisafetyhot.com/en/items/cpwm9kdfitidmbzu1xwfyhn75) — WeChat · QbitAI
+- [Anthropic research says language models may acquire misaligned behavior from pretraining data; filtering can reduce the incidence rate but cannot eliminate it](https://aisafetyhot.com/en/items/ezbz7ywx35sgkjk9h51pqw1l2) — All About SECURITY
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
