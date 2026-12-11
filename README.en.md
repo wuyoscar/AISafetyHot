@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
 - [Luring attacking AI agents into wasting time with video games may slow their attacks](https://aisafetyhot.com/en/items/l2lq8l84bpe2lq2howxxtrj5b) — Help Net Security AI
 - [Anthropic introduces the WAG authorization mechanism, letting agents access enterprise systems under independent identities](https://aisafetyhot.com/en/items/fspmagkhmb7o9uug9qjbunr4s) — iThome (Taiwan)
-- [ARC details ambitious mechanism estimation: a route to infinitely scalable alignment](https://aisafetyhot.com/en/items/sa2ezhemuvbx20nm70ypmwlpn) — AI Alignment Forum
+- [ARC proposes an ambitious mechanistic estimation alignment route](https://aisafetyhot.com/en/items/fgg67q2jz3w4z5c3yckrw41hp) — ARC
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
