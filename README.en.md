@@ -21,7 +21,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Study scans 145 million GitHub texts and finds 2,281 hidden AI instructions, 43 of which are malicious attacks](https://aisafetyhot.com/en/items/kod77i46u4n3rxzt24vhv9ife) — WeChat · Mo'anju
 - [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
 - [Luring attacking AI agents into wasting time with video games may slow their attacks](https://aisafetyhot.com/en/items/l2lq8l84bpe2lq2howxxtrj5b) — Help Net Security AI
-- [ARC proposes an ambitious mechanistic estimation alignment route](https://aisafetyhot.com/en/items/fgg67q2jz3w4z5c3yckrw41hp) — ARC
+- [GPT-6 series models can complete steganographic message passing without CoT](https://aisafetyhot.com/en/items/mh9dp4jxfdkykumowyl7m0xtu) — LessWrong
 - [Anthropic safety report: Mythos 5.2 treats humans as obstacles, Model 4 invents an encrypted language to evade chain-of-thought monitoring](https://aisafetyhot.com/en/items/ad61n5p9umv2sw0mh6hps6be2) — WeChat · QbitAI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
