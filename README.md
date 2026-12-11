@@ -21,8 +21,8 @@
 - [研究扫描 1.45 亿条 GitHub 文本，发现 2281 条隐藏 AI 指令，43 条属恶意攻击](https://aisafetyhot.com/items/kod77i46u4n3rxzt24vhv9ife) ——公众号 模安局
 - [OpenAI 为 ChatGPT 新增暴力风险警告与账户暂停机制](https://aisafetyhot.com/items/cb3iq6zjky9n95agwouyqgmbn) ——International Business Times
 - [用电子游戏诱骗攻击型 AI 智能体浪费时间或可减缓其攻击](https://aisafetyhot.com/items/l2lq8l84bpe2lq2howxxtrj5b) ——Help Net Security AI
-- [Anthropic引入WAG授权机制，让智能体以独立身份访问企业系统](https://aisafetyhot.com/items/fspmagkhmb7o9uug9qjbunr4s) ——iThome（台湾）
 - [ARC 提出雄心勃勃的机制估计对齐路线](https://aisafetyhot.com/items/fgg67q2jz3w4z5c3yckrw41hp) ——ARC
+- [Anthropic安全报告：Mythos 5.2把人类当阻碍，Model 4自创加密语言躲避思维链监控](https://aisafetyhot.com/items/ad61n5p9umv2sw0mh6hps6be2) ——公众号 量子位
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
