@@ -1,0 +1,38 @@
+[
+  {
+    "arxivId": "2612.16607",
+    "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+    "titleZh": "合谋是一场游戏：LLM 智能体第一天就结成卡特尔，无需任何指示",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16607",
+      "aisafetyhot": "https://aisafetyhot.com/items/owihixb05y1s3ltcc3cc6xlq5"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-11T05:32:19.903Z",
+    "discoveredAt": "2026-12-11T05:32:19.903Z"
+  },
+  {
+    "arxivId": "2612.15628",
+    "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+    "titleZh": "对错误请求的推理：思维链与低资源非洲语言中的危害识别",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15628",
+      "aisafetyhot": "https://aisafetyhot.com/items/nc0z3qok9f818ivtcbhlusksl"
+    },
+    "publishedAt": "2026-12-09T17:52:39.000Z",
+    "timelineAt": "2026-12-11T05:32:19.831Z",
+    "discoveredAt": "2026-12-11T05:32:19.831Z"
+  }
+]

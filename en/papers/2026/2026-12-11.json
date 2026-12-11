@@ -1,0 +1,48 @@
+[
+  {
+    "id": "owihixb05y1s3ltcc3cc6xlq5",
+    "arxivId": "2612.16607",
+    "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+    "titleEn": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16607",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/owihixb05y1s3ltcc3cc6xlq5"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-11T05:32:19.903Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 0,
+      "pending": 4,
+      "status": "original"
+    }
+  },
+  {
+    "id": "nc0z3qok9f818ivtcbhlusksl",
+    "arxivId": "2612.15628",
+    "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+    "titleEn": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15628",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/nc0z3qok9f818ivtcbhlusksl"
+    },
+    "publishedAt": "2026-12-09T17:52:39.000Z",
+    "timelineAt": "2026-12-11T05:32:19.831Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 0,
+      "pending": 4,
+      "status": "original"
+    }
+  }
+]
