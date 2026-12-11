@@ -18,8 +18,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-11
 
-- [Washington University in St. Louis: reveals preference poisoning attacks in reward model learning; a small number of malicious labels can manipulate AI decisions, and defenses face challenges](https://aisafetyhot.com/en/items/frqhi90e1k7ikue486la8zt5t) — WeChat · Weijiqi Lixin
 - [Baidu and Tsinghua paper: AHD attack extracts agent workflows via black-box API, with an average fidelity of about 83% across three mainstream agents](https://aisafetyhot.com/en/items/en4p0qs3pifvvgt2y0j4mu50r) — WeChat · Weijiqi Lixin
+- [Washington University in St. Louis: reveals preference poisoning attacks in reward model learning; a small number of malicious labels can manipulate AI decisions, and defenses face challenges](https://aisafetyhot.com/en/items/frqhi90e1k7ikue486la8zt5t) — WeChat · Weijiqi Lixin
 - [360 AI Security Lab proposes four-panel jailbreak, inducing image editing models to write prohibited answers into images, with an average attack success rate over 70%](https://aisafetyhot.com/en/items/oijxe9ricff3x4fvgux16u2uu) — WeChat · Weijiqi Lixin
 - [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
 - [Anthropic safety report: Mythos 5.2 treats humans as obstacles, Model 4 invents an encrypted language to evade chain-of-thought monitoring](https://aisafetyhot.com/en/items/ad61n5p9umv2sw0mh6hps6be2) — WeChat · QbitAI
