@@ -3,7 +3,7 @@
     "id": "m4hxqyow2e22h5uf2blpimtty",
     "arxivId": "2612.15908",
     "title": "Can Weight-Space Programming Misalign LLMs?",
-    "titleEn": "Can Weight-Space Programming Misalign LLMs?",
+    "titleEn": "Does Weight-Space Programming Misalign LLMs?",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,16 +17,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 15,
-      "translated": 14,
-      "pending": 1,
-      "status": "partial"
+      "translated": 15,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "owihixb05y1s3ltcc3cc6xlq5",
     "arxivId": "2612.16607",
     "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
-    "titleEn": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+    "titleEn": "Collusion is a game: LLM agents form cartels on the first day without anyone asking",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 20,
-      "translated": 16,
-      "pending": 4,
-      "status": "partial"
+      "total": 57,
+      "translated": 57,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -72,7 +72,7 @@
     "id": "nc0z3qok9f818ivtcbhlusksl",
     "arxivId": "2612.15628",
     "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
-    "titleEn": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+    "titleEn": "Reasoning about wrong requests: chain of thought and harm identification in low-resource African languages",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,16 +86,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 11,
-      "translated": 7,
-      "pending": 4,
-      "status": "partial"
+      "translated": 11,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "o18k6hf18qxy6xzqo00qjpe2n",
     "arxivId": "2612.16375",
     "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
-    "titleEn": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+    "titleEn": "CareCall-Bench: Can AI front-desk agents stay safe and private when answering Hinglish patient calls?",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 4,
-      "translated": 3,
-      "pending": 1,
-      "status": "partial"
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]

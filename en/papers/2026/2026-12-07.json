@@ -3,7 +3,7 @@
     "id": "j9zbrnok2ag9vmkxba3kajg1v",
     "arxivId": "2612.07857",
     "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-    "titleEn": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "titleEn": "Learning behavior is environmental permission: constraining cross-context disclosure drift in self-evolving LLM agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +16,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 77,
-      "translated": 76,
-      "pending": 1,
-      "status": "partial"
+      "total": 75,
+      "translated": 75,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 82,
-      "translated": 82,
+      "total": 84,
+      "translated": 84,
       "pending": 0,
       "status": "complete"
     }
