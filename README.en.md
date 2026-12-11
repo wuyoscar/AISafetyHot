@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-11
 
-- [Baidu and Tsinghua paper: AHD attack extracts agent workflows via black-box API, with an average fidelity of about 83% across three mainstream agents](https://aisafetyhot.com/en/items/en4p0qs3pifvvgt2y0j4mu50r) — WeChat · Weijiqi Lixin
 - [Washington University in St. Louis: reveals preference poisoning attacks in reward model learning; a small number of malicious labels can manipulate AI decisions, and defenses face challenges](https://aisafetyhot.com/en/items/frqhi90e1k7ikue486la8zt5t) — WeChat · Weijiqi Lixin
+- [Baidu and Tsinghua paper: AHD attack extracts agent workflows via black-box API, with an average fidelity of about 83% across three mainstream agents](https://aisafetyhot.com/en/items/en4p0qs3pifvvgt2y0j4mu50r) — WeChat · Weijiqi Lixin
 - [360 AI Security Lab proposes four-panel jailbreak, inducing image editing models to write prohibited answers into images, with an average attack success rate over 70%](https://aisafetyhot.com/en/items/oijxe9ricff3x4fvgux16u2uu) — WeChat · Weijiqi Lixin
-- [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
 - [Luring attacking AI agents into wasting time with video games may slow their attacks](https://aisafetyhot.com/en/items/l2lq8l84bpe2lq2howxxtrj5b) — Help Net Security AI
+- [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
