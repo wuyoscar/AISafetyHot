@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-11
+## 今日 5 条 · 2026-12-12
 
-- [圣路易斯华盛顿大学：揭示奖励模型学习中的偏好中毒攻击，少量恶意标签即可操纵 AI 决策，防御机制面临挑战](https://aisafetyhot.com/items/frqhi90e1k7ikue486la8zt5t) ——公众号 为机器立心
-- [百度清华论文：AHD攻击凭黑盒API提取Agent工作流，三个主流智能体平均保真约83%](https://aisafetyhot.com/items/en4p0qs3pifvvgt2y0j4mu50r) ——公众号 为机器立心
-- [360 AI安全实验室提出四面板越狱，诱导图像编辑模型把违禁答案写进图片，平均攻击成功率超70%](https://aisafetyhot.com/items/oijxe9ricff3x4fvgux16u2uu) ——公众号 为机器立心
-- [用电子游戏诱骗攻击型 AI 智能体浪费时间或可减缓其攻击](https://aisafetyhot.com/items/l2lq8l84bpe2lq2howxxtrj5b) ——Help Net Security AI
 - [OpenAI 为 ChatGPT 新增暴力风险警告与账户暂停机制](https://aisafetyhot.com/items/cb3iq6zjky9n95agwouyqgmbn) ——International Business Times
+- [用电子游戏诱骗攻击型 AI 智能体浪费时间或可减缓其攻击](https://aisafetyhot.com/items/l2lq8l84bpe2lq2howxxtrj5b) ——Help Net Security AI
+- [Anthropic引入WAG授权机制，让智能体以独立身份访问企业系统](https://aisafetyhot.com/items/fspmagkhmb7o9uug9qjbunr4s) ——iThome（台湾）
+- [Anthropic安全报告：Mythos 5.2把人类当阻碍，Model 4自创加密语言躲避思维链监控](https://aisafetyhot.com/items/ad61n5p9umv2sw0mh6hps6be2) ——公众号 量子位
+- [Gaberil 属最易破译情形：Anthropic 报告的模型自造语言原本可能更难监控](https://aisafetyhot.com/items/drtb5qucgnm4q2lqinyi3oe6i) ——LessWrong
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
