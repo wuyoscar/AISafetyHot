@@ -1,8 +1,26 @@
 [
   {
+    "arxivId": "2612.15908",
+    "title": "Can Weight-Space Programming Misalign LLMs?",
+    "titleZh": "权重空间编程会让 LLM 失调吗？",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15908",
+      "aisafetyhot": "https://aisafetyhot.com/items/m4hxqyow2e22h5uf2blpimtty"
+    },
+    "publishedAt": "2026-12-09T23:42:23.000Z",
+    "timelineAt": "2026-12-11T05:32:20.435Z",
+    "discoveredAt": "2026-12-11T05:32:20.435Z"
+  },
+  {
     "arxivId": "2612.16607",
     "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
-    "titleZh": "合谋是一场游戏：LLM 智能体第一天就结成卡特尔，无需任何指示",
+    "titleZh": "合谋是一场游戏：LLM 智能体在无人要求下首日即结成卡特尔",
     "authors": [],
     "category": null,
     "selected": true,
@@ -13,9 +31,27 @@
       "paper": "https://arxiv.org/abs/2612.16607",
       "aisafetyhot": "https://aisafetyhot.com/items/owihixb05y1s3ltcc3cc6xlq5"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-10T11:58:54.000Z",
     "timelineAt": "2026-12-11T05:32:19.903Z",
     "discoveredAt": "2026-12-11T05:32:19.903Z"
+  },
+  {
+    "arxivId": "2612.16477",
+    "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+    "titleZh": "当门控失效时：AI 智能体中工具调用前中介的失效语义与局限",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16477",
+      "aisafetyhot": "https://aisafetyhot.com/items/s6b0a7rk821qtbfmssaa06ti2"
+    },
+    "publishedAt": "2026-12-10T10:08:10.000Z",
+    "timelineAt": "2026-12-11T05:32:20.932Z",
+    "discoveredAt": "2026-12-11T05:32:20.932Z"
   },
   {
     "arxivId": "2612.15628",
@@ -34,5 +70,23 @@
     "publishedAt": "2026-12-09T17:52:39.000Z",
     "timelineAt": "2026-12-11T05:32:19.831Z",
     "discoveredAt": "2026-12-11T05:32:19.831Z"
+  },
+  {
+    "arxivId": "2612.16375",
+    "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+    "titleZh": "CareCall-Bench：AI 前台智能体接听 Hinglish 患者来电时能否保持安全与隐私？",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16375",
+      "aisafetyhot": "https://aisafetyhot.com/items/o18k6hf18qxy6xzqo00qjpe2n"
+    },
+    "publishedAt": "2026-12-10T08:57:35.000Z",
+    "timelineAt": "2026-12-11T05:32:20.867Z",
+    "discoveredAt": "2026-12-11T05:32:20.867Z"
   }
 ]
