@@ -1,5 +1,28 @@
 [
   {
+    "id": "m4hxqyow2e22h5uf2blpimtty",
+    "arxivId": "2612.15908",
+    "title": "Can Weight-Space Programming Misalign LLMs?",
+    "titleEn": "Can Weight-Space Programming Misalign LLMs?",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15908",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/m4hxqyow2e22h5uf2blpimtty"
+    },
+    "publishedAt": "2026-12-09T23:42:23.000Z",
+    "timelineAt": "2026-12-11T05:32:20.435Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 15,
+      "translated": 14,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
     "id": "owihixb05y1s3ltcc3cc6xlq5",
     "arxivId": "2612.16607",
     "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
@@ -10,16 +33,39 @@
       "paper": "https://arxiv.org/abs/2612.16607",
       "aisafetyhot": "https://aisafetyhot.com/en/items/owihixb05y1s3ltcc3cc6xlq5"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-10T11:58:54.000Z",
     "timelineAt": "2026-12-11T05:32:19.903Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 0,
+      "total": 20,
+      "translated": 16,
       "pending": 4,
-      "status": "original"
+      "status": "partial"
+    }
+  },
+  {
+    "id": "s6b0a7rk821qtbfmssaa06ti2",
+    "arxivId": "2612.16477",
+    "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+    "titleEn": "When gates fail: failure semantics and limitations of pre-tool-call mediation in AI agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16477",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/s6b0a7rk821qtbfmssaa06ti2"
+    },
+    "publishedAt": "2026-12-10T10:08:10.000Z",
+    "timelineAt": "2026-12-11T05:32:20.932Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 27,
+      "translated": 27,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -39,10 +85,33 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 0,
+      "total": 11,
+      "translated": 7,
       "pending": 4,
-      "status": "original"
+      "status": "partial"
+    }
+  },
+  {
+    "id": "o18k6hf18qxy6xzqo00qjpe2n",
+    "arxivId": "2612.16375",
+    "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+    "titleEn": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16375",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/o18k6hf18qxy6xzqo00qjpe2n"
+    },
+    "publishedAt": "2026-12-10T08:57:35.000Z",
+    "timelineAt": "2026-12-11T05:32:20.867Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 3,
+      "pending": 1,
+      "status": "partial"
     }
   }
 ]

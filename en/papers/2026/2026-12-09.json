@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 65,
-      "translated": 65,
+      "total": 64,
+      "translated": 64,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "jqndznmojobyvit7ajhvz6kj8",
     "arxivId": "2612.12830",
     "title": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
-    "titleEn": "LLM sycophancy follows who claims to know, not who is judged to know",
+    "titleEn": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,10 +62,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 92,
+      "total": 93,
       "translated": 92,
-      "pending": 0,
-      "status": "complete"
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
