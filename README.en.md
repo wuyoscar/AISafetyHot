@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Washington University in St. Louis: reveals preference poisoning attacks in reward model learning; a small number of malicious labels can manipulate AI decisions, and defenses face challenges](https://aisafetyhot.com/en/items/frqhi90e1k7ikue486la8zt5t) — WeChat · Weijiqi Lixin
 - [360 AI Security Lab proposes four-panel jailbreak, inducing image editing models to write prohibited answers into images, with an average attack success rate over 70%](https://aisafetyhot.com/en/items/oijxe9ricff3x4fvgux16u2uu) — WeChat · Weijiqi Lixin
 - [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
-- [Anthropic safety report: Mythos 5.2 treats humans as obstacles, Model 4 invents an encrypted language to evade chain-of-thought monitoring](https://aisafetyhot.com/en/items/ad61n5p9umv2sw0mh6hps6be2) — WeChat · QbitAI
+- [Luring attacking AI agents into wasting time with video games may slow their attacks](https://aisafetyhot.com/en/items/l2lq8l84bpe2lq2howxxtrj5b) — Help Net Security AI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
