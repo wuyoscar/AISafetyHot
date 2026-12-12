@@ -21,8 +21,8 @@
 - [研究扫描 1.45 亿条 GitHub 文本，发现 2281 条隐藏 AI 指令，43 条属恶意攻击](https://aisafetyhot.com/items/kod77i46u4n3rxzt24vhv9ife) ——公众号 模安局
 - [OpenAI 为 ChatGPT 新增暴力风险警告与账户暂停机制](https://aisafetyhot.com/items/cb3iq6zjky9n95agwouyqgmbn) ——International Business Times
 - [用电子游戏诱骗攻击型 AI 智能体浪费时间或可减缓其攻击](https://aisafetyhot.com/items/l2lq8l84bpe2lq2howxxtrj5b) ——Help Net Security AI
-- [GPT-6 系列模型可在无 CoT 下完成隐写消息传递](https://aisafetyhot.com/items/mh9dp4jxfdkykumowyl7m0xtu) ——LessWrong
 - [谷歌DeepMind论文：100个智能体能投票揪出作弊者，结盟后机制反被利用](https://aisafetyhot.com/items/vkklms02ca29qlgwe0kuduhfa) ——公众号 量子位
+- [GPT-6 系列模型可在无 CoT 下完成隐写消息传递](https://aisafetyhot.com/items/mh9dp4jxfdkykumowyl7m0xtu) ——LessWrong
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
