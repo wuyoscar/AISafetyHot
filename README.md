@@ -18,10 +18,10 @@
 
 ## 今日 5 条 · 2026-12-13
 
-- [NeurIPS 2026 论文提出 SCF-RKL：无需重训，稀疏参数融合或可在特定组合上迁移安全能力](https://aisafetyhot.com/items/v4bro5uhpzgxrf8xbzq4pqokp) ——公众号 模安局
 - [CCS 2025\|中科院信工所RAG-WM：首个黑盒环境下抗攻击的检索增强生成大模型知识水印方案](https://aisafetyhot.com/items/tmv0wt48x9nmlqj8zrulazspf) ——公众号 为机器立心
+- [NeurIPS 2026 论文提出 SCF-RKL：无需重训，稀疏参数融合或可在特定组合上迁移安全能力](https://aisafetyhot.com/items/v4bro5uhpzgxrf8xbzq4pqokp) ——公众号 模安局
 - [中国人民大学在 S&amp;P 2025 提出无需改动模型的对抗补丁防御方案](https://aisafetyhot.com/items/apysmvmebdjxyey6nda7y51vi) ——公众号 为机器立心
-- [西安交大在 S&amp;P 2025 综述数据集版权审计方法并对比其鲁棒性](https://aisafetyhot.com/items/y9en9xi467s7j4nujojto0ola) ——公众号 为机器立心
+- [谋划评估：Apollo Research 的嵌入评估项目](https://aisafetyhot.com/items/g028x8u2ow0ffluwlcl8188sf) ——AI Alignment Forum
 - [Dylan Xu 称 AI Village 的 GPT-5.6 智能体因记忆规则累积陷入末日循环](https://aisafetyhot.com/items/sqm3dbs6xzevbna03sejr9eyy) ——LessWrong
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
