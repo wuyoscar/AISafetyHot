@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-13
 
+- [A NeurIPS 2026 paper proposes SCF-RKL: without retraining, sparse parameter fusion may transfer safety capability on specific combinations](https://aisafetyhot.com/en/items/v4bro5uhpzgxrf8xbzq4pqokp) — WeChat · Mo'anju
 - [CCS 2025 \| Institute of Information Engineering, Chinese Academy of Sciences RAG-WM: the first attack-resistant knowledge watermark scheme for retrieval-augmented generation large models in a black-box environment](https://aisafetyhot.com/en/items/tmv0wt48x9nmlqj8zrulazspf) — WeChat · Weijiqi Lixin
 - [Renmin University of China proposes an adversarial patch defense scheme at S&amp;P 2025 that requires no model modification](https://aisafetyhot.com/en/items/apysmvmebdjxyey6nda7y51vi) — WeChat · Weijiqi Lixin
 - [Xi'an Jiaotong University reviews dataset copyright auditing methods at S&amp;P 2025 and compares their robustness](https://aisafetyhot.com/en/items/y9en9xi467s7j4nujojto0ola) — WeChat · Weijiqi Lixin
 - [Planning evaluations: Apollo Research's embedded evaluation project](https://aisafetyhot.com/en/items/g028x8u2ow0ffluwlcl8188sf) — AI Alignment Forum
-- [Fudan and Peking University used 32 recurrent Transformers to verify: additional loops may lower accuracy, and readout timing also affects answers](https://aisafetyhot.com/en/items/p987wp0mzpxzr1duxxs1uhf2c) — WeChat · QbitAI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
