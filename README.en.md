@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Study scans 145 million GitHub texts and finds 2,281 hidden AI instructions, 43 of which are malicious attacks](https://aisafetyhot.com/en/items/kod77i46u4n3rxzt24vhv9ife) — WeChat · Mo'anju
 - [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
 - [Luring attacking AI agents into wasting time with video games may slow their attacks](https://aisafetyhot.com/en/items/l2lq8l84bpe2lq2howxxtrj5b) — Help Net Security AI
-- [GPT-6 series models can complete steganographic message passing without CoT](https://aisafetyhot.com/en/items/mh9dp4jxfdkykumowyl7m0xtu) — LessWrong
 - [Google DeepMind paper: 100 agents can vote to expose cheaters; after forming alliances, the mechanism is exploited instead](https://aisafetyhot.com/en/items/vkklms02ca29qlgwe0kuduhfa) — WeChat · QbitAI
+- [GPT-6 series models can complete steganographic message passing without CoT](https://aisafetyhot.com/en/items/mh9dp4jxfdkykumowyl7m0xtu) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
