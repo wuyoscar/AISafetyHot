@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-12
+## 今日 5 条 · 2026-12-13
 
-- [研究扫描 1.45 亿条 GitHub 文本，发现 2281 条隐藏 AI 指令，43 条属恶意攻击](https://aisafetyhot.com/items/kod77i46u4n3rxzt24vhv9ife) ——公众号 模安局
-- [OpenAI 为 ChatGPT 新增暴力风险警告与账户暂停机制](https://aisafetyhot.com/items/cb3iq6zjky9n95agwouyqgmbn) ——International Business Times
-- [Tracebit 测试：植入游戏关卡后攻击 AI 智能体完成目标少 21%](https://aisafetyhot.com/items/l2lq8l84bpe2lq2howxxtrj5b) ——Help Net Security AI
-- [GPT-6 系列模型可在无 CoT 下完成隐写消息传递](https://aisafetyhot.com/items/mh9dp4jxfdkykumowyl7m0xtu) ——LessWrong
-- [谷歌DeepMind论文：100个智能体能投票揪出作弊者，结盟后机制反被利用](https://aisafetyhot.com/items/vkklms02ca29qlgwe0kuduhfa) ——公众号 量子位
+- [CCS 2025\|中科院信工所RAG-WM：首个黑盒环境下抗攻击的检索增强生成大模型知识水印方案](https://aisafetyhot.com/items/tmv0wt48x9nmlqj8zrulazspf) ——公众号 为机器立心
+- [中国人民大学在 S&amp;P 2025 提出无需改动模型的对抗补丁防御方案](https://aisafetyhot.com/items/apysmvmebdjxyey6nda7y51vi) ——公众号 为机器立心
+- [西安交大在 S&amp;P 2025 综述数据集版权审计方法并对比其鲁棒性](https://aisafetyhot.com/items/y9en9xi467s7j4nujojto0ola) ——公众号 为机器立心
+- [谋划评估：Apollo Research 的嵌入评估项目](https://aisafetyhot.com/items/g028x8u2ow0ffluwlcl8188sf) ——AI Alignment Forum
+- [复旦与北大用32个循环Transformer验证：额外循环可能拉低准确率，读出时机也影响答案](https://aisafetyhot.com/items/p987wp0mzpxzr1duxxs1uhf2c) ——公众号 量子位
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

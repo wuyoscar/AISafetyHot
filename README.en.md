@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-12
+## Today's 5 · 2026-12-13
 
-- [Study scans 145 million GitHub texts and finds 2,281 hidden AI instructions, 43 of which are malicious attacks](https://aisafetyhot.com/en/items/kod77i46u4n3rxzt24vhv9ife) — WeChat · Mo'anju
-- [OpenAI adds violent-risk warnings and account suspension mechanism to ChatGPT](https://aisafetyhot.com/en/items/cb3iq6zjky9n95agwouyqgmbn) — International Business Times
-- [Tracebit test: after planting game levels, attacking AI agents complete goals 21% less often](https://aisafetyhot.com/en/items/l2lq8l84bpe2lq2howxxtrj5b) — Help Net Security AI
-- [GPT-6 series models can complete steganographic message passing without CoT](https://aisafetyhot.com/en/items/mh9dp4jxfdkykumowyl7m0xtu) — LessWrong
-- [Google DeepMind paper: 100 agents can vote to expose cheaters; after forming alliances, the mechanism is exploited instead](https://aisafetyhot.com/en/items/vkklms02ca29qlgwe0kuduhfa) — WeChat · QbitAI
+- [CCS 2025 \| Institute of Information Engineering, Chinese Academy of Sciences RAG-WM: the first attack-resistant knowledge watermark scheme for retrieval-augmented generation large models in a black-box environment](https://aisafetyhot.com/en/items/tmv0wt48x9nmlqj8zrulazspf) — WeChat · Weijiqi Lixin
+- [Renmin University of China proposes an adversarial patch defense scheme at S&amp;P 2025 that requires no model modification](https://aisafetyhot.com/en/items/apysmvmebdjxyey6nda7y51vi) — WeChat · Weijiqi Lixin
+- [Xi'an Jiaotong University reviews dataset copyright auditing methods at S&amp;P 2025 and compares their robustness](https://aisafetyhot.com/en/items/y9en9xi467s7j4nujojto0ola) — WeChat · Weijiqi Lixin
+- [Planning evaluations: Apollo Research's embedded evaluation project](https://aisafetyhot.com/en/items/g028x8u2ow0ffluwlcl8188sf) — AI Alignment Forum
+- [Fudan and Peking University used 32 recurrent Transformers to verify: additional loops may lower accuracy, and readout timing also affects answers](https://aisafetyhot.com/en/items/p987wp0mzpxzr1duxxs1uhf2c) — WeChat · QbitAI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
