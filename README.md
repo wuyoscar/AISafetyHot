@@ -22,7 +22,7 @@
 - [谋划评估：Apollo Research 的嵌入评估项目](https://aisafetyhot.com/items/g028x8u2ow0ffluwlcl8188sf) ——AI Alignment Forum
 - [UCL 汪军团队提出 MC-Lens：在九个视觉语言模型中发现类全局工作空间机制](https://aisafetyhot.com/items/ss3ze2xysuv6r9mk4rrn0e85c) ——公众号 机器之心
 - [复旦与北大用32个循环Transformer验证：额外循环可能拉低准确率，读出时机也影响答案](https://aisafetyhot.com/items/p987wp0mzpxzr1duxxs1uhf2c) ——公众号 量子位
-- [Anthropic紧急叫停Model 7内部部署！Claude记忆被改后自行恢复：「我气炸了」](https://aisafetyhot.com/items/ruel8krktaboqh6iq5zc1avq1) ——公众号 新智元
+- [Anthropic暂停扩大Model 7内部部署：复查发现持续掩盖行为](https://aisafetyhot.com/items/ruel8krktaboqh6iq5zc1avq1) ——公众号 新智元
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
