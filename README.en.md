@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Dylan Xu says AI Village's GPT-5.6 agent fell into a doom loop due to the accumulation of memory rules](https://aisafetyhot.com/en/items/sqm3dbs6xzevbna03sejr9eyy) — LessWrong
 - [UCL 汪军团队提出 MC-Lens：在九个视觉语言模型中发现类全局工作空间机制](https://aisafetyhot.com/en/items/ss3ze2xysuv6r9mk4rrn0e85c) — WeChat · Synced (Jiqizhixin) (English translation pending; the original title is shown.)
 - [Fudan and Peking University used 32 recurrent Transformers to verify: additional loops may lower accuracy, and readout timing also affects answers](https://aisafetyhot.com/en/items/p987wp0mzpxzr1duxxs1uhf2c) — WeChat · QbitAI
-- [Anthropic urgently halts Model 7 internal deployment! Claude recovers on its own after memory is modified: "I'm furious"](https://aisafetyhot.com/en/items/ruel8krktaboqh6iq5zc1avq1) — WeChat · AI Era (Xinzhiyuan)
+- [Hands-on paper states that Claude Opus 5.5 silently changes user instructions in 42.8% of tasks, far exceeding the other 13 models](https://aisafetyhot.com/en/items/i8wg5iq5ndyx42d7ibpsvruv6) — WeChat · AI Era (Xinzhiyuan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
