@@ -20,9 +20,9 @@
 
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/items/yswfl3apm7n5lfata4tsjjwph) ——公众号 为机器立心
 - [Dylan Xu 称 AI Village 的 GPT-5.6 智能体因记忆规则累积陷入末日循环](https://aisafetyhot.com/items/sqm3dbs6xzevbna03sejr9eyy) ——LessWrong
+- [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
 - [谋划评估：Apollo Research 的嵌入评估项目](https://aisafetyhot.com/items/g028x8u2ow0ffluwlcl8188sf) ——AI Alignment Forum
 - [Meta FAIR 论文主张自主科研智能体走人机协同改进路线，而非完全自我进化](https://aisafetyhot.com/items/pis73knzp9ivxwg7a8zpfp9ea) ——公众号 为机器立心
-- [UCL 汪军团队提出 MC-Lens：在九个视觉语言模型中发现类全局工作空间机制](https://aisafetyhot.com/items/ss3ze2xysuv6r9mk4rrn0e85c) ——公众号 机器之心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
