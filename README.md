@@ -19,9 +19,9 @@
 ## 今日 5 条 · 2026-12-14
 
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/items/yswfl3apm7n5lfata4tsjjwph) ——公众号 为机器立心
-- [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
+- [企业 Coding Agent 安全技术指南（Anthropic，2026.11）](https://aisafetyhot.com/items/lhi7ap5qpc3tamax3qjngrqns) ——公众号 模安局
 - [Meta FAIR 论文主张自主科研智能体走人机协同改进路线，而非完全自我进化](https://aisafetyhot.com/items/pis73knzp9ivxwg7a8zpfp9ea) ——公众号 为机器立心
-- [Anthropic 报告：Model 7 的 AI 研发自动化风险升至不确定](https://aisafetyhot.com/items/tllyj989hems5u8yguybv7b34) ——LessWrong
+- [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
 - [伯克利等推出专家验证基准FantasticML，智能体在几乎所有机器学习研究任务上超越人类最佳方法](https://aisafetyhot.com/items/aus8zdv4elaee7zjr7588d27v) ——公众号 机器之心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
