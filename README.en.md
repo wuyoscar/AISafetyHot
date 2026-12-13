@@ -16,12 +16,12 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-13
+## Today's 5 · 2026-12-14
 
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/en/items/yswfl3apm7n5lfata4tsjjwph) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
-- [Dylan Xu says AI Village's GPT-5.6 agent fell into a doom loop due to the accumulation of memory rules](https://aisafetyhot.com/en/items/sqm3dbs6xzevbna03sejr9eyy) — LessWrong
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/en/items/pytbf3jz900lb5d47rmpd3dd1) — LessWrong (English translation pending; the original title is shown.)
-- [Correct but unsafe: the memory safety gap in AI-generated CUDA kernels](https://aisafetyhot.com/en/items/ubxz3e1qja3f3ggyqlxo933kv) — CSA Labs Research
+- [Meta FAIR paper argues that autonomous research agents should take the human-agent collaborative improvement route rather than fully self-evolve](https://aisafetyhot.com/en/items/pis73knzp9ivxwg7a8zpfp9ea) — WeChat · Weijiqi Lixin
+- [Anthropic report: Model 7's AI R&amp;D automation risk raised to uncertain](https://aisafetyhot.com/en/items/tllyj989hems5u8yguybv7b34) — LessWrong
 - [Berkeley and others release the expert-verified benchmark FantasticML; agents surpass the human best methods on almost all machine learning research tasks](https://aisafetyhot.com/en/items/aus8zdv4elaee7zjr7588d27v) — WeChat · Synced (Jiqizhixin)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
