@@ -21,8 +21,8 @@
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/items/yswfl3apm7n5lfata4tsjjwph) ——公众号 为机器立心
 - [Dylan Xu 称 AI Village 的 GPT-5.6 智能体因记忆规则累积陷入末日循环](https://aisafetyhot.com/items/sqm3dbs6xzevbna03sejr9eyy) ——LessWrong
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
-- [谋划评估：Apollo Research 的嵌入评估项目](https://aisafetyhot.com/items/g028x8u2ow0ffluwlcl8188sf) ——AI Alignment Forum
-- [Anthropic暂停扩大Model 7内部部署：复查发现持续掩盖行为](https://aisafetyhot.com/items/ruel8krktaboqh6iq5zc1avq1) ——公众号 新智元
+- [正确但不安全：AI 生成 CUDA 内核的内存安全缺口](https://aisafetyhot.com/items/ubxz3e1qja3f3ggyqlxo933kv) ——CSA Labs Research
+- [伯克利等推出专家验证基准FantasticML，智能体在几乎所有机器学习研究任务上超越人类最佳方法](https://aisafetyhot.com/items/aus8zdv4elaee7zjr7588d27v) ——公众号 机器之心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
