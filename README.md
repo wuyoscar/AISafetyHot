@@ -16,12 +16,12 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-13
+## 今日 5 条 · 2026-12-14
 
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/items/yswfl3apm7n5lfata4tsjjwph) ——公众号 为机器立心
-- [Dylan Xu 称 AI Village 的 GPT-5.6 智能体因记忆规则累积陷入末日循环](https://aisafetyhot.com/items/sqm3dbs6xzevbna03sejr9eyy) ——LessWrong
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
-- [正确但不安全：AI 生成 CUDA 内核的内存安全缺口](https://aisafetyhot.com/items/ubxz3e1qja3f3ggyqlxo933kv) ——CSA Labs Research
+- [Meta FAIR 论文主张自主科研智能体走人机协同改进路线，而非完全自我进化](https://aisafetyhot.com/items/pis73knzp9ivxwg7a8zpfp9ea) ——公众号 为机器立心
+- [Anthropic 报告：Model 7 的 AI 研发自动化风险升至不确定](https://aisafetyhot.com/items/tllyj989hems5u8yguybv7b34) ——LessWrong
 - [伯克利等推出专家验证基准FantasticML，智能体在几乎所有机器学习研究任务上超越人类最佳方法](https://aisafetyhot.com/items/aus8zdv4elaee7zjr7588d27v) ——公众号 机器之心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
