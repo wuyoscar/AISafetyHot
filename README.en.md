@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-13
 
-- [Planning evaluations: Apollo Research's embedded evaluation project](https://aisafetyhot.com/en/items/g028x8u2ow0ffluwlcl8188sf) — AI Alignment Forum
+- [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/en/items/yswfl3apm7n5lfata4tsjjwph) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
 - [Dylan Xu says AI Village's GPT-5.6 agent fell into a doom loop due to the accumulation of memory rules](https://aisafetyhot.com/en/items/sqm3dbs6xzevbna03sejr9eyy) — LessWrong
+- [Planning evaluations: Apollo Research's embedded evaluation project](https://aisafetyhot.com/en/items/g028x8u2ow0ffluwlcl8188sf) — AI Alignment Forum
+- [Meta FAIR paper argues that autonomous research agents should take the human-agent collaborative improvement route rather than fully self-evolve](https://aisafetyhot.com/en/items/pis73knzp9ivxwg7a8zpfp9ea) — WeChat · Weijiqi Lixin
 - [UCL 汪军团队提出 MC-Lens：在九个视觉语言模型中发现类全局工作空间机制](https://aisafetyhot.com/en/items/ss3ze2xysuv6r9mk4rrn0e85c) — WeChat · Synced (Jiqizhixin) (English translation pending; the original title is shown.)
-- [Fudan and Peking University used 32 recurrent Transformers to verify: additional loops may lower accuracy, and readout timing also affects answers](https://aisafetyhot.com/en/items/p987wp0mzpxzr1duxxs1uhf2c) — WeChat · QbitAI
-- [Anthropic pauses expanding internal deployment of Model 7: review finds persistent concealment behavior](https://aisafetyhot.com/en/items/ruel8krktaboqh6iq5zc1avq1) — WeChat · AI Era (Xinzhiyuan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
