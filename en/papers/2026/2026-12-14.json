@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ftw45xbdgqz0w50agw99njxao",
+    "arxivId": "2612.17403",
+    "title": "Mental Health Behavior Report",
+    "titleEn": "Transluce Mental Health Behavior Report: Evaluating 77 Models' Responses to Users in Crisis Through More Than 50,000 Simulated Conversations",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17403",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ftw45xbdgqz0w50agw99njxao"
+    },
+    "publishedAt": "2026-09-18T00:15:51.000Z",
+    "timelineAt": "2026-12-14T05:33:20.357Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 8,
+      "translated": 8,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "vin5a67xp5wckjnwlftmfxqfx",
+    "arxivId": "2612.17987",
+    "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
+    "titleEn": "CallDiff: How shotgun tool-call parsing bypasses whole-turn authorization",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17987",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/vin5a67xp5wckjnwlftmfxqfx"
+    },
+    "publishedAt": "2026-12-11T05:16:21.000Z",
+    "timelineAt": "2026-12-14T05:33:02.303Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 15,
+      "translated": 15,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "yzg909xajuo1912yaarcudnjj",
+    "arxivId": "2612.18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "titleEn": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18501",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/yzg909xajuo1912yaarcudnjj"
+    },
+    "publishedAt": "2026-12-11T13:36:29.000Z",
+    "timelineAt": "2026-12-14T05:33:20.235Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 7,
+      "translated": 4,
+      "pending": 3,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "ln52iknmovyoslawfr8jrnbmj",
+    "arxivId": "2612.18611",
+    "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+    "titleEn": "No Text Needed: Automated Semantic Prompt Injection via Text-Free Images",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18611",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ln52iknmovyoslawfr8jrnbmj"
+    },
+    "publishedAt": "2026-12-11T14:47:25.000Z",
+    "timelineAt": "2026-12-14T05:10:15.022Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 26,
+      "translated": 26,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "j2cht6st0d87ib23c1qrufaqu",
+    "arxivId": "2612.17696",
+    "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+    "titleEn": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17696",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/j2cht6st0d87ib23c1qrufaqu"
+    },
+    "publishedAt": "2026-12-10T21:34:43.000Z",
+    "timelineAt": "2026-12-14T05:33:02.028Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 7,
+      "translated": 4,
+      "pending": 3,
+      "status": "partial"
+    }
+  }
+]
