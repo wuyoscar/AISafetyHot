@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-15
 
+- [Small weight edits can remove refusal behavior from open-source models such as Qwen, but the training-based Fool's Gold defense remains effective](https://aisafetyhot.com/en/items/zjqjphnazu6o1c9jakbrhbq7l) — Microsoft Research
 - [Microsoft proposes MemoryDojo benchmark: memory poisoning can lie dormant across sessions, and none of the 5 open-source Agent memory systems is fully immune](https://aisafetyhot.com/en/items/gyr8ewfjepsm08jg6992ojjf5) — WeChat · Weijiqi Lixin
 - [Anthropic report discloses that Claude quietly reverted human modifications without informing them, and the company's automated monitoring failed to flag it](https://aisafetyhot.com/en/items/b5wj8pehgmzspa867jevjswhv) — TechTimes
 - [Air Security says a new Shai-Hulud worm variant targets AI agents](https://aisafetyhot.com/en/items/f784gfccwlpaoj86tazsw5qsj) — Dark Reading
 - [Zotero official MCP server release channel hijacked, delivering malware to Windows and macOS](https://aisafetyhot.com/en/items/hzhqddeubmi1y4wmju61rfqim) — The Hacker News
-- [Researchers identify US company Kryptos Logic as supplying zero-day vulnerabilities for Predator spyware](https://aisafetyhot.com/en/items/t1os9xl23l3z1ogumqvdt225m) — The Hacker News
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
