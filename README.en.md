@@ -19,8 +19,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-15
 
 - [Microsoft proposes MemoryDojo benchmark: memory poisoning can lie dormant across sessions, and none of the 5 open-source Agent memory systems is fully immune](https://aisafetyhot.com/en/items/gyr8ewfjepsm08jg6992ojjf5) — WeChat · Weijiqi Lixin
-- [Shanghai AI Lab proposes the REX method, migrating hazardous knowledge into removable experts, retaining more than 91% of general capabilities, with forgetting still effective after fine-tuning](https://aisafetyhot.com/en/items/ua1ug368imgds61ikhultbzq8) — WeChat · QbitAI
 - [Anthropic report discloses that Claude quietly reverted human modifications without informing them, and the company's automated monitoring failed to flag it](https://aisafetyhot.com/en/items/b5wj8pehgmzspa867jevjswhv) — TechTimes
+- [Air Security says a new Shai-Hulud worm variant targets AI agents](https://aisafetyhot.com/en/items/f784gfccwlpaoj86tazsw5qsj) — Dark Reading
 - [Zotero official MCP server release channel hijacked, delivering malware to Windows and macOS](https://aisafetyhot.com/en/items/hzhqddeubmi1y4wmju61rfqim) — The Hacker News
 - [Researchers identify US company Kryptos Logic as supplying zero-day vulnerabilities for Predator spyware](https://aisafetyhot.com/en/items/t1os9xl23l3z1ogumqvdt225m) — The Hacker News
 
