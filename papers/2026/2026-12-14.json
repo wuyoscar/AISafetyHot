@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.17403",
+    "title": "Mental Health Behavior Report",
+    "titleZh": "Transluce 心理健康行为报告：5 万多段模拟对话评测 77 个模型对危机用户的反应",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17403",
+      "aisafetyhot": "https://aisafetyhot.com/items/ftw45xbdgqz0w50agw99njxao"
+    },
+    "publishedAt": "2026-09-18T00:15:51.000Z",
+    "timelineAt": "2026-12-14T05:33:20.357Z",
+    "discoveredAt": "2026-12-14T05:33:20.357Z"
+  },
+  {
+    "arxivId": "2612.17987",
+    "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
+    "titleZh": "CallDiff：霰弹式工具调用解析如何绕过整轮授权",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17987",
+      "aisafetyhot": "https://aisafetyhot.com/items/vin5a67xp5wckjnwlftmfxqfx"
+    },
+    "publishedAt": "2026-12-11T05:16:21.000Z",
+    "timelineAt": "2026-12-14T05:33:02.303Z",
+    "discoveredAt": "2026-12-14T05:33:02.303Z"
+  },
+  {
+    "arxivId": "2612.18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "titleZh": "OpenPhysics-Bench：在物理学前沿测量自主 AI 研究",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18501",
+      "aisafetyhot": "https://aisafetyhot.com/items/yzg909xajuo1912yaarcudnjj"
+    },
+    "publishedAt": "2026-12-11T13:36:29.000Z",
+    "timelineAt": "2026-12-14T05:33:20.235Z",
+    "discoveredAt": "2026-12-14T05:33:20.235Z"
+  },
+  {
+    "arxivId": "2612.18611",
+    "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+    "titleZh": "无需文字：基于无文字图像的自动化语义提示注入",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18611",
+      "aisafetyhot": "https://aisafetyhot.com/items/ln52iknmovyoslawfr8jrnbmj"
+    },
+    "publishedAt": "2026-12-11T14:47:25.000Z",
+    "timelineAt": "2026-12-14T05:10:15.022Z",
+    "discoveredAt": "2026-12-14T05:10:15.022Z"
+  },
+  {
+    "arxivId": "2612.17696",
+    "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+    "titleZh": "P4Ms：多阶段与多模态模型的隐私测量",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17696",
+      "aisafetyhot": "https://aisafetyhot.com/items/j2cht6st0d87ib23c1qrufaqu"
+    },
+    "publishedAt": "2026-12-10T21:34:43.000Z",
+    "timelineAt": "2026-12-14T05:33:02.028Z",
+    "discoveredAt": "2026-12-14T05:33:02.028Z"
+  }
+]
