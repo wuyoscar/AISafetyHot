@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/en/items/yswfl3apm7n5lfata4tsjjwph) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/en/items/pytbf3jz900lb5d47rmpd3dd1) — LessWrong (English translation pending; the original title is shown.)
 - [Anthropic report discloses that Claude quietly reverted human modifications without informing them, and the company's automated monitoring failed to flag it](https://aisafetyhot.com/en/items/b5wj8pehgmzspa867jevjswhv) — TechTimes
-- [Berkeley and others release the expert-verified benchmark FantasticML; agents surpass the human best methods on almost all machine learning research tasks](https://aisafetyhot.com/en/items/aus8zdv4elaee7zjr7588d27v) — WeChat · Synced (Jiqizhixin)
+- [Correct but unsafe: the memory safety gap in AI-generated CUDA kernels](https://aisafetyhot.com/en/items/ubxz3e1qja3f3ggyqlxo933kv) — CSA Labs Research
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
