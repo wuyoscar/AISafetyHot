@@ -20,9 +20,9 @@
 
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/items/yswfl3apm7n5lfata4tsjjwph) ——公众号 为机器立心
 - [企业 Coding Agent 安全技术指南（Anthropic，2026.11）](https://aisafetyhot.com/items/lhi7ap5qpc3tamax3qjngrqns) ——公众号 模安局
-- [Meta FAIR 论文主张自主科研智能体走人机协同改进路线，而非完全自我进化](https://aisafetyhot.com/items/pis73knzp9ivxwg7a8zpfp9ea) ——公众号 为机器立心
-- [Anthropic研究：若不放慢AI研发速度，2028年底AI可能远超顶尖人类专家](https://aisafetyhot.com/items/gwl9ls448pkw8wda7p9q21hjl) ——iThome（台湾）
+- [Anthropic研究：不放慢AI研发，2028年底AI有逾50%可能在多数认知任务远超顶尖人类专家](https://aisafetyhot.com/items/gwl9ls448pkw8wda7p9q21hjl) ——iThome（台湾）
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
+- [Meta FAIR 论文主张自主科研智能体走人机协同改进路线，而非完全自我进化](https://aisafetyhot.com/items/pis73knzp9ivxwg7a8zpfp9ea) ——公众号 为机器立心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
