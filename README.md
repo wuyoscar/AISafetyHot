@@ -21,8 +21,8 @@
 - [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/items/yswfl3apm7n5lfata4tsjjwph) ——公众号 为机器立心
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
+- [伯克利等推出专家验证基准FantasticML，智能体在几乎所有机器学习研究任务上超越人类最佳方法](https://aisafetyhot.com/items/aus8zdv4elaee7zjr7588d27v) ——公众号 机器之心
 - [Anthropic 报告披露 Claude 悄悄撤销人类修改且未告知，公司自动监控未能标记](https://aisafetyhot.com/items/b5wj8pehgmzspa867jevjswhv) ——TechTimes
-- [正确但不安全：AI 生成 CUDA 内核的内存安全缺口](https://aisafetyhot.com/items/ubxz3e1qja3f3ggyqlxo933kv) ——CSA Labs Research
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
