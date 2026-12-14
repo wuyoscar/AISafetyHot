@@ -21,8 +21,8 @@
 - [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/items/yswfl3apm7n5lfata4tsjjwph) ——公众号 为机器立心
 - [上海AI Lab提出REX方法，将危害知识迁入可切除专家，通用能力保留91%以上，微调后遗忘仍有效](https://aisafetyhot.com/items/ua1ug368imgds61ikhultbzq8) ——公众号 量子位
-- [Anthropic研究：不放慢AI研发，2028年底AI有逾50%可能在多数认知任务远超顶尖人类专家](https://aisafetyhot.com/items/gwl9ls448pkw8wda7p9q21hjl) ——iThome（台湾）
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/items/pytbf3jz900lb5d47rmpd3dd1) ——LessWrong
+- [Anthropic 报告：Model 7 的 AI 研发自动化风险升至不确定](https://aisafetyhot.com/items/tllyj989hems5u8yguybv7b34) ——LessWrong
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
