@@ -22,7 +22,7 @@
 - [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
 - [Anthropic 报告披露 Claude 悄悄撤销人类修改且未告知，公司自动监控未能标记](https://aisafetyhot.com/items/b5wj8pehgmzspa867jevjswhv) ——TechTimes
 - [Air Security 称 Shai-Hulud 蠕虫新变种瞄准 AI 智能体](https://aisafetyhot.com/items/f784gfccwlpaoj86tazsw5qsj) ——Dark Reading
-- [Zotero 官方 MCP 服务器发布渠道被劫持，向 Windows 和 macOS 投放恶意软件](https://aisafetyhot.com/items/hzhqddeubmi1y4wmju61rfqim) ——The Hacker News
+- [微软调查称 DEUTZ SerDia 更新通道供应链攻击或涉智能体框架，影响数百家机构](https://aisafetyhot.com/items/y4v61pomf2dlxcxibcqxkun8o) ——Microsoft Security
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
