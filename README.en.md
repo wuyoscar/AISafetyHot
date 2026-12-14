@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/en/items/yswfl3apm7n5lfata4tsjjwph) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
 - [Enterprise Coding Agent Security Technical Guide (Anthropic, 2026.11)](https://aisafetyhot.com/en/items/lhi7ap5qpc3tamax3qjngrqns) — WeChat · Mo'anju
-- [Meta FAIR paper argues that autonomous research agents should take the human-agent collaborative improvement route rather than fully self-evolve](https://aisafetyhot.com/en/items/pis73knzp9ivxwg7a8zpfp9ea) — WeChat · Weijiqi Lixin
-- [Anthropic research: If AI R&amp;D speed is not slowed, by the end of 2028 AI may far surpass top human experts](https://aisafetyhot.com/en/items/gwl9ls448pkw8wda7p9q21hjl) — iThome (Taiwan)
+- [Anthropic research: without slowing AI R&amp;D, by the end of 2028 there is a greater than 50% probability that AI will far surpass top human experts on most cognitive tasks](https://aisafetyhot.com/en/items/gwl9ls448pkw8wda7p9q21hjl) — iThome (Taiwan)
 - [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/en/items/pytbf3jz900lb5d47rmpd3dd1) — LessWrong (English translation pending; the original title is shown.)
+- [Meta FAIR paper argues that autonomous research agents should take the human-agent collaborative improvement route rather than fully self-evolve](https://aisafetyhot.com/en/items/pis73knzp9ivxwg7a8zpfp9ea) — WeChat · Weijiqi Lixin
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
