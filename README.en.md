@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Small weight edits can remove refusal behavior from open-source models such as Qwen, but the training-based Fool's Gold defense remains effective](https://aisafetyhot.com/en/items/zjqjphnazu6o1c9jakbrhbq7l) — Microsoft Research
 - [Microsoft proposes MemoryDojo benchmark: memory poisoning can lie dormant across sessions, and none of the 5 open-source Agent memory systems is fully immune](https://aisafetyhot.com/en/items/gyr8ewfjepsm08jg6992ojjf5) — WeChat · Weijiqi Lixin
+- [Perverse Learning: training a reward-hacking model so as not to train a reward-hacking model](https://aisafetyhot.com/en/items/q7gk6g34p8k2pe56zeed7h9su) — LessWrong
 - [Anthropic report discloses that Claude quietly reverted human modifications without informing them, and the company's automated monitoring failed to flag it](https://aisafetyhot.com/en/items/b5wj8pehgmzspa867jevjswhv) — TechTimes
-- [Air Security says a new Shai-Hulud worm variant targets AI agents](https://aisafetyhot.com/en/items/f784gfccwlpaoj86tazsw5qsj) — Dark Reading
-- [Microsoft investigation says DEUTZ SerDia update channel supply chain attack may involve agentic framework, affecting hundreds of organizations](https://aisafetyhot.com/en/items/y4v61pomf2dlxcxibcqxkun8o) — Microsoft Security
+- [Astra 6.3 system card reading](https://aisafetyhot.com/en/items/ycosy7z4t1pes2uuqqwaoxepk) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
