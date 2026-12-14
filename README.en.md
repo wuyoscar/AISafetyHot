@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-14
+## Today's 5 · 2026-12-15
 
 - [Microsoft proposes MemoryDojo benchmark: memory poisoning can lie dormant across sessions, and none of the 5 open-source Agent memory systems is fully immune](https://aisafetyhot.com/en/items/gyr8ewfjepsm08jg6992ojjf5) — WeChat · Weijiqi Lixin
-- [北航：只发1条指令就能劫持机器人！HALO攻击，戳破具身智能安全假象](https://aisafetyhot.com/en/items/yswfl3apm7n5lfata4tsjjwph) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
-- [Sid Black 实测：OLMo 3 7B 对话模型对基座仅补回约六七成损失差距](https://aisafetyhot.com/en/items/pytbf3jz900lb5d47rmpd3dd1) — LessWrong (English translation pending; the original title is shown.)
-- [Correct but unsafe: the memory safety gap in AI-generated CUDA kernels](https://aisafetyhot.com/en/items/ubxz3e1qja3f3ggyqlxo933kv) — CSA Labs Research
-- [Anthropic report: Model 7's AI R&amp;D automation risk raised to uncertain](https://aisafetyhot.com/en/items/tllyj989hems5u8yguybv7b34) — LessWrong
+- [Shanghai AI Lab proposes the REX method, migrating hazardous knowledge into removable experts, retaining more than 91% of general capabilities, with forgetting still effective after fine-tuning](https://aisafetyhot.com/en/items/ua1ug368imgds61ikhultbzq8) — WeChat · QbitAI
+- [Anthropic report discloses that Claude quietly reverted human modifications without informing them, and the company's automated monitoring failed to flag it](https://aisafetyhot.com/en/items/b5wj8pehgmzspa867jevjswhv) — TechTimes
+- [Zotero official MCP server release channel hijacked, delivering malware to Windows and macOS](https://aisafetyhot.com/en/items/hzhqddeubmi1y4wmju61rfqim) — The Hacker News
+- [Researchers identify US company Kryptos Logic as supplying zero-day vulnerabilities for Predator spyware](https://aisafetyhot.com/en/items/t1os9xl23l3z1ogumqvdt225m) — The Hacker News
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
