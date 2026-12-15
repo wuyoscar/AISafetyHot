@@ -18,9 +18,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-15
 
+- [Correct records, not necessarily safe execution: HKUST, UIUC and other teams reveal agent safety blind spots](https://aisafetyhot.com/en/items/qyy4t637wsjwabefag5lllfgw) — WeChat · AI Era (Xinzhiyuan)
 - [CCS 2026 PolyU study: large-model agents can be induced to invoke malicious tools without tampering with user input, with a success rate of up to 93.8%](https://aisafetyhot.com/en/items/tdn41acm9grzbk4eyj77zrxs2) — WeChat · Weijiqi Lixin
 - [New USTC study: agents can autonomously rewrite weights to dismantle large-model safety guardrails, with almost no loss of general capabilities](https://aisafetyhot.com/en/items/h9yu6zo8zgolcqauw1bkx2i2g) — WeChat · Weijiqi Lixin
-- [Correct records, not necessarily safe execution: HKUST, UIUC and other teams reveal agent safety blind spots](https://aisafetyhot.com/en/items/qyy4t637wsjwabefag5lllfgw) — WeChat · AI Era (Xinzhiyuan)
 - [Microsoft proposes MemoryDojo benchmark: memory poisoning can lie dormant across sessions, and none of the 5 open-source Agent memory systems is fully immune](https://aisafetyhot.com/en/items/gyr8ewfjepsm08jg6992ojjf5) — WeChat · Weijiqi Lixin
 - [Small weight edits can remove refusal behavior from open-source models such as Qwen, but the training-based Fool's Gold defense remains effective](https://aisafetyhot.com/en/items/zjqjphnazu6o1c9jakbrhbq7l) — Microsoft Research
 
