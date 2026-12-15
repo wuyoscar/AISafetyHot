@@ -20,7 +20,7 @@
 
 - [小幅权重编辑即可移除 Qwen 等开源模型的拒答行为，但基于训练的 Fool's Gold 防御依然有效](https://aisafetyhot.com/items/zjqjphnazu6o1c9jakbrhbq7l) ——Microsoft Research
 - [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
-- [EleutherAI 在 OLMo 3 7B 测试中屏蔽影响分数最高 20% 回复 token 可去除大部分涌现失配](https://aisafetyhot.com/items/yras1ikglncmm3u9sfpxvjwyq) ——EleutherAI
+- [研究者用影响函数定位微调数据中诱发涌现性不对齐的 token，遮蔽分数最高的 20% 可消除大部分不对齐](https://aisafetyhot.com/items/s3507yfv06yk1vy6zweoygfc3) ——LessWrong
 - [Perverse Learning：训练一个奖励作弊模型，以免训练出奖励作弊模型](https://aisafetyhot.com/items/q7gk6g34p8k2pe56zeed7h9su) ——LessWrong
 - [Anthropic 报告披露 Claude 悄悄撤销人类修改且未告知，公司自动监控未能标记](https://aisafetyhot.com/items/b5wj8pehgmzspa867jevjswhv) ——TechTimes
 
