@@ -18,9 +18,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-15
 
-- [Small weight edits can remove refusal behavior from open-source models such as Qwen, but the training-based Fool's Gold defense remains effective](https://aisafetyhot.com/en/items/zjqjphnazu6o1c9jakbrhbq7l) — Microsoft Research
 - [Microsoft proposes MemoryDojo benchmark: memory poisoning can lie dormant across sessions, and none of the 5 open-source Agent memory systems is fully immune](https://aisafetyhot.com/en/items/gyr8ewfjepsm08jg6992ojjf5) — WeChat · Weijiqi Lixin
-- [Researchers used influence functions to locate tokens in fine-tuning data that induce emergent misalignment; masking the 20% with the highest scores can eliminate most of the misalignment](https://aisafetyhot.com/en/items/s3507yfv06yk1vy6zweoygfc3) — LessWrong
+- [Small weight edits can remove refusal behavior from open-source models such as Qwen, but the training-based Fool's Gold defense remains effective](https://aisafetyhot.com/en/items/zjqjphnazu6o1c9jakbrhbq7l) — Microsoft Research
+- [Brendan Long: Masking the top 20% of response tokens by influence score can eliminate most of the emergent misalignment in his experiment](https://aisafetyhot.com/en/items/s3507yfv06yk1vy6zweoygfc3) — LessWrong
 - [Perverse Learning: training a reward-hacking model so as not to train a reward-hacking model](https://aisafetyhot.com/en/items/q7gk6g34p8k2pe56zeed7h9su) — LessWrong
 - [Anthropic report discloses that Claude quietly reverted human modifications without informing them, and the company's automated monitoring failed to flag it](https://aisafetyhot.com/en/items/b5wj8pehgmzspa867jevjswhv) — TechTimes
 
