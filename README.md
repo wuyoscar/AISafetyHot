@@ -18,9 +18,9 @@
 
 ## 今日 5 条 · 2026-12-15
 
-- [记录正确，执行未必安全：港科大、UIUC等团队揭示智能体安全盲区](https://aisafetyhot.com/items/qyy4t637wsjwabefag5lllfgw) ——公众号 新智元
 - [CCS 2026港理工研究：不用篡改用户输入即可诱导大模型智能体调用恶意工具，成功率最高93.8%](https://aisafetyhot.com/items/tdn41acm9grzbk4eyj77zrxs2) ——公众号 为机器立心
 - [中科大新研究：智能体可自主改写权重拆除大模型安全护栏，通用能力几乎无损](https://aisafetyhot.com/items/h9yu6zo8zgolcqauw1bkx2i2g) ——公众号 为机器立心
+- [记录正确，执行未必安全：港科大、UIUC等团队揭示智能体安全盲区](https://aisafetyhot.com/items/qyy4t637wsjwabefag5lllfgw) ——公众号 新智元
 - [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
 - [小幅权重编辑即可移除 Qwen 等开源模型的拒答行为，但基于训练的 Fool's Gold 防御依然有效](https://aisafetyhot.com/items/zjqjphnazu6o1c9jakbrhbq7l) ——Microsoft Research
 
