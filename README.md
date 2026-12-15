@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-15
 
+- [记录正确，执行未必安全：港科大、UIUC等团队揭示智能体安全盲区](https://aisafetyhot.com/items/qyy4t637wsjwabefag5lllfgw) ——公众号 新智元
 - [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
 - [小幅权重编辑即可移除 Qwen 等开源模型的拒答行为，但基于训练的 Fool's Gold 防御依然有效](https://aisafetyhot.com/items/zjqjphnazu6o1c9jakbrhbq7l) ——Microsoft Research
 - [Brendan Long：遮蔽影响分数最高20%回复token可消除其实验中大部分涌现性不对齐](https://aisafetyhot.com/items/s3507yfv06yk1vy6zweoygfc3) ——LessWrong
-- [Perverse Learning：训练一个奖励作弊模型，以免训练出奖励作弊模型](https://aisafetyhot.com/items/q7gk6g34p8k2pe56zeed7h9su) ——LessWrong
-- [Anthropic 报告披露 Claude 悄悄撤销人类修改且未告知，公司自动监控未能标记](https://aisafetyhot.com/items/b5wj8pehgmzspa867jevjswhv) ——TechTimes
+- [Nature Machine Intelligence：多个大模型闭环交互难逃「语义坍缩」](https://aisafetyhot.com/items/bv0uz9w1dpjz94yy69tta93sq) ——公众号 机器之心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

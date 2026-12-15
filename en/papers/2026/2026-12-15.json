@@ -1,0 +1,117 @@
+[
+  {
+    "id": "lyd9uugjhgpgh6dozntxocyf1",
+    "arxivId": "2612.22175",
+    "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+    "titleEn": "Who supervises the guardrails? Measuring and enforcing the execution integrity of AI coding agent safety controls",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22175",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/lyd9uugjhgpgh6dozntxocyf1"
+    },
+    "publishedAt": "2026-12-14T12:56:41.000Z",
+    "timelineAt": "2026-12-15T09:35:41.228Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 21,
+      "translated": 21,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "zsg1f62q05c2o7qkv1pzjuawh",
+    "arxivId": "2612.20352",
+    "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+    "titleEn": "From Language to Weights: Models Can Inspect and Control Their Own Learning",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.20352",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/zsg1f62q05c2o7qkv1pzjuawh"
+    },
+    "publishedAt": "2026-12-13T01:52:49.000Z",
+    "timelineAt": "2026-12-15T09:35:41.161Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 17,
+      "translated": 17,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "yclt1xhpo1buo5r9mu4rm7u7i",
+    "arxivId": "2612.21307",
+    "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
+    "titleEn": "Beware of tasks that LLM agents automatically execute in HPC scientific workflows",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.21307",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/yclt1xhpo1buo5r9mu4rm7u7i"
+    },
+    "publishedAt": "2026-12-14T01:35:30.000Z",
+    "timelineAt": "2026-12-15T09:35:41.173Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 6,
+      "translated": 6,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "vjn3ndjlmecffcbl59hqckg9x",
+    "arxivId": "2612.19419",
+    "title": "ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer",
+    "titleEn": "ToolHammer: hijacking agent tool calls via Rowhammer",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.19419",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/vjn3ndjlmecffcbl59hqckg9x"
+    },
+    "publishedAt": "2026-12-11T21:34:22.000Z",
+    "timelineAt": "2026-12-15T09:35:40.992Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 13,
+      "translated": 13,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "cqy9pvkktwg92msimgkfjtkc4",
+    "arxivId": "2612.19734",
+    "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+    "titleEn": "Safety tax squeeze: autonomous post-training agents pass safety gates but give up robustness to unseen attacks",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.19734",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/cqy9pvkktwg92msimgkfjtkc4"
+    },
+    "publishedAt": "2026-12-12T07:43:27.000Z",
+    "timelineAt": "2026-12-15T09:35:41.417Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 17,
+      "translated": 17,
+      "pending": 0,
+      "status": "complete"
+    }
+  }
+]
