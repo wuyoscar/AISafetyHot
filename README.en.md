@@ -18,8 +18,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-16
 
-- [New USTC study: agents can autonomously rewrite weights to dismantle large-model safety guardrails, with almost no loss of general capabilities](https://aisafetyhot.com/en/items/h9yu6zo8zgolcqauw1bkx2i2g) — WeChat · Weijiqi Lixin
 - [Correct records, not necessarily safe execution: HKUST, UIUC and other teams reveal agent safety blind spots](https://aisafetyhot.com/en/items/qyy4t637wsjwabefag5lllfgw) — WeChat · AI Era (Xinzhiyuan)
+- [New USTC study: agents can autonomously rewrite weights to dismantle large-model safety guardrails, with almost no loss of general capabilities](https://aisafetyhot.com/en/items/h9yu6zo8zgolcqauw1bkx2i2g) — WeChat · Weijiqi Lixin
 - [CCS 2026 PolyU study: large-model agents can be induced to invoke malicious tools without tampering with user input, with a success rate of up to 93.8%](https://aisafetyhot.com/en/items/tdn41acm9grzbk4eyj77zrxs2) — WeChat · Weijiqi Lixin
 - [Microsoft experiment used Claude Opus 5.5 to modify weights, and the HarmBench refusal rate of two Qwen models dropped to 0%](https://aisafetyhot.com/en/items/atsvk4ffovowq05z2544zy7xs) — AI Times (Korea)
 - [Google tightens third-party AI access to Gmail and other services, mandating a designated connection method](https://aisafetyhot.com/en/items/m3q1nw67lonxyh20bre9doour) — CNET Japan
