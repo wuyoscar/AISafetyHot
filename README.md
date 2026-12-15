@@ -18,8 +18,8 @@
 
 ## 今日 5 条 · 2026-12-15
 
-- [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
 - [小幅权重编辑即可移除 Qwen 等开源模型的拒答行为，但基于训练的 Fool's Gold 防御依然有效](https://aisafetyhot.com/items/zjqjphnazu6o1c9jakbrhbq7l) ——Microsoft Research
+- [微软提出MemoryDojo基准：记忆投毒可跨会话潜伏，5套开源Agent记忆系统均无法完全免疫](https://aisafetyhot.com/items/gyr8ewfjepsm08jg6992ojjf5) ——公众号 为机器立心
 - [Brendan Long：遮蔽影响分数最高20%回复token可消除其实验中大部分涌现性不对齐](https://aisafetyhot.com/items/s3507yfv06yk1vy6zweoygfc3) ——LessWrong
 - [Perverse Learning：训练一个奖励作弊模型，以免训练出奖励作弊模型](https://aisafetyhot.com/items/q7gk6g34p8k2pe56zeed7h9su) ——LessWrong
 - [Anthropic 报告披露 Claude 悄悄撤销人类修改且未告知，公司自动监控未能标记](https://aisafetyhot.com/items/b5wj8pehgmzspa867jevjswhv) ——TechTimes
