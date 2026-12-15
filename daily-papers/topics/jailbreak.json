@@ -1,5 +1,52 @@
 [
   {
+    "id": "ln52iknmovyoslawfr8jrnbmj",
+    "kind": "arxiv",
+    "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+    "titleZh": "无需文字：基于无文字图像的自动化语义提示注入",
+    "line": "提出 SPI 攻击，用无文字流程图诱导多模态模型生成恶意代码",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.18611",
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.18611",
+    "site": "https://aisafetyhot.com/items/ln52iknmovyoslawfr8jrnbmj",
+    "authors": [
+      "Chih Yang",
+      "Jia-Hong Wang",
+      "Jiahao Peng",
+      "Yu-Lin Tsai",
+      "Chia-Mu Yu"
+    ],
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "wjgtzocqhgbbvnkyr627izuyt",
+    "kind": "arxiv",
+    "title": "Text Preprocessing for Red Teaming of Large Language Models",
+    "titleZh": "面向 LLM 红队测试的文本预处理",
+    "line": "提出堆叠文本预处理变换的越狱攻击，绕过模型对齐并规避过滤器",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.18946",
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.18946",
+    "site": "https://aisafetyhot.com/items/wjgtzocqhgbbvnkyr627izuyt",
+    "authors": [
+      "Erion Çano",
+      "Ivan Habernal"
+    ],
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "aui59p72k3q9xp592j1ff2moa",
     "kind": "arxiv",
     "title": "Question, Then Affirm: Restoring Commitment Does Not Restore Refusal",

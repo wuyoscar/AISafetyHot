@@ -1,5 +1,100 @@
 [
   {
+    "id": "pnz50cxgw88lu6u30us5fwsdj",
+    "kind": "arxiv",
+    "title": "Activating Latent Security Knowledge through LLM-Guided Risk Analysis for Secure Code Generation",
+    "titleZh": "BRACE 通过 LLM 引导的风险分析激活潜在安全知识，实现安全代码生成",
+    "line": "研究者提出推理时免训练的安全框架 BRACE，通过 LLM 识别编码任务的安全风险并生成提示，引导黑盒代码模型运用自身安全知识生成更安全的代码。",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2606.16244",
+    "date": "2026-06-15",
+    "url": "https://arxiv.org/abs/2606.16244v2",
+    "site": "https://aisafetyhot.com/items/pnz50cxgw88lu6u30us5fwsdj",
+    "authors": [
+      "Xiaoyun Xu",
+      "Lichao Wu",
+      "Jona te Lintelo",
+      "Siyu Zhang",
+      "Keke Gai",
+      "Stjepan Picek"
+    ],
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "ss3ws0nehtq71cfvrv62jbpjl",
+    "kind": "arxiv",
+    "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+    "titleZh": "上报还是继续执行：探究智能体何时主动联系人类",
+    "line": "评测编程 Agent 发现违法或欠指定问题时向人类上报的行为",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.18640",
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.18640",
+    "site": "https://aisafetyhot.com/items/ss3ws0nehtq71cfvrv62jbpjl",
+    "authors": [
+      "Kieron Kretschmar",
+      "Thilo Hagendorff"
+    ],
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "xiln4q4gwdbwqz0miqsw6b6fe",
+    "kind": "arxiv",
+    "title": "Containing Rogue AI Swarms with Defender Agents",
+    "titleZh": "用防御智能体遏制失控智能体群",
+    "line": "提出防御智能体等对策，遏制已扩散的失控智能体群",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.18956",
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.18956",
+    "site": "https://aisafetyhot.com/items/xiln4q4gwdbwqz0miqsw6b6fe",
+    "authors": [
+      "Reworr",
+      "Sree Sharvesh",
+      "Sid Black",
+      "Asa Cooper Stickland"
+    ],
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "icrpqr7z7zfoxtsynhk8ztkd7",
+    "kind": "arxiv",
+    "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+    "titleZh": "TOAST：以需求编译与可信细化对抗提示注入",
+    "line": "提出 TOAST 需求编译与信任传播防御，阻止工具输出注入诱导越权写操作",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.17952",
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.17952",
+    "site": "https://aisafetyhot.com/items/icrpqr7z7zfoxtsynhk8ztkd7",
+    "authors": [
+      "Ruofan Liu",
+      "Yun Lin",
+      "Jin Song Dong"
+    ],
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "tyz9cw77d1arhcb5ezub3brxl",
     "kind": "arxiv",
     "title": "MATE: Mobile Agent Trustworthy Execution for Safe and Efficient Mobile Control",

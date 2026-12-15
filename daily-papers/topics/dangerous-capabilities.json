@@ -1,5 +1,30 @@
 [
   {
+    "id": "iclr:2026:rXLRyJXSCy",
+    "kind": "conference",
+    "title": "Estimating Worst-Case Frontier Risks of Open-Weight LLMs",
+    "titleZh": "估算开源权重 LLM 的最坏情况前沿风险",
+    "line": "对 gpt-oss 做恶意微调以最大化生物与网络能力，结果显示其不及 o3、未显著推进开源前沿，作者据此认为发布带来的净新增危害有限。",
+    "topics": [
+      {
+        "slug": "dangerous-capabilities",
+        "name": "危险能力"
+      }
+    ],
+    "venue": "ICLR 2026 Poster",
+    "date": null,
+    "url": "https://openreview.net/forum?id=rXLRyJXSCy",
+    "site": null,
+    "authors": [
+      "Eric Wallace",
+      "Olivia Watkins",
+      "Miles Wang",
+      "Kai Chen",
+      "Chris Koch"
+    ],
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "iclr:2026:viBAbg9ihM",
     "kind": "conference",
     "title": "Eliciting Harmful Capabilities by Fine-Tuning on Safeguarded Outputs",
