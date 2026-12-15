@@ -39,8 +39,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 17,
-      "translated": 17,
+      "total": 73,
+      "translated": 73,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "yclt1xhpo1buo5r9mu4rm7u7i",
     "arxivId": "2612.21307",
     "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
-    "titleEn": "Beware of tasks that LLM agents automatically execute in HPC scientific workflows",
+    "titleEn": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,10 +62,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 6,
-      "translated": 6,
-      "pending": 0,
-      "status": "complete"
+      "total": 47,
+      "translated": 46,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
