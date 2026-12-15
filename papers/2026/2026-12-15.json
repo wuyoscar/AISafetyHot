@@ -2,7 +2,7 @@
   {
     "arxivId": "2612.22175",
     "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
-    "titleZh": "谁来监督护栏？度量并强制执行 AI 编码智能体安全控制的执行完整性",
+    "titleZh": "谁来守卫守卫者？度量并强制保障 AI 编码智能体安全控制的执行完整性",
     "authors": [],
     "category": null,
     "selected": true,
@@ -20,7 +20,7 @@
   {
     "arxivId": "2612.20352",
     "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
-    "titleZh": "从语言到权重：模型能够检查并控制自己的学习",
+    "titleZh": "从语言到权重：模型能够检视并控制自身学习",
     "authors": [],
     "category": null,
     "selected": true,
@@ -74,7 +74,7 @@
   {
     "arxivId": "2612.19734",
     "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
-    "titleZh": "安全税挤压：自主后训练智能体通过安全门控却放弃对未见攻击的鲁棒性",
+    "titleZh": "安全税挤压：自主后训练智能体通过安全门禁却放弃对未见攻击的鲁棒性",
     "authors": [],
     "category": null,
     "selected": true,

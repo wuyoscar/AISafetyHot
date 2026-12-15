@@ -3,7 +3,7 @@
     "id": "lyd9uugjhgpgh6dozntxocyf1",
     "arxivId": "2612.22175",
     "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
-    "titleEn": "Who supervises the guardrails? Measuring and enforcing the execution integrity of AI coding agent safety controls",
+    "titleEn": "Who guards the guards? Measuring and enforcing the execution integrity of AI coding agent safety controls",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -26,7 +26,7 @@
     "id": "zsg1f62q05c2o7qkv1pzjuawh",
     "arxivId": "2612.20352",
     "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
-    "titleEn": "From Language to Weights: Models Can Inspect and Control Their Own Learning",
+    "titleEn": "From language to weights: models can inspect and control their own learning",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -95,7 +95,7 @@
     "id": "cqy9pvkktwg92msimgkfjtkc4",
     "arxivId": "2612.19734",
     "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
-    "titleEn": "Safety tax squeeze: autonomous post-training agents pass safety gates but give up robustness to unseen attacks",
+    "titleEn": "Safety tax squeeze: autonomous post-training agents pass safety gates yet give up robustness to unseen attacks",
     "summary": null,
     "quickRead": null,
     "links": {
