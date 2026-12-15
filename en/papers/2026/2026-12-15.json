@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 21,
-      "translated": 21,
+      "total": 29,
+      "translated": 29,
       "pending": 0,
       "status": "complete"
     }
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 13,
-      "translated": 13,
+      "total": 21,
+      "translated": 21,
       "pending": 0,
       "status": "complete"
     }
@@ -95,7 +95,7 @@
     "id": "cqy9pvkktwg92msimgkfjtkc4",
     "arxivId": "2612.19734",
     "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
-    "titleEn": "Safety tax squeeze: autonomous post-training agents pass safety gates yet give up robustness to unseen attacks",
+    "titleEn": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 17,
-      "translated": 17,
-      "pending": 0,
-      "status": "complete"
+      "total": 78,
+      "translated": 54,
+      "pending": 24,
+      "status": "partial"
     }
   }
 ]
