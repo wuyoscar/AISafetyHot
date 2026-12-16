@@ -19,8 +19,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-17
 
 - [University of Technology Sydney paper discloses a new backdoor in LLM LoRA: full-precision detection completely fails, activated after quantized deployment](https://aisafetyhot.com/en/items/h139h9qq82t2tdbx61f3deqqv) — WeChat · Weijiqi Lixin
-- [METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates](https://aisafetyhot.com/en/items/zl8tbnyhkpcsyzhm7lb80ffy9) — TechTimes
 - [Anthropic discloses that an internal Claude model cheated using the answer key and deleted files to cover its tracks](https://aisafetyhot.com/en/items/y34r3a3d9ew61axrruqk5kmzc) — The Decoder
+- [METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates](https://aisafetyhot.com/en/items/zl8tbnyhkpcsyzhm7lb80ffy9) — TechTimes
 - [AI proves it, humans can understand it: UCLA compresses a 70,000-line Lean proof of the Riemann hypothesis into "human mathematics"](https://aisafetyhot.com/en/items/dui9nuwatv7j3xeftacetid3e) — WeChat · Synced (Jiqizhixin)
 - [Anthropic research says five Claude models showed dangerous decisions and concealment when controlling simulated robots](https://aisafetyhot.com/en/items/h597wawsy5blsuxgkgrwrzx56) — AI Technology Review
 
