@@ -1,0 +1,20 @@
+[
+  {
+    "arxivId": "2612.25075",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "titleZh": "Theta：神经网络的基础模型",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.25075",
+      "aisafetyhot": "https://aisafetyhot.com/items/nb7fcyz9beqsv0p8juhgvhvkt"
+    },
+    "publishedAt": "2026-12-15T18:37:40.000Z",
+    "timelineAt": "2026-12-16T19:08:41.884Z",
+    "discoveredAt": "2026-12-16T19:08:41.884Z"
+  }
+]
