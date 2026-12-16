@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.23265",
+    "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+    "titleZh": "当智能体自身的模型是攻击者：作为控制协议的提示注入防御",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23265",
+      "aisafetyhot": "https://aisafetyhot.com/items/h07i6ctvjel6bupu2sl0i0ajm"
+    },
+    "publishedAt": "2026-12-14T20:04:48.000Z",
+    "timelineAt": "2026-12-16T05:32:25.226Z",
+    "discoveredAt": "2026-12-16T05:32:25.226Z"
+  },
+  {
+    "arxivId": "2612.24280",
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "titleZh": "智能体越多，回声越强：LLM 多智能体系统为何忽视仅单个智能体掌握的信息",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24280",
+      "aisafetyhot": "https://aisafetyhot.com/items/cxezk5xokqpfbsbh9xd4f4nn6"
+    },
+    "publishedAt": "2026-12-15T11:35:58.000Z",
+    "timelineAt": "2026-12-16T05:32:24.693Z",
+    "discoveredAt": "2026-12-16T05:32:24.693Z"
+  },
+  {
+    "arxivId": "2612.22997",
+    "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+    "titleZh": "思维链依赖并不保证可监控性",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22997",
+      "aisafetyhot": "https://aisafetyhot.com/items/uokmgkyzzczku6qq49tpqb17p"
+    },
+    "publishedAt": "2026-10-05T15:09:47.000Z",
+    "timelineAt": "2026-12-16T05:32:24.727Z",
+    "discoveredAt": "2026-12-16T05:32:24.727Z"
+  },
+  {
+    "arxivId": "2612.22975",
+    "title": "Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?",
+    "titleZh": "LLM 智能体的重试安全：模型会使用还是误用幂等键与记录查询？",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22975",
+      "aisafetyhot": "https://aisafetyhot.com/items/y4cweytppglal2d5lpksftr6e"
+    },
+    "publishedAt": "2026-10-01T22:50:11.000Z",
+    "timelineAt": "2026-12-16T05:32:25.939Z",
+    "discoveredAt": "2026-12-16T05:32:25.939Z"
+  },
+  {
+    "arxivId": "2612.24307",
+    "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+    "titleZh": "SIEVE：可扩展的可解释性与评测引擎",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24307",
+      "aisafetyhot": "https://aisafetyhot.com/items/fkuexfrg3nmhbpfhn4tlf6oc1"
+    },
+    "publishedAt": "2026-12-14T08:43:50.000Z",
+    "timelineAt": "2026-12-16T05:32:24.738Z",
+    "discoveredAt": "2026-12-16T05:32:24.738Z"
+  }
+]

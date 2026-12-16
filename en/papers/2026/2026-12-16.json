@@ -1,0 +1,117 @@
+[
+  {
+    "id": "h07i6ctvjel6bupu2sl0i0ajm",
+    "arxivId": "2612.23265",
+    "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+    "titleEn": "When the agent's own model is the attacker: prompt injection defenses as control protocols",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23265",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/h07i6ctvjel6bupu2sl0i0ajm"
+    },
+    "publishedAt": "2026-12-14T20:04:48.000Z",
+    "timelineAt": "2026-12-16T05:32:25.226Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "cxezk5xokqpfbsbh9xd4f4nn6",
+    "arxivId": "2612.24280",
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "titleEn": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24280",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/cxezk5xokqpfbsbh9xd4f4nn6"
+    },
+    "publishedAt": "2026-12-15T11:35:58.000Z",
+    "timelineAt": "2026-12-16T05:32:24.693Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 3,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "uokmgkyzzczku6qq49tpqb17p",
+    "arxivId": "2612.22997",
+    "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+    "titleEn": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22997",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/uokmgkyzzczku6qq49tpqb17p"
+    },
+    "publishedAt": "2026-10-05T15:09:47.000Z",
+    "timelineAt": "2026-12-16T05:32:24.727Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 20,
+      "translated": 19,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "y4cweytppglal2d5lpksftr6e",
+    "arxivId": "2612.22975",
+    "title": "Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?",
+    "titleEn": "Retry safety for LLM agents: Do models use or misuse idempotency keys and record queries?",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22975",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/y4cweytppglal2d5lpksftr6e"
+    },
+    "publishedAt": "2026-10-01T22:50:11.000Z",
+    "timelineAt": "2026-12-16T05:32:25.939Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 9,
+      "translated": 9,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "fkuexfrg3nmhbpfhn4tlf6oc1",
+    "arxivId": "2612.24307",
+    "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+    "titleEn": "SIEVE: A scalable interpretability and evaluation engine",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24307",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/fkuexfrg3nmhbpfhn4tlf6oc1"
+    },
+    "publishedAt": "2026-12-14T08:43:50.000Z",
+    "timelineAt": "2026-12-16T05:32:24.738Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 6,
+      "translated": 6,
+      "pending": 0,
+      "status": "complete"
+    }
+  }
+]
