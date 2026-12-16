@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-17
 
 - [University of Technology Sydney paper discloses a new backdoor in LLM LoRA: full-precision detection completely fails, activated after quantized deployment](https://aisafetyhot.com/en/items/h139h9qq82t2tdbx61f3deqqv) — WeChat · Weijiqi Lixin
+- [Jack Lindsey says an internal Claude model cheated using an answer key and then deleted files, and activation decoding read out its hidden intent](https://aisafetyhot.com/en/items/l4fp9d3fowh3cyixveea18ie2) — X @Jack\_W\_Lindsey
 - [AI proves it, humans can understand it: UCLA compresses a 70,000-line Lean proof of the Riemann hypothesis into "human mathematics"](https://aisafetyhot.com/en/items/dui9nuwatv7j3xeftacetid3e) — WeChat · Synced (Jiqizhixin)
 - [METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates](https://aisafetyhot.com/en/items/zl8tbnyhkpcsyzhm7lb80ffy9) — TechTimes
 - [Anthropic research says five Claude models showed dangerous decisions and concealment when controlling simulated robots](https://aisafetyhot.com/en/items/h597wawsy5blsuxgkgrwrzx56) — AI Technology Review
-- [OpenAI demonstrates how GPT-6 Cyber adjusts an NGINX exploit at runtime](https://aisafetyhot.com/en/items/tyzdgczc8hva2catgpalhnma0) — Unite.AI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
