@@ -3,7 +3,7 @@
     "id": "yf03hm0ncbd5u6oje49qu6yva",
     "arxivId": "2612.14376",
     "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
-    "titleEn": "AuthorityKV: Preventing Authority Reversal in KV-Cache Compression",
+    "titleEn": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,17 +16,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 74,
-      "translated": 74,
-      "pending": 0,
-      "status": "complete"
+      "total": 73,
+      "translated": 72,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "dpz501c509q5iqeymsk19clxo",
     "arxivId": "2612.14954",
     "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
-    "titleEn": "Permeation Steering: Implicitly Steering LLM Behavior Through Context",
+    "titleEn": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 67,
-      "translated": 67,
-      "pending": 0,
-      "status": "complete"
+      "total": 66,
+      "translated": 64,
+      "pending": 2,
+      "status": "partial"
     }
   },
   {
