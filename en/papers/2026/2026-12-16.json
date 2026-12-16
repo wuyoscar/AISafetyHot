@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 68,
-      "translated": 68,
+      "total": 69,
+      "translated": 69,
       "pending": 0,
       "status": "complete"
     }
@@ -26,7 +26,7 @@
     "id": "cxezk5xokqpfbsbh9xd4f4nn6",
     "arxivId": "2612.24280",
     "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-    "titleEn": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "titleEn": "The more agents, the stronger the echo: Why LLM multi-agent systems ignore information held by only a single agent",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,9 +40,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 65,
-      "translated": 64,
-      "pending": 1,
-      "status": "partial"
+      "translated": 65,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 73,
-      "translated": 73,
+      "total": 75,
+      "translated": 75,
       "pending": 0,
       "status": "complete"
     }
