@@ -18,10 +18,10 @@
 
 ## 今日 5 条 · 2026-12-16
 
-- [中科大新研究：智能体可自主改写权重拆除大模型安全护栏，通用能力几乎无损](https://aisafetyhot.com/items/h9yu6zo8zgolcqauw1bkx2i2g) ——公众号 为机器立心
 - [记录正确，执行未必安全：港科大、UIUC等团队揭示智能体安全盲区](https://aisafetyhot.com/items/qyy4t637wsjwabefag5lllfgw) ——公众号 新智元
 - [CCS 2026港理工研究：不用篡改用户输入即可诱导大模型智能体调用恶意工具，成功率最高93.8%](https://aisafetyhot.com/items/tdn41acm9grzbk4eyj77zrxs2) ——公众号 为机器立心
 - [微软实验用 Claude Opus 5.5 修改权重，两款 Qwen 模型 HarmBench 拒答率降至 0%](https://aisafetyhot.com/items/atsvk4ffovowq05z2544zy7xs) ——AI타임스
+- [中科大新研究：智能体可自主改写权重拆除大模型安全护栏，通用能力几乎无损](https://aisafetyhot.com/items/h9yu6zo8zgolcqauw1bkx2i2g) ——公众号 为机器立心
 - [Google 收紧第三方 AI 对 Gmail 等服务的访问，强制使用指定连接方式](https://aisafetyhot.com/items/m3q1nw67lonxyh20bre9doour) ——CNET Japan
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
