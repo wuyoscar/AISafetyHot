@@ -1,5 +1,31 @@
 [
   {
+    "id": "neurips:2026:4UOY7tvEhc",
+    "kind": "conference",
+    "title": "On the Fragility of Latent Knowledge: Layer-wise Influence under Unlearning in Large Language Model",
+    "titleZh": "潜在知识的脆弱性：大模型遗忘下的逐层影响",
+    "line": "分析 LLM 遗忘中保留知识的逐层脆弱性，提出免训练的组件级替换遗忘框架 CRU，通过恢复脆弱层改善遗忘与保留的权衡。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/155587",
+    "site": null,
+    "authors": [
+      "Jianing Zhu",
+      "Zongze Li",
+      "Chandler Squires",
+      "Qizhou Wang",
+      "Bo Han",
+      "Pradeep Ravikumar"
+    ],
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "neurips:2026:iZVoJOJLSL",
     "kind": "conference",
     "title": "A Private Empirical Defense Against Privacy Audits",

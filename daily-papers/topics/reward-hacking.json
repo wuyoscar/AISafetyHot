@@ -1,5 +1,28 @@
 [
   {
+    "id": "e1e8jilq6bsq9ut0ilctpkboz",
+    "kind": "arxiv",
+    "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+    "titleZh": "RL 中奖励作弊监测探针设计细微差别的实证研究",
+    "line": "比较激活探针设计因素对抑制 GRPO 奖励作弊的影响",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "arXiv 2612.23605",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.23605",
+    "site": "https://aisafetyhot.com/items/e1e8jilq6bsq9ut0ilctpkboz",
+    "authors": [
+      "Siddharth Gadepalli",
+      "Lan Dinh",
+      "Arnav Mahajan"
+    ],
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "mzlygmjs5x6i41vd8jzf32uhy",
     "kind": "arxiv",
     "title": "Singularity-Bench: Can Agents Build Agents?",
