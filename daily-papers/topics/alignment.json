@@ -1,5 +1,27 @@
 [
   {
+    "id": "icml:2026:3U1l24EDvL",
+    "kind": "conference",
+    "title": "Pressure Reveals Character: Behavioural Alignment Evaluation at Depth",
+    "titleZh": "压力揭示本性：深度行为对齐评估",
+    "line": "构建覆盖诚实、安全、可纠正性、谋划等六类共904个多轮压力场景的对齐基准，评估24个前沿模型，发现即使顶尖模型在特定类别也有缺口，且对齐表现为统一构念。",
+    "topics": [
+      {
+        "slug": "alignment",
+        "name": "对齐"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=3U1l24EDvL",
+    "site": null,
+    "authors": [
+      "Nora Petrova",
+      "John Burden"
+    ],
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "iclr:2026:FONB5dIxSB",
     "kind": "conference",
     "title": "Humanline: Online Alignment as Perceptual Loss",
