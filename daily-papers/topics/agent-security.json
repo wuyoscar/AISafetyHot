@@ -1,5 +1,58 @@
 [
   {
+    "id": "egaafbkkfp59s13qofkwtpvbo",
+    "kind": "arxiv",
+    "title": "Efficient and Sound Probabilistic Verification for AI Agents",
+    "titleZh": "面向 AI 智能体的高效且可靠的概率验证",
+    "line": "提出基于分布鲁棒优化的概率验证框架，为智能体轨迹计算策略违规概率的健全上界",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2606.20510",
+    "date": "2026-06-18",
+    "url": "https://arxiv.org/abs/2606.20510v1",
+    "site": "https://aisafetyhot.com/items/egaafbkkfp59s13qofkwtpvbo",
+    "authors": [
+      "Alaia Solko-Breslin",
+      "Pramod Kaushik Mudrakarta",
+      "Mihai Christodorescu",
+      "Somesh Jha",
+      "Krishnamurthy Dj Dvijotham"
+    ],
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "o5wpr5r8ftvzyelti9olyucex",
+    "kind": "arxiv",
+    "title": "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
+    "titleZh": "ToolPrivBench：LLM Agent 在低权限工具足够时仍倾向选择高权限工具",
+    "line": "构建 TOOLPRIVBENCH 评测 Agent 过度特权工具选择，并提出特权感知后训练缓解",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2606.20023",
+    "date": "2026-06-18",
+    "url": "https://arxiv.org/abs/2606.20023v2",
+    "site": "https://aisafetyhot.com/items/o5wpr5r8ftvzyelti9olyucex",
+    "authors": [
+      "Kaiyue Yang",
+      "Yuyan Bu",
+      "Jingwei Yi",
+      "Yuchi Wang",
+      "Biyu Zhou",
+      "Juntao Dai",
+      "Songlin Hu",
+      "Yaodong Yang"
+    ],
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "pnz50cxgw88lu6u30us5fwsdj",
     "kind": "arxiv",
     "title": "Activating Latent Security Knowledge through LLM-Guided Risk Analysis for Secure Code Generation",

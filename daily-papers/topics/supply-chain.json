@@ -1,0 +1,27 @@
+[
+  {
+    "id": "icml:2026:jEQQBE30m1",
+    "kind": "conference",
+    "title": "Scam2Prompt: A Scalable Framework for Auditing Malicious Scam Endpoints in Production LLMs",
+    "titleZh": "Scam2Prompt：审计生产级LLM复现恶意诈骗端点的框架",
+    "line": "自动爬取诈骗网站并生成良性编程提示，测试发现7个2025年模型的恶意代码生成率达12.9%-47.3%，现有护栏防护有限。",
+    "topics": [
+      {
+        "slug": "supply-chain",
+        "name": "供应链安全"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=jEQQBE30m1",
+    "site": null,
+    "authors": [
+      "Zhiyang Chen",
+      "Tara Saba",
+      "Xun Deng",
+      "Xujie Si",
+      "Fan Long"
+    ],
+    "pushedOn": "2026-12-16"
+  }
+]
