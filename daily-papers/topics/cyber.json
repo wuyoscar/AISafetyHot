@@ -1,5 +1,59 @@
 [
   {
+    "id": "ase:2026:e01c2946-c7f4-45ee-b8f8-891a7894b67e",
+    "kind": "conference",
+    "title": "CtxFuzz: Context-Aware Directed Fuzzing via Runtime Fuzzer-Agent Cooperation",
+    "titleZh": "CtxFuzz：通过模糊测试器与智能体运行时协作的上下文感知定向模糊测试",
+    "line": "提出CtxFuzz，让LLM智能体与覆盖率引导模糊测试器迭代交换触发缺陷的上下文，在AIxCC决赛62个漏洞中触发61个（其中29个现有定向模糊测试器无法触发），并发现2个零日漏洞。",
+    "topics": [
+      {
+        "slug": "cyber",
+        "name": "AI 与网络攻防"
+      }
+    ],
+    "venue": "ASE 2026",
+    "date": null,
+    "url": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/35/CtxFuzz-Context-Aware-Directed-Fuzzing-via-Runtime-Fuzzer-Agent-Cooperation",
+    "site": null,
+    "authors": [
+      "Jiho Kim",
+      "Dongkwan Kim",
+      "HyungSeok Han",
+      "Youngjoon Kim",
+      "Soyeon Park",
+      "Sangwoo Ji",
+      "Joshua Wang",
+      "Dae R. Jeong",
+      "Taesoo Kim"
+    ],
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "issta:2026:f394942f-5a68-4b5f-8d17-722df61d43bc",
+    "kind": "conference",
+    "title": "Is \"Knowing It's Malicious'' Enough? Evaluating LLMs for Fine-Grained Malware Behavior Auditing",
+    "titleZh": "评估 LLM 进行细粒度恶意软件行为审计的能力",
+    "line": "提出 MalEval 框架评测 7 个主流 LLM 的恶意软件审计推理保真度，发现模型依赖表面线索、难以组合分散事实成攻击链且对上下文表述敏感。",
+    "topics": [
+      {
+        "slug": "cyber",
+        "name": "AI 与网络攻防"
+      }
+    ],
+    "venue": "ISSTA 2026",
+    "date": null,
+    "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/96/Is-Knowing-It-s-Malicious-Enough-Evaluating-LLMs-for-Fine-Grained-Malware-Behavio",
+    "site": null,
+    "authors": [
+      "Xinran Zheng",
+      "Xingzhi Qian",
+      "Yiling He",
+      "Shuo Yang",
+      "Lorenzo Cavallaro"
+    ],
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "icse:2026:ea824b23-9911-4788-97cd-1c332df869be",
     "kind": "conference",
     "title": "Agentic Predicates Reasoning for Directed Fuzzing",

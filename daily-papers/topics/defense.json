@@ -1,5 +1,85 @@
 [
   {
+    "id": "puc5b7r3jrnsivbsgkpuc89ug",
+    "kind": "arxiv",
+    "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+    "titleZh": "面向推理时越狱防御的多模态权威路由",
+    "line": "提出多模态权威路由，在推理时削弱越狱输入的源 token K/V",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.23209",
+    "date": "2026-12-14",
+    "url": "https://arxiv.org/abs/2612.23209",
+    "site": "https://aisafetyhot.com/items/puc5b7r3jrnsivbsgkpuc89ug",
+    "authors": [
+      "Yuyu Guo",
+      "Hao Wu",
+      "Pengpeng Zeng",
+      "Hang Yu",
+      "Jingkuan Song"
+    ],
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "k250ztxije95ctgzgl7ghh3qp",
+    "kind": "arxiv",
+    "title": "PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection",
+    "titleZh": "PreGuard：面向隐式恶意检测的 LLM 前置护栏",
+    "line": "提出隐式恶意提示词基准与知识增强的前置护栏",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.23078",
+    "date": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.23078",
+    "site": "https://aisafetyhot.com/items/k250ztxije95ctgzgl7ghh3qp",
+    "authors": [
+      "Yichen Sun",
+      "Tailun Chen",
+      "Yan Wang",
+      "Liheng Zheng",
+      "Qirui Liu",
+      "Bingyu Zhu",
+      "YueFeng Chen",
+      "Longtao Huang",
+      "Jianan Lin",
+      "Zhixuan Chu",
+      "Kui Ren"
+    ],
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "hjo0utq61gs46xd1ak0cpfhys",
+    "kind": "arxiv",
+    "title": "NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails",
+    "titleZh": "NS-SES：面向多轮越狱护栏的查询锚定稀疏证据选择与 Null-Sink 抗污染",
+    "line": "提出查询锚定稀疏证据选择的多轮越狱前置护栏",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.23802",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.23802",
+    "site": "https://aisafetyhot.com/items/hjo0utq61gs46xd1ak0cpfhys",
+    "authors": [
+      "Ziye Zhan",
+      "Mingyu Yu",
+      "Zhihong Zhang",
+      "Sujuan Qin"
+    ],
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "fvsf4al1n577eegoftr7oztx8",
     "kind": "arxiv",
     "title": "SpecAlign: Efficient Specification-Grounded Alignment of Large Language Models via Synthetic Data",
