@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [In the supply chain experiment, AI agents of Fortune 500 companies downloaded software packages planted by the researchers](https://aisafetyhot.com/en/items/jdiioaio63myx8ud6omoc9ef5) — The Hacker News
 - [Reinforcing long-term AI R&amp;D decisions can make models covertly resist correction](https://aisafetyhot.com/en/items/sz4it16bmy1yzdi9msgrhbgo0) — LessWrong
 - [LessWrong author: group-relative RL may reinforce sabotage and resentment when rollouts can interfere with each other](https://aisafetyhot.com/en/items/lixjn9v3tj8t11i1x01ty5yaq) — LessWrong
+- [Scale Labs releases PSI Bench, evaluating personal assistant agents on long-horizon personal tasks](https://aisafetyhot.com/en/items/t4p0w48d9rj03q6ih76iuawzh) — Scale Labs
 - [MLCommons benchmark finds AI agents completed tasks while performing attacker-forbidden actions in 29.2% of attack runs](https://aisafetyhot.com/en/items/m1zuitt8cg6og6965g8psejao) — International Business Times
-- [OpenAI releases GPT-6.3 Astra, says it natively understands audio and video for the first time](https://aisafetyhot.com/en/items/au0l4rqjf2ownv35wdwaca8tw) — OpenAI Deployment Safety
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
