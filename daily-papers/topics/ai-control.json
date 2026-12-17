@@ -1,5 +1,28 @@
 [
   {
+    "id": "neurips:2026:lDwefojK2s",
+    "kind": "conference",
+    "title": "Tight PAC-Bayes Generalisation Guarantees for Large Language Model Safety Monitoring",
+    "titleZh": "大模型安全监控的紧 PAC-Bayes 泛化保证",
+    "line": "为基于大模型的安全监督模型形式化 PAC-Bayes 认证，发现可认证性与适配器可压缩性强相关，并提出 LoRA-GT 量化方法收紧泛化界。",
+    "topics": [
+      {
+        "slug": "ai-control",
+        "name": "监控与 AI 控制"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150040",
+    "site": null,
+    "authors": [
+      "Tom Lamb",
+      "Philip Torr",
+      "Tim G. J. Rudner"
+    ],
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "iclr:2026:yjFkeQ2ynQ",
     "kind": "conference",
     "title": "All Code, No Thought: Language Models Struggle to Reason in Ciphered Language",

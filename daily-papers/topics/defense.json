@@ -1,5 +1,31 @@
 [
   {
+    "id": "iclr:2026:Qi1rZa4zzl",
+    "kind": "conference",
+    "title": "Safety Mirage: How Spurious Correlations Undermine VLM Safety Fine-Tuning and Can Be Mitigated by Machine Unlearning",
+    "titleZh": "安全幻象：虚假关联削弱 VLM 安全微调及机器遗忘缓解",
+    "line": "发现安全微调强化表面文本模式与拒答的虚假关联，导致一词替换攻击可绕过防护；机器遗忘可将攻击成功率降低最高 60.27%。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICLR 2026 Poster",
+    "date": null,
+    "url": "https://openreview.net/forum?id=Qi1rZa4zzl",
+    "site": null,
+    "authors": [
+      "Yiwei Chen",
+      "Yuguang Yao",
+      "Yihua Zhang",
+      "Bingquan Shen",
+      "Gaowen Liu",
+      "Sijia Liu"
+    ],
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "puc5b7r3jrnsivbsgkpuc89ug",
     "kind": "arxiv",
     "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",

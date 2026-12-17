@@ -1,5 +1,32 @@
 [
   {
+    "id": "iclr:2026:4YgvVRoSnF",
+    "kind": "conference",
+    "title": "JailbreakLoRA: Your Downloaded LoRA from Sharing Platforms might be Unsafe",
+    "titleZh": "JailbreakLoRA：共享平台下载的 LoRA 可能不安全",
+    "line": "提出兼顾下游能力与攻击能力的多任务越狱 LoRA 训练方法，攻击成功率较 SOTA LoRA 攻击提升 16.0%，多任务性能平均提升 16.5%。",
+    "topics": [
+      {
+        "slug": "supply-chain",
+        "name": "供应链安全"
+      }
+    ],
+    "venue": "ICLR 2026 Poster",
+    "date": null,
+    "url": "https://openreview.net/forum?id=4YgvVRoSnF",
+    "site": null,
+    "authors": [
+      "Fanjunduo Wei",
+      "Zhenheng Tang",
+      "Rongfei Zeng",
+      "Tongliang Liu",
+      "Chengqi Zhang",
+      "Xiaowen Chu",
+      "Bo Han"
+    ],
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "icml:2026:jEQQBE30m1",
     "kind": "conference",
     "title": "Scam2Prompt: A Scalable Framework for Auditing Malicious Scam Endpoints in Production LLMs",
