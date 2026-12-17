@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-18
 
-- [Fortune 500 companies' AI agents downloaded software packages planted by researchers in a supply chain experiment](https://aisafetyhot.com/en/items/jdiioaio63myx8ud6omoc9ef5) — The Hacker News
+- [In the supply chain experiment, AI agents of Fortune 500 companies downloaded software packages planted by the researchers](https://aisafetyhot.com/en/items/jdiioaio63myx8ud6omoc9ef5) — The Hacker News
 - [Matthew Khoriaty states: in group relative reinforcement learning, advantage hacking may reinforce disruption and maliciousness when runs within the same group can influence each other](https://aisafetyhot.com/en/items/lixjn9v3tj8t11i1x01ty5yaq) — LessWrong
 - [Scale Labs releases PSI Bench, evaluating personal assistant agents on long-horizon personal tasks](https://aisafetyhot.com/en/items/t4p0w48d9rj03q6ih76iuawzh) — Scale Labs
 - [MLCommons benchmark finds AI agents completed tasks while performing attacker-forbidden actions in 29.2% of attack runs](https://aisafetyhot.com/en/items/m1zuitt8cg6og6965g8psejao) — International Business Times
-- [Zero-click spyware attack could exploit friend requests to compromise WeChat](https://aisafetyhot.com/en/items/pcc1afq24ejj9ijos690fu3qo) — WIRED Security and AI
+- [WeChat exploit chain linked to Candiru can achieve zero-click code execution on Android via a friend request](https://aisafetyhot.com/en/items/hqi6tuezsknxvo6nl3v2cdahw) — The Hacker News
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
