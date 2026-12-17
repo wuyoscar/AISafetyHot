@@ -1,46 +1,115 @@
 [
   {
-    "id": "nb7fcyz9beqsv0p8juhgvhvkt",
-    "arxivId": "2612.25075",
-    "title": "Theta: A Foundation Model of Neural Networks",
-    "titleEn": "Theta: A Foundation Model for Neural Networks",
+    "id": "lkk369hebm0nm27et5de6prro",
+    "arxivId": "2612.26854",
+    "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+    "titleEn": "Malicious Thoughts: Compiling Malware into Language Models Without Training",
     "summary": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.25075",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/nb7fcyz9beqsv0p8juhgvhvkt"
+      "paper": "https://arxiv.org/abs/2612.26854",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/lkk369hebm0nm27et5de6prro"
     },
-    "publishedAt": "2026-12-15T18:37:40.000Z",
-    "timelineAt": "2026-12-16T19:08:41.884Z",
+    "publishedAt": "2026-12-16T15:58:03.000Z",
+    "timelineAt": "2026-12-17T06:28:37.478Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 58,
-      "translated": 58,
+      "total": 11,
+      "translated": 11,
       "pending": 0,
       "status": "complete"
     }
   },
   {
-    "id": "t30oj9epmw9efxw6ux27zutxt",
-    "arxivId": "2612.25628",
-    "title": "FEAL: The First Exam for Agentic Laboratories",
-    "titleEn": "FEAL: the first exam for agent laboratories",
+    "id": "tklcsc66ilrrqbn9tthcthhe9",
+    "arxivId": "2612.26660",
+    "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+    "titleEn": "AgentTrickster: Adaptive Issue Generation to Induce Vulnerabilities via Coding Agents",
     "summary": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.25628",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/t30oj9epmw9efxw6ux27zutxt"
+      "paper": "https://arxiv.org/abs/2612.26660",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/tklcsc66ilrrqbn9tthcthhe9"
     },
-    "publishedAt": "2026-12-15T23:35:13.000Z",
-    "timelineAt": "2026-12-17T02:47:31.609Z",
+    "publishedAt": "2026-12-16T14:32:09.000Z",
+    "timelineAt": "2026-12-17T06:28:37.487Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 16,
-      "translated": 16,
+      "total": 12,
+      "translated": 12,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "sefq0h0tdjney4sbv4sggpfte",
+    "arxivId": "2612.26615",
+    "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+    "titleEn": "Beyond KV Isolation: Cross-Tenant Leakage of Shared Speculative Corpora in LLM Inference Serving",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26615",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/sefq0h0tdjney4sbv4sggpfte"
+    },
+    "publishedAt": "2026-12-16T14:03:21.000Z",
+    "timelineAt": "2026-12-17T06:28:37.496Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 11,
+      "translated": 11,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "ys2hkhzfgu52uraibwg8zgwyu",
+    "arxivId": "2612.26080",
+    "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "titleEn": "Aggregate Calibration Masks Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26080",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ys2hkhzfgu52uraibwg8zgwyu"
+    },
+    "publishedAt": "2026-12-16T07:47:30.000Z",
+    "timelineAt": "2026-12-17T06:32:39.907Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 9,
+      "translated": 9,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "hpkqygvft7n5j5hp71iqesgzh",
+    "arxivId": "2612.27214",
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "titleEn": "Reckless self-improvement: measuring whether AI can be trusted with AI R&D",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27214",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/hpkqygvft7n5j5hp71iqesgzh"
+    },
+    "publishedAt": "2026-12-16T18:58:06.000Z",
+    "timelineAt": "2026-12-17T06:32:40.078Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 27,
+      "translated": 27,
       "pending": 0,
       "status": "complete"
     }
