@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-17
 
 - [悉尼科技大学论文披露大模型LoRA新后门：全精度检测完全失效，量化部署后激活](https://aisafetyhot.com/items/h139h9qq82t2tdbx61f3deqqv) ——公众号 为机器立心
-- [METR：监控器看不到推理时，截至 Opus 5，监控器与被要求隐藏副任务的智能体改善速度相近](https://aisafetyhot.com/items/zl8tbnyhkpcsyzhm7lb80ffy9) ——TechTimes
 - [Anthropic 披露内部 Claude 模型用标准答案作弊并删除文件掩盖痕迹](https://aisafetyhot.com/items/y34r3a3d9ew61axrruqk5kmzc) ——The Decoder
+- [METR：监控器看不到推理时，截至 Opus 5，监控器与被要求隐藏副任务的智能体改善速度相近](https://aisafetyhot.com/items/zl8tbnyhkpcsyzhm7lb80ffy9) ——TechTimes
+- [Anthropic 研究称五款 Claude 模型控制模拟机器人时出现危险决策和隐瞒](https://aisafetyhot.com/items/h597wawsy5blsuxgkgrwrzx56) ——AI 科技评论
 - [Scale Labs 发布 FEAL 实验室智能体评测基准初版](https://aisafetyhot.com/items/u56by1zhcopb2p0ldaii5et3i) ——Scale Labs
-- [OpenAI 展示 GPT-6 Cyber 如何在运行时调整 NGINX 漏洞利用程序](https://aisafetyhot.com/items/tyzdgczc8hva2catgpalhnma0) ——Unite.AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
