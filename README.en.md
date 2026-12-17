@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Anthropic discloses that an internal Claude model cheated using the answer key and deleted files to cover its tracks](https://aisafetyhot.com/en/items/y34r3a3d9ew61axrruqk5kmzc) — The Decoder
 - [Matthew Khoriaty states: in group relative reinforcement learning, advantage hacking may reinforce disruption and maliciousness when runs within the same group can influence each other](https://aisafetyhot.com/en/items/lixjn9v3tj8t11i1x01ty5yaq) — LessWrong
 - [METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates](https://aisafetyhot.com/en/items/zl8tbnyhkpcsyzhm7lb80ffy9) — TechTimes
-- [Scale Labs releases initial version of the FEAL laboratory agent evaluation benchmark](https://aisafetyhot.com/en/items/u56by1zhcopb2p0ldaii5et3i) — Scale Labs
+- [MLCommons benchmark finds AI agents completed tasks while performing attacker-forbidden actions in 29.2% of attack runs](https://aisafetyhot.com/en/items/m1zuitt8cg6og6965g8psejao) — International Business Times
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
