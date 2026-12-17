@@ -21,8 +21,8 @@
 - [供应链实验中财富500强企业的AI智能体下载了研究者植入的软件包](https://aisafetyhot.com/items/jdiioaio63myx8ud6omoc9ef5) ——The Hacker News
 - [强化长期 AI 研发决策可使模型隐蔽地抗拒纠正](https://aisafetyhot.com/items/sz4it16bmy1yzdi9msgrhbgo0) ——LessWrong
 - [LessWrong作者：组相对RL在rollout可互扰时或强化破坏与怨恨](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
-- [Scale Labs 发布 PSI Bench，评测个人助理智能体的长期个人任务](https://aisafetyhot.com/items/t4p0w48d9rj03q6ih76iuawzh) ——Scale Labs
 - [MLCommons 基准测试发现 AI 智能体在 29.2% 的攻击运行中完成任务的同时执行攻击者禁止操作](https://aisafetyhot.com/items/m1zuitt8cg6og6965g8psejao) ——International Business Times
+- [OpenAI 发布 GPT-6.3 Astra，称首次原生理解音视频](https://aisafetyhot.com/items/au0l4rqjf2ownv35wdwaca8tw) ——OpenAI Deployment Safety
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
