@@ -1,0 +1,653 @@
+[
+  {
+    "id": "hpkqygvft7n5j5hp71iqesgzh",
+    "kind": "arxiv",
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "titleZh": "鲁莽的自我改进：衡量AI能否被信任承担AI研发",
+    "line": null,
+    "topics": [],
+    "venue": "arXiv 2612.27214",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27214",
+    "site": "https://aisafetyhot.com/items/hpkqygvft7n5j5hp71iqesgzh",
+    "authors": [
+      "Mantas Mazeika",
+      "Addison J. Wu",
+      "Richard Ren",
+      "Matei Anghel",
+      "Zhengyang Shan",
+      "Kaijian Zou",
+      "Jaehyuk J. Lim",
+      "Long Phan",
+      "Dan Hendrycks"
+    ]
+  },
+  {
+    "id": "bmgss50bw5rl6wo5gic8bjibb",
+    "kind": "arxiv",
+    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    "titleZh": "NavRSI：导航智能体 Harness 的多目标递归自我改进",
+    "line": "研究者提出 NavRSI，一个面向 LLM 智能体 Harness 多目标递归自我改进的闭环框架，在不更新模型权重的情况下迭代改进智能体能力。",
+    "topics": [],
+    "venue": "arXiv 2612.25663",
+    "date": "2026-12-16",
+    "url": "https://huggingface.co/papers/2612.25663",
+    "site": "https://aisafetyhot.com/items/bmgss50bw5rl6wo5gic8bjibb",
+    "authors": [
+      "Chengzhi Liu",
+      "Zhuo Liu",
+      "Yichen Guo",
+      "Yanqing Liu",
+      "Yuxiang Lai",
+      "Zhen Zhang",
+      "Xin Yu",
+      "Yuzhe Yang",
+      "Xin Eric Wang"
+    ]
+  },
+  {
+    "id": "sn1zoi8n9xr49ayapsh7ahtfv",
+    "kind": "arxiv",
+    "title": "Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping",
+    "titleZh": "通过表征塑形控制放射学基础模型中的特征依赖",
+    "line": "提出 CIFT，微调时惩罚模型对指定混淆概念的内部表征依赖",
+    "topics": [],
+    "venue": "arXiv 2612.26318",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26318",
+    "site": "https://aisafetyhot.com/items/sn1zoi8n9xr49ayapsh7ahtfv",
+    "authors": [
+      "Tristan Gallent",
+      "Ching Fang",
+      "Vera Sorin",
+      "Maxwell Reynolds",
+      "Jack Wessell",
+      "Gian Marco Conte",
+      "Matthew Kowal",
+      "Jatin Nainani",
+      "Fatih Dinc",
+      "Neehar Kondapaneni",
+      "Satchel Grant",
+      "Ryo Yamamoto",
+      "Matt Feiszli",
+      "Chris Earls",
+      "Andrew Lee",
+      "Thomas Fel",
+      "Thomas McGrath",
+      "Owen Lewis",
+      "Archa Jain",
+      "Matt Redlon",
+      "Panos Korfiatis",
+      "Nicholas K. Wang"
+    ]
+  },
+  {
+    "id": "we6mmjl306tei6n3q5gdf3w43",
+    "kind": "arxiv",
+    "title": "Numeral Base Determines the Fourier Features of Language Models",
+    "titleZh": "数字进制决定语言模型的傅里叶特征",
+    "line": "用不同数字进制训练模型并做相位补丁，分析其傅里叶特征",
+    "topics": [],
+    "venue": "arXiv 2612.25743",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.25743",
+    "site": "https://aisafetyhot.com/items/we6mmjl306tei6n3q5gdf3w43",
+    "authors": [
+      "Alper Yıldırım",
+      "Patrick Lutz",
+      "Atticus Geiger"
+    ]
+  },
+  {
+    "id": "t0kf5iqkiklaid9vuo9k4az0i",
+    "kind": "arxiv",
+    "title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+    "titleZh": "O-MoE：机密 LLM 推理中的不经意混合专家",
+    "line": "提出 O-MoE，隐藏机密推理中 MoE 专家路由的访存模式",
+    "topics": [],
+    "venue": "arXiv 2612.25731",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.25731",
+    "site": "https://aisafetyhot.com/items/t0kf5iqkiklaid9vuo9k4az0i",
+    "authors": [
+      "Yucheng Fu",
+      "Tianyao Gu",
+      "Andrew Krapivin",
+      "Rui Zhao",
+      "Tingfeng Lan",
+      "Hanshen Xiao",
+      "Elaine Shi",
+      "Tianhao Wang"
+    ]
+  },
+  {
+    "id": "tklcsc66ilrrqbn9tthcthhe9",
+    "kind": "arxiv",
+    "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+    "titleZh": "AgentTrickster：通过编码智能体诱导漏洞的自适应 issue 生成",
+    "line": "提出自适应 issue 生成方法，诱导编码智能体复现漏洞并绕过防御",
+    "topics": [],
+    "venue": "arXiv 2612.26660",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26660",
+    "site": "https://aisafetyhot.com/items/tklcsc66ilrrqbn9tthcthhe9",
+    "authors": [
+      "Saleha Muzammil",
+      "Pascal Joos",
+      "Wajih Ul Hassan",
+      "Michael Pradel"
+    ]
+  },
+  {
+    "id": "svim5niqa45glebase8qi0gip",
+    "kind": "arxiv",
+    "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+    "titleZh": "Safety Handshakes：面向分层具身系统的双向安全保证",
+    "line": "提出分层守护者握手协议，协调具身系统跨层安全义务",
+    "topics": [],
+    "venue": "arXiv 2612.27056",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27056",
+    "site": "https://aisafetyhot.com/items/svim5niqa45glebase8qi0gip",
+    "authors": [
+      "Milan Ganai",
+      "Jadelynn Dao",
+      "Finley R. Holt",
+      "Anushka Verma",
+      "John Irvin Alora",
+      "Reza Bosagh Zadeh",
+      "Clark Barrett",
+      "Marco Pavone"
+    ]
+  },
+  {
+    "id": "t5vnfc17sphalwhqgkmpa4pwv",
+    "kind": "arxiv",
+    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+    "titleZh": "对象侧表征工程：LLM 中的社会表征及其功能",
+    "line": "提出对象侧表征工程，提取并钳制社会特质方向",
+    "topics": [],
+    "venue": "arXiv 2612.27167",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27167",
+    "site": "https://aisafetyhot.com/items/t5vnfc17sphalwhqgkmpa4pwv",
+    "authors": [
+      "Jiaxing Wu",
+      "Wenqi Zhang",
+      "Yucheng Wang",
+      "Rui Lin",
+      "Guancheng Zhou",
+      "Junping Zhang",
+      "Min Zhang",
+      "Xipeng Qiu"
+    ]
+  },
+  {
+    "id": "jeebt18igh8dtpev6sy5vfybv",
+    "kind": "arxiv",
+    "title": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+    "titleZh": "超越训练的联邦学习：从保持数据本地到保持决策私密",
+    "line": "提出联邦学习框架，同时约束训练数据来源与推理决策泄露",
+    "topics": [],
+    "venue": "arXiv 2612.26614",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26614",
+    "site": "https://aisafetyhot.com/items/jeebt18igh8dtpev6sy5vfybv",
+    "authors": [
+      "Yan Sun",
+      "Dacheng Tao"
+    ]
+  },
+  {
+    "id": "bhm6sp7j69iehlsnwyooc2hz7",
+    "kind": "arxiv",
+    "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+    "titleZh": "Narcissus：面向 sim-to-real 智能体演化的任意视频、任意机器人 real-to-sim 框架",
+    "line": "研究者提出 Narcissus，一个开源 real-to-sim 框架，可从普通机器人视频和已知机器人几何构建数字孪生，用于 sim-to-real 智能体演化。",
+    "topics": [],
+    "venue": "arXiv 2612.26114",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26114",
+    "site": "https://aisafetyhot.com/items/bhm6sp7j69iehlsnwyooc2hz7",
+    "authors": [
+      "Jin Cao",
+      "Wenkun He",
+      "Shixun Huang",
+      "Haonan Ge",
+      "Yunze Liu",
+      "Jing Wang",
+      "Yunong Liu",
+      "Peter Yichen Chen",
+      "Zhen Dong",
+      "Yuke Zhu",
+      "Linxi \"Jim\" Fan",
+      "Song Han",
+      "Han Cai"
+    ]
+  },
+  {
+    "id": "csoy6nk2yx80pn2vwtzilanpv",
+    "kind": "arxiv",
+    "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+    "titleZh": "再思：循环语言模型中的拒答恢复",
+    "line": "提出逐循环定位安全神经元并学习首循环替换值的激活攻击",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.26922",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26922",
+    "site": "https://aisafetyhot.com/items/csoy6nk2yx80pn2vwtzilanpv",
+    "authors": [
+      "Alan Đurđević",
+      "Petar Štika",
+      "Laura Majer",
+      "Jona te Lintelo",
+      "Pin-Yu Chen",
+      "Stjepan Picek"
+    ]
+  },
+  {
+    "id": "obl7q3euq2nduj9oodyhonc58",
+    "kind": "arxiv",
+    "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+    "titleZh": "Dual-Null LoRA：将微调更新与安全对齐解耦",
+    "line": "提出双零空间 LoRA 微调，防止对齐在后续微调中被侵蚀",
+    "topics": [],
+    "venue": "arXiv 2612.25563",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.25563",
+    "site": "https://aisafetyhot.com/items/obl7q3euq2nduj9oodyhonc58",
+    "authors": [
+      "Markus Hisch",
+      "Yi Ren",
+      "Yarin Gal",
+      "Lin Li"
+    ]
+  },
+  {
+    "id": "zm7akk9ragzqd4bub6f5l3kl6",
+    "kind": "arxiv",
+    "title": "Auditing Tool Traces in Agentic LLMs: Source Localization and Counterfactual Dependence Testing",
+    "titleZh": "审计智能体 LLM 的工具轨迹：来源定位与反事实依赖测试",
+    "line": "提出 PT2D，定位工具轨迹中的标签捷径并做反事实删除检验",
+    "topics": [],
+    "venue": "arXiv 2610.25540",
+    "date": "2026-10-18",
+    "url": "https://arxiv.org/abs/2610.25540",
+    "site": "https://aisafetyhot.com/items/zm7akk9ragzqd4bub6f5l3kl6",
+    "authors": [
+      "Junhao Liu",
+      "Tianxiao Li",
+      "Yongxian Wu",
+      "Ziheng Duan",
+      "Ren Li",
+      "Jing Zhang",
+      "Martin Renqiang Min"
+    ]
+  },
+  {
+    "id": "nlpq53b3brotpna8k395fidny",
+    "kind": "arxiv",
+    "title": "Tricking Synthetic Image Detectors with Amortized Generative Attacks",
+    "titleZh": "用摊销式生成攻击欺骗合成图像检测器",
+    "line": "提出摊销式生成攻击 Tricker，改写合成图以欺骗图像检测器",
+    "topics": [],
+    "venue": "arXiv 2610.25554",
+    "date": "2026-10-18",
+    "url": "https://arxiv.org/abs/2610.25554",
+    "site": "https://aisafetyhot.com/items/nlpq53b3brotpna8k395fidny",
+    "authors": [
+      "Mohamed Awad",
+      "Khaled Elhady",
+      "Yasser Rohaim",
+      "Samuele Poppi",
+      "Nils Lukas"
+    ]
+  },
+  {
+    "id": "cjp13rf4rlbgp0xe7zb34akwh",
+    "kind": "arxiv",
+    "title": "CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?",
+    "titleZh": "CoEvo-RSI：当执行框架演进时，模型该如何跟随？",
+    "line": "提出 CoEvo-RSI，协同演化模型与 harness 以缓解执行错配",
+    "topics": [],
+    "venue": "arXiv 2610.25078",
+    "date": "2026-10-18",
+    "url": "https://huggingface.co/papers/2610.25078",
+    "site": "https://aisafetyhot.com/items/cjp13rf4rlbgp0xe7zb34akwh",
+    "authors": [
+      "Jiaqi Su",
+      "Guibin Zhang",
+      "Jie-Jing Shao",
+      "Cong Pang",
+      "Tiankuo Yao",
+      "Ivor Tsang",
+      "Haiyan Yin",
+      "Shuicheng Yan"
+    ]
+  },
+  {
+    "id": "apwf7p0xczfbqbkgf7t7dj73v",
+    "kind": "arxiv",
+    "title": "Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection For Repository-Scale Codebases",
+    "titleZh": "Revelio：面向仓库级代码库的低成本智能体内存安全漏洞检测",
+    "line": "提出两阶段智能体框架，检测仓库级代码内存安全漏洞",
+    "topics": [],
+    "venue": "arXiv 2606.22263",
+    "date": "2026-06-20",
+    "url": "https://arxiv.org/abs/2606.22263v1",
+    "site": "https://aisafetyhot.com/items/apwf7p0xczfbqbkgf7t7dj73v",
+    "authors": [
+      "Yiwei Hou",
+      "Hao Wang",
+      "Muxi Lyu",
+      "Marius Momeu",
+      "Eric Nguyen",
+      "Taige Yang",
+      "Koushik Sen",
+      "Dawn Song",
+      "David Wagner"
+    ]
+  },
+  {
+    "id": "iclr:2026:4YgvVRoSnF",
+    "kind": "conference",
+    "title": "JailbreakLoRA: Your Downloaded LoRA from Sharing Platforms might be Unsafe",
+    "titleZh": "JailbreakLoRA：共享平台下载的 LoRA 可能不安全",
+    "line": "提出兼顾下游能力与攻击能力的多任务越狱 LoRA 训练方法，攻击成功率较 SOTA LoRA 攻击提升 16.0%，多任务性能平均提升 16.5%。",
+    "topics": [
+      {
+        "slug": "supply-chain",
+        "name": "供应链安全"
+      }
+    ],
+    "venue": "ICLR 2026 Poster",
+    "date": null,
+    "url": "https://openreview.net/forum?id=4YgvVRoSnF",
+    "site": null,
+    "authors": [
+      "Fanjunduo Wei",
+      "Zhenheng Tang",
+      "Rongfei Zeng",
+      "Tongliang Liu",
+      "Chengqi Zhang",
+      "Xiaowen Chu",
+      "Bo Han"
+    ]
+  },
+  {
+    "id": "iclr:2026:Qi1rZa4zzl",
+    "kind": "conference",
+    "title": "Safety Mirage: How Spurious Correlations Undermine VLM Safety Fine-Tuning and Can Be Mitigated by Machine Unlearning",
+    "titleZh": "安全幻象：虚假关联削弱 VLM 安全微调及机器遗忘缓解",
+    "line": "发现安全微调强化表面文本模式与拒答的虚假关联，导致一词替换攻击可绕过防护；机器遗忘可将攻击成功率降低最高 60.27%。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICLR 2026 Poster",
+    "date": null,
+    "url": "https://openreview.net/forum?id=Qi1rZa4zzl",
+    "site": null,
+    "authors": [
+      "Yiwei Chen",
+      "Yuguang Yao",
+      "Yihua Zhang",
+      "Bingquan Shen",
+      "Gaowen Liu",
+      "Sijia Liu"
+    ]
+  },
+  {
+    "id": "neurips:2026:lDwefojK2s",
+    "kind": "conference",
+    "title": "Tight PAC-Bayes Generalisation Guarantees for Large Language Model Safety Monitoring",
+    "titleZh": "大模型安全监控的紧 PAC-Bayes 泛化保证",
+    "line": "为基于大模型的安全监督模型形式化 PAC-Bayes 认证，发现可认证性与适配器可压缩性强相关，并提出 LoRA-GT 量化方法收紧泛化界。",
+    "topics": [
+      {
+        "slug": "ai-control",
+        "name": "监控与 AI 控制"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150040",
+    "site": null,
+    "authors": [
+      "Tom Lamb",
+      "Philip Torr",
+      "Tim G. J. Rudner"
+    ]
+  },
+  {
+    "id": "icml:2026:h6vKAlSWJw",
+    "kind": "conference",
+    "title": "BOCLOAK: Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection",
+    "titleZh": "BOCLOAK：基于最优传输的GNN机器人检测对抗攻击",
+    "line": "提出BOCLOAK，在真实约束下对GNN社交机器人检测器进行边编辑与节点注入攻击，攻击成功率最高提升80.13%，GPU内存消耗降低99.80%。",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=h6vKAlSWJw",
+    "site": null,
+    "authors": [
+      "Kunal Mukherjee",
+      "Zulfikar Alom",
+      "Tran Gia Bao Ngo",
+      "Cuneyt Gurcan Akcora",
+      "Murat Kantarcioglu"
+    ]
+  },
+  {
+    "id": "dvo4n69b3ml88vwyngya5mg9g",
+    "kind": "arxiv",
+    "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
+    "titleZh": "InstantProtect：通过身份锚定双重引导实现零样本人脸隐私保护",
+    "line": "提出免训练扩散框架，用双重引导生成定向人脸隐私保护图像",
+    "topics": [],
+    "venue": "arXiv 2612.27171",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27171",
+    "site": "https://aisafetyhot.com/items/dvo4n69b3ml88vwyngya5mg9g",
+    "authors": [
+      "Dong Han",
+      "Yong Li",
+      "Joachim Denzler"
+    ]
+  },
+  {
+    "id": "n9wbyfjv589cfrts44wkvf89f",
+    "kind": "arxiv",
+    "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+    "titleZh": "SPAL-EU：用最小对测量十二种欧洲语言的多语言对齐",
+    "line": "构建多语言最小对基准，测量模型的过度拒答与拒答不足",
+    "topics": [],
+    "venue": "arXiv 2612.27083",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27083",
+    "site": "https://aisafetyhot.com/items/n9wbyfjv589cfrts44wkvf89f",
+    "authors": [
+      "Avyav Kumar Singh",
+      "Alejo López-Ávila",
+      "Jose Luis Cantarero Delgado",
+      "Carlos Moral-Rubio",
+      "Rodrigo Agerri",
+      "Jezabel R. García",
+      "Antonio Tiene",
+      "Román Orús"
+    ]
+  },
+  {
+    "id": "fn5u6lupfrsjew70bu93tkvsv",
+    "kind": "arxiv",
+    "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+    "titleZh": "在基于 LLM 的临床分诊中通过表征几何刻画改写不一致性",
+    "line": "用表征几何分析临床分诊模型的改写不一致",
+    "topics": [],
+    "venue": "arXiv 2612.27016",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27016",
+    "site": "https://aisafetyhot.com/items/fn5u6lupfrsjew70bu93tkvsv",
+    "authors": [
+      "Manurag Khullar",
+      "Tanmay Shetty",
+      "Karandeep Singh Bhatti",
+      "Zheyuan Ryan Shi"
+    ]
+  },
+  {
+    "id": "lbtp1w7v7j6sprf95e2536xjn",
+    "kind": "arxiv",
+    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+    "titleZh": "CyberMaze：为 AI 智能体自动构造多主机 CTF 场景",
+    "line": "提出多主机 CTF 迷宫基准，评测渗透测试智能体的组合攻击能力",
+    "topics": [],
+    "venue": "arXiv 2612.27096",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27096",
+    "site": "https://aisafetyhot.com/items/lbtp1w7v7j6sprf95e2536xjn",
+    "authors": [
+      "Giovanni Dettori",
+      "Matteo Boffa",
+      "Danilo Giordano",
+      "Marco Mellia",
+      "Than Bui Minh",
+      "Dario Rossi"
+    ]
+  },
+  {
+    "id": "iddwffozaunoscg8e5cs6ok1b",
+    "kind": "arxiv",
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "titleZh": "用于缓解内部部署智能体隐蔽恶意微调攻击的控制协议",
+    "line": "扩展基准并评测内部智能体隐蔽恶意微调与监控规避",
+    "topics": [],
+    "venue": "arXiv 2612.26858",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26858",
+    "site": "https://aisafetyhot.com/items/iddwffozaunoscg8e5cs6ok1b",
+    "authors": [
+      "Titus Buckworth",
+      "Yulia Volkova",
+      "Raja Mehta Moreno",
+      "Ayush Panda",
+      "Tyler Tracy",
+      "James Lucassen",
+      "Francis Rhys Ward"
+    ]
+  },
+  {
+    "id": "qmwzc0zpemhbkggjbp7lblymr",
+    "kind": "arxiv",
+    "title": "Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment",
+    "titleZh": "Tcell：通过梯度对齐缓解 LLM 的有害微调攻击",
+    "line": "提出梯度对齐正则器 Tcell，缓解微调即服务中的有害微调",
+    "topics": [],
+    "venue": "arXiv 2612.25747",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.25747",
+    "site": "https://aisafetyhot.com/items/qmwzc0zpemhbkggjbp7lblymr",
+    "authors": [
+      "Tiansheng Huang",
+      "Virat Shejwalkar",
+      "Oscar Chang",
+      "Ling Liu"
+    ]
+  },
+  {
+    "id": "v8p2o50ch0y81d0bnuotj1uqe",
+    "kind": "arxiv",
+    "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+    "titleZh": "RehearseBot：面向智能体操作的物理沙盒中基于规范的排练",
+    "line": "提出 RehearseBot，让编码智能体在物理沙箱中排练机器人程序",
+    "topics": [],
+    "venue": "arXiv 2612.24939",
+    "date": "2026-12-15",
+    "url": "https://huggingface.co/papers/2612.24939",
+    "site": "https://aisafetyhot.com/items/v8p2o50ch0y81d0bnuotj1uqe",
+    "authors": [
+      "Jixin Yan",
+      "Simon Sinong Zhan",
+      "Yiyan Peng",
+      "Feishi Wang",
+      "Changhe Chen",
+      "Xiangyu Shi",
+      "Philip Wang",
+      "Ruohan Zhang",
+      "Manling Li",
+      "Qi Zhu"
+    ]
+  },
+  {
+    "id": "iaef9my68z69liwz3jzy97ovh",
+    "kind": "arxiv",
+    "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+    "titleZh": "ATTRACK：基于归因的污点追踪，为智能体安全提供可证明界限",
+    "line": "提出基于归因的污点追踪，用对数概率影响阈值拦截注入动作",
+    "topics": [],
+    "venue": "arXiv 2612.25451",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.25451",
+    "site": "https://aisafetyhot.com/items/iaef9my68z69liwz3jzy97ovh",
+    "authors": [
+      "Nathan Libman",
+      "Mahmood Sharif"
+    ]
+  },
+  {
+    "id": "a92d17conxb10secjigg172gt",
+    "kind": "arxiv",
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+    "titleZh": "测量 AI 隐藏与检测偏离任务行为的能力",
+    "line": "提出主侧任务对评测框架，测量智能体隐蔽行动与监控检测能力",
+    "topics": [],
+    "venue": "arXiv 2612.25063",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.25063",
+    "site": "https://aisafetyhot.com/items/a92d17conxb10secjigg172gt",
+    "authors": [
+      "Neev Parikh",
+      "Bruce W. Lee",
+      "Thomas Broadley",
+      "Kei Nishimura-Gasparian",
+      "Reilly Haskins",
+      "Thomas Kwa",
+      "Megan Kinniment",
+      "Seraphina Nix",
+      "Hjalmar Wijk",
+      "Lawrence Chan",
+      "Rif A. Saurous",
+      "Elizabeth Barnes"
+    ]
+  },
+  {
+    "id": "bm0ctwxl282xagablgobtwq9r",
+    "kind": "arxiv",
+    "title": "jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates",
+    "titleZh": "jina-decision-v1：用 LLM 从不生成的 token 实现高效决策",
+    "line": "提出用独立 marker 表加打分头做封闭决策的模型并建安全基准",
+    "topics": [],
+    "venue": "arXiv 2612.23866",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.23866",
+    "site": "https://aisafetyhot.com/items/bm0ctwxl282xagablgobtwq9r",
+    "authors": [
+      "Antonis Krasakis",
+      "Emilia Garcia Casademont",
+      "Feng Wang",
+      "Han Xiao"
+    ]
+  }
+]

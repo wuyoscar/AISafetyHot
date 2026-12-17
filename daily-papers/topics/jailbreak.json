@@ -1,5 +1,56 @@
 [
   {
+    "id": "csoy6nk2yx80pn2vwtzilanpv",
+    "kind": "arxiv",
+    "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+    "titleZh": "再思：循环语言模型中的拒答恢复",
+    "line": "提出逐循环定位安全神经元并学习首循环替换值的激活攻击",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.26922",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26922",
+    "site": "https://aisafetyhot.com/items/csoy6nk2yx80pn2vwtzilanpv",
+    "authors": [
+      "Alan Đurđević",
+      "Petar Štika",
+      "Laura Majer",
+      "Jona te Lintelo",
+      "Pin-Yu Chen",
+      "Stjepan Picek"
+    ],
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "icml:2026:h6vKAlSWJw",
+    "kind": "conference",
+    "title": "BOCLOAK: Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection",
+    "titleZh": "BOCLOAK：基于最优传输的GNN机器人检测对抗攻击",
+    "line": "提出BOCLOAK，在真实约束下对GNN社交机器人检测器进行边编辑与节点注入攻击，攻击成功率最高提升80.13%，GPU内存消耗降低99.80%。",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=h6vKAlSWJw",
+    "site": null,
+    "authors": [
+      "Kunal Mukherjee",
+      "Zulfikar Alom",
+      "Tran Gia Bao Ngo",
+      "Cuneyt Gurcan Akcora",
+      "Murat Kantarcioglu"
+    ],
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "ln52iknmovyoslawfr8jrnbmj",
     "kind": "arxiv",
     "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
