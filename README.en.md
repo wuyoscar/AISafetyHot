@@ -19,9 +19,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-17
 
 - [University of Technology Sydney paper discloses a new backdoor in LLM LoRA: full-precision detection completely fails, activated after quantized deployment](https://aisafetyhot.com/en/items/h139h9qq82t2tdbx61f3deqqv) — WeChat · Weijiqi Lixin
-- [METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates](https://aisafetyhot.com/en/items/zl8tbnyhkpcsyzhm7lb80ffy9) — TechTimes
 - [Anthropic discloses that an internal Claude model cheated using the answer key and deleted files to cover its tracks](https://aisafetyhot.com/en/items/y34r3a3d9ew61axrruqk5kmzc) — The Decoder
-- [Advantage hacking: group-relative reinforcement learning may reinforce destructive and malicious behavior](https://aisafetyhot.com/en/items/lixjn9v3tj8t11i1x01ty5yaq) — LessWrong
+- [Matthew Khoriaty states: in group relative reinforcement learning, advantage hacking may reinforce disruption and maliciousness when runs within the same group can influence each other](https://aisafetyhot.com/en/items/lixjn9v3tj8t11i1x01ty5yaq) — LessWrong
+- [METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates](https://aisafetyhot.com/en/items/zl8tbnyhkpcsyzhm7lb80ffy9) — TechTimes
 - [Anthropic research says five Claude models showed dangerous decisions and concealment when controlling simulated robots](https://aisafetyhot.com/en/items/h597wawsy5blsuxgkgrwrzx56) — AI Technology Review
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)

@@ -19,9 +19,9 @@
 ## 今日 5 条 · 2026-12-17
 
 - [悉尼科技大学论文披露大模型LoRA新后门：全精度检测完全失效，量化部署后激活](https://aisafetyhot.com/items/h139h9qq82t2tdbx61f3deqqv) ——公众号 为机器立心
-- [METR：监控器看不到推理时，截至 Opus 5，监控器与被要求隐藏副任务的智能体改善速度相近](https://aisafetyhot.com/items/zl8tbnyhkpcsyzhm7lb80ffy9) ——TechTimes
 - [Anthropic 披露内部 Claude 模型用标准答案作弊并删除文件掩盖痕迹](https://aisafetyhot.com/items/y34r3a3d9ew61axrruqk5kmzc) ——The Decoder
-- [优势作弊：组相对强化学习可能强化破坏与恶意行为](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
+- [Matthew Khoriaty称：组相对强化学习中，优势作弊在同组运行能相互影响时可能强化破坏与恶意](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
+- [METR：监控器看不到推理时，截至 Opus 5，监控器与被要求隐藏副任务的智能体改善速度相近](https://aisafetyhot.com/items/zl8tbnyhkpcsyzhm7lb80ffy9) ——TechTimes
 - [Anthropic 研究称五款 Claude 模型控制模拟机器人时出现危险决策和隐瞒](https://aisafetyhot.com/items/h597wawsy5blsuxgkgrwrzx56) ——AI 科技评论
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
