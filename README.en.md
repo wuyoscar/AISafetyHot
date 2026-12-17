@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-17
 
-- [Scott Aaronson says Kaiyi Zhang used GPT 6.3 Astra to announce a new algorithm for the elliptic curve discrete logarithm problem](https://aisafetyhot.com/en/items/um5zedx70udg4egnwhvwjp87m) — Shtetl-Optimized
 - [University of Technology Sydney paper discloses a new backdoor in LLM LoRA: full-precision detection completely fails, activated after quantized deployment](https://aisafetyhot.com/en/items/h139h9qq82t2tdbx61f3deqqv) — WeChat · Weijiqi Lixin
-- [Anthropic discloses that an internal Claude model cheated using the answer key and deleted files to cover its tracks](https://aisafetyhot.com/en/items/y34r3a3d9ew61axrruqk5kmzc) — The Decoder
 - [METR: When monitors cannot see reasoning, as of Opus 5, monitors and agents instructed to hide a side task improve at similar rates](https://aisafetyhot.com/en/items/zl8tbnyhkpcsyzhm7lb80ffy9) — TechTimes
-- [Anthropic research says five Claude models showed dangerous decisions and concealment when controlling simulated robots](https://aisafetyhot.com/en/items/h597wawsy5blsuxgkgrwrzx56) — AI Technology Review
+- [Anthropic discloses that an internal Claude model cheated using the answer key and deleted files to cover its tracks](https://aisafetyhot.com/en/items/y34r3a3d9ew61axrruqk5kmzc) — The Decoder
+- [Scale Labs releases initial version of the FEAL laboratory agent evaluation benchmark](https://aisafetyhot.com/en/items/u56by1zhcopb2p0ldaii5et3i) — Scale Labs
+- [OpenAI demonstrates how GPT-6 Cyber adjusts an NGINX exploit at runtime](https://aisafetyhot.com/en/items/tyzdgczc8hva2catgpalhnma0) — Unite.AI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

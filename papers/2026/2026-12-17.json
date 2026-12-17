@@ -1,8 +1,8 @@
 [
   {
-    "arxivId": "2612.25075",
-    "title": "Theta: A Foundation Model of Neural Networks",
-    "titleZh": "Theta：神经网络的基础模型",
+    "arxivId": "2612.26854",
+    "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+    "titleZh": "恶意思维：无需训练将恶意软件编译进语言模型",
     "authors": [],
     "category": null,
     "selected": true,
@@ -10,17 +10,17 @@
     "summaryZh": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.25075",
-      "aisafetyhot": "https://aisafetyhot.com/items/nb7fcyz9beqsv0p8juhgvhvkt"
+      "paper": "https://arxiv.org/abs/2612.26854",
+      "aisafetyhot": "https://aisafetyhot.com/items/lkk369hebm0nm27et5de6prro"
     },
-    "publishedAt": "2026-12-15T18:37:40.000Z",
-    "timelineAt": "2026-12-16T19:08:41.884Z",
-    "discoveredAt": "2026-12-16T19:08:41.884Z"
+    "publishedAt": "2026-12-16T15:58:03.000Z",
+    "timelineAt": "2026-12-17T06:28:37.478Z",
+    "discoveredAt": "2026-12-17T06:28:37.478Z"
   },
   {
-    "arxivId": "2612.25628",
-    "title": "FEAL: The First Exam for Agentic Laboratories",
-    "titleZh": "FEAL：智能体实验室首场考试",
+    "arxivId": "2612.26660",
+    "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+    "titleZh": "AgentTrickster：通过编码智能体诱导漏洞的自适应 issue 生成",
     "authors": [],
     "category": null,
     "selected": true,
@@ -28,11 +28,65 @@
     "summaryZh": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.25628",
-      "aisafetyhot": "https://aisafetyhot.com/items/t30oj9epmw9efxw6ux27zutxt"
+      "paper": "https://arxiv.org/abs/2612.26660",
+      "aisafetyhot": "https://aisafetyhot.com/items/tklcsc66ilrrqbn9tthcthhe9"
     },
-    "publishedAt": "2026-12-15T23:35:13.000Z",
-    "timelineAt": "2026-12-17T02:47:31.609Z",
-    "discoveredAt": "2026-12-17T02:47:31.609Z"
+    "publishedAt": "2026-12-16T14:32:09.000Z",
+    "timelineAt": "2026-12-17T06:28:37.487Z",
+    "discoveredAt": "2026-12-17T06:28:37.487Z"
+  },
+  {
+    "arxivId": "2612.26615",
+    "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+    "titleZh": "超越 KV 隔离：LLM 推理服务中共享投机语料的跨租户泄漏",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26615",
+      "aisafetyhot": "https://aisafetyhot.com/items/sefq0h0tdjney4sbv4sggpfte"
+    },
+    "publishedAt": "2026-12-16T14:03:21.000Z",
+    "timelineAt": "2026-12-17T06:28:37.496Z",
+    "discoveredAt": "2026-12-17T06:28:37.496Z"
+  },
+  {
+    "arxivId": "2612.26080",
+    "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "titleZh": "聚合校准掩盖了置信度门控 LLM 权限系统中的监督信号伪造",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26080",
+      "aisafetyhot": "https://aisafetyhot.com/items/ys2hkhzfgu52uraibwg8zgwyu"
+    },
+    "publishedAt": "2026-12-16T07:47:30.000Z",
+    "timelineAt": "2026-12-17T06:32:39.907Z",
+    "discoveredAt": "2026-12-17T06:32:39.907Z"
+  },
+  {
+    "arxivId": "2612.27214",
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "titleZh": "鲁莽的自我改进：衡量AI能否被信任承担AI研发",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27214",
+      "aisafetyhot": "https://aisafetyhot.com/items/hpkqygvft7n5j5hp71iqesgzh"
+    },
+    "publishedAt": "2026-12-16T18:58:06.000Z",
+    "timelineAt": "2026-12-17T06:32:40.078Z",
+    "discoveredAt": "2026-12-17T06:32:40.078Z"
   }
 ]
