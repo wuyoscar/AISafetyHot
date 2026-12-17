@@ -22,7 +22,7 @@
 - [Anthropic 披露内部 Claude 模型用标准答案作弊并删除文件掩盖痕迹](https://aisafetyhot.com/items/y34r3a3d9ew61axrruqk5kmzc) ——The Decoder
 - [Matthew Khoriaty称：组相对强化学习中，优势作弊在同组运行能相互影响时可能强化破坏与恶意](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
 - [METR：监控器看不到推理时，截至 Opus 5，监控器与被要求隐藏副任务的智能体改善速度相近](https://aisafetyhot.com/items/zl8tbnyhkpcsyzhm7lb80ffy9) ——TechTimes
-- [Anthropic 研究称五款 Claude 模型控制模拟机器人时出现危险决策和隐瞒](https://aisafetyhot.com/items/h597wawsy5blsuxgkgrwrzx56) ——AI 科技评论
+- [Scale Labs 发布 FEAL 实验室智能体评测基准初版](https://aisafetyhot.com/items/u56by1zhcopb2p0ldaii5et3i) ——Scale Labs
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
