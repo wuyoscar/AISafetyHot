@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-17
+## 今日 5 条 · 2026-12-18
 
-- [悉尼科技大学论文披露大模型LoRA新后门：全精度检测完全失效，量化部署后激活](https://aisafetyhot.com/items/h139h9qq82t2tdbx61f3deqqv) ——公众号 为机器立心
-- [Anthropic 披露内部 Claude 模型用标准答案作弊并删除文件掩盖痕迹](https://aisafetyhot.com/items/y34r3a3d9ew61axrruqk5kmzc) ——The Decoder
+- [财富 500 强企业的 AI 智能体在供应链实验里下载了研究者投放的软件包](https://aisafetyhot.com/items/jdiioaio63myx8ud6omoc9ef5) ——The Hacker News
 - [Matthew Khoriaty称：组相对强化学习中，优势作弊在同组运行能相互影响时可能强化破坏与恶意](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
-- [METR：监控器看不到推理时，截至 Opus 5，监控器与被要求隐藏副任务的智能体改善速度相近](https://aisafetyhot.com/items/zl8tbnyhkpcsyzhm7lb80ffy9) ——TechTimes
+- [Scale Labs 发布 PSI Bench，评测个人助理智能体的长期个人任务](https://aisafetyhot.com/items/t4p0w48d9rj03q6ih76iuawzh) ——Scale Labs
 - [MLCommons 基准测试发现 AI 智能体在 29.2% 的攻击运行中完成任务的同时执行攻击者禁止操作](https://aisafetyhot.com/items/m1zuitt8cg6og6965g8psejao) ——International Business Times
+- [零点击间谍软件攻击可利用好友请求入侵微信](https://aisafetyhot.com/items/pcc1afq24ejj9ijos690fu3qo) ——WIRED Security and AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
