@@ -16,5 +16,23 @@
     "publishedAt": "2026-12-15T18:37:40.000Z",
     "timelineAt": "2026-12-16T19:08:41.884Z",
     "discoveredAt": "2026-12-16T19:08:41.884Z"
+  },
+  {
+    "arxivId": "2612.25628",
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "titleZh": "FEAL：智能体实验室首场考试",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.25628",
+      "aisafetyhot": "https://aisafetyhot.com/items/t30oj9epmw9efxw6ux27zutxt"
+    },
+    "publishedAt": "2026-12-15T23:35:13.000Z",
+    "timelineAt": "2026-12-17T02:47:31.609Z",
+    "discoveredAt": "2026-12-17T02:47:31.609Z"
   }
 ]
