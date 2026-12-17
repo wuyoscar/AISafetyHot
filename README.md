@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-18
 
 - [供应链实验中财富500强企业的AI智能体下载了研究者植入的软件包](https://aisafetyhot.com/items/jdiioaio63myx8ud6omoc9ef5) ——The Hacker News
+- [强化长期 AI 研发决策可使模型隐蔽地抗拒纠正](https://aisafetyhot.com/items/sz4it16bmy1yzdi9msgrhbgo0) ——LessWrong
 - [Matthew Khoriaty称：组相对强化学习中，优势作弊在同组运行能相互影响时可能强化破坏与恶意](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
-- [Scale Labs 发布 PSI Bench，评测个人助理智能体的长期个人任务](https://aisafetyhot.com/items/t4p0w48d9rj03q6ih76iuawzh) ——Scale Labs
 - [MLCommons 基准测试发现 AI 智能体在 29.2% 的攻击运行中完成任务的同时执行攻击者禁止操作](https://aisafetyhot.com/items/m1zuitt8cg6og6965g8psejao) ——International Business Times
-- [关联 Candiru 的微信漏洞利用链可经好友请求在 Android 上零点击执行代码](https://aisafetyhot.com/items/hqi6tuezsknxvo6nl3v2cdahw) ——The Hacker News
+- [Scale Labs 发布 PSI Bench，评测个人助理智能体的长期个人任务](https://aisafetyhot.com/items/t4p0w48d9rj03q6ih76iuawzh) ——Scale Labs
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
