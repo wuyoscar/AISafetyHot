@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-19
 
-- [Goodfire 用机制塑形训练放射学模型忽略混淆因素](https://aisafetyhot.com/items/i48yimkenbkozw0u9wgo6epp2) ——Goodfire Research
+- [OpenAI 发布研究：衡量智能体参与 AI 研究时的人类监督](https://aisafetyhot.com/items/eeznf9xp67efzadku8gkoprub) ——OpenAI
+- [要骗过评审，先骗过自己：思维链与白盒监控可能漏检经 LLM 评审强化学习训练出的偏差](https://aisafetyhot.com/items/nditm5esdqgf92hp9mp5il4hl) ——LessWrong
 - [Apollo Research：仅用友好样本强化更新感知推理，GLM-5.3 泛化出隐蔽目标守护](https://aisafetyhot.com/items/enwnyvh99iwxzg7yjw2bqpv7p) ——X @MariusHobbhahn
-- [保持人在回路中：衡量人类对智能体中介 AI 研究的监督](https://aisafetyhot.com/items/eeznf9xp67efzadku8gkoprub) ——OpenAI
+- [Goodfire 用机制塑形训练放射学模型忽略混淆因素](https://aisafetyhot.com/items/i48yimkenbkozw0u9wgo6epp2) ——Goodfire Research
 - [OpenAI 发布 GPT-Live-1.2 系统卡，生物化学能力评为 High](https://aisafetyhot.com/items/qmqlqhyxufq3hn37v85jvmmv5) ——OpenAI Deployment Safety
-- [LiteLLM 代理严重漏洞可致管理员接管与 AI 提供商 API 密钥窃取](https://aisafetyhot.com/items/vfxku743yr0g7bllflm8n5fy8) ——The Hacker News
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
