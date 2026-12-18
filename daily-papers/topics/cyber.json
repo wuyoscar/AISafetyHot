@@ -1,5 +1,33 @@
 [
   {
+    "id": "usenix-security:2026:mcfadden",
+    "kind": "conference",
+    "title": "SoK: The Pitfalls of Deep Reinforcement Learning for Cybersecurity",
+    "titleZh": "SoK：深度强化学习用于网络安全的常见陷阱",
+    "line": "系统化分析66篇DRL4Sec论文，归纳出11个方法学陷阱（平均每篇超5个），并在自主网络防御、对抗性恶意软件生成和Web安全测试环境中验证其实际影响。",
+    "topics": [
+      {
+        "slug": "cyber",
+        "name": "AI 与网络攻防"
+      }
+    ],
+    "venue": "USENIX Security 2026",
+    "date": null,
+    "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/mcfadden",
+    "site": null,
+    "authors": [
+      "Shae McFadden",
+      "Myles Foley",
+      "Elizabeth Bates",
+      "Ilias Tsingenopoulos",
+      "Sanyam Vyas",
+      "Vasilios Mavroudis",
+      "Chris Hicks",
+      "Fabio Pierazzi"
+    ],
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "ase:2026:e01c2946-c7f4-45ee-b8f8-891a7894b67e",
     "kind": "conference",
     "title": "CtxFuzz: Context-Aware Directed Fuzzing via Runtime Fuzzer-Agent Cooperation",

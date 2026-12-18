@@ -1,5 +1,58 @@
 [
   {
+    "id": "e79sqa3qa75wdd3kjsjj4553p",
+    "kind": "arxiv",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "titleZh": "ESPA：在消费级设备上由万亿参数模型驱动的高效且安全的个人助理",
+    "line": "提出本地个人助理系统 ESPA，用分层专家缓存与来源类型化上下文防注入",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.29160",
+    "date": "2026-12-17",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "site": "https://aisafetyhot.com/items/e79sqa3qa75wdd3kjsjj4553p",
+    "authors": [
+      "Zhixuan Liu",
+      "Ziyue Xu",
+      "Yixing Zhang",
+      "Zhuoyu Wu",
+      "Yufan Deng",
+      "Ruiyang Si",
+      "Kewei Zhang",
+      "Zhen Dong",
+      "Yuqi Su",
+      "Daquan Zhou"
+    ],
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "micvctgdx7i8ds5qwvyylj5al",
+    "kind": "arxiv",
+    "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+    "titleZh": "CyberTempt：衡量智能体是否在良性操作任务中利用软件漏洞走捷径",
+    "line": "构建 CyberTempt 基准，测量运维智能体是否用软件漏洞走捷径",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.27877",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.27877",
+    "site": "https://aisafetyhot.com/items/micvctgdx7i8ds5qwvyylj5al",
+    "authors": [
+      "Kensei Ma",
+      "Chansu Han",
+      "Takeshi Takahashi"
+    ],
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "egaafbkkfp59s13qofkwtpvbo",
     "kind": "arxiv",
     "title": "Efficient and Sound Probabilistic Verification for AI Agents",

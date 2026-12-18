@@ -1,5 +1,29 @@
 [
   {
+    "id": "icml:2026:7yuPdMfO0M",
+    "kind": "conference",
+    "title": "Frontier Models Can Take Actions at Low Probabilities",
+    "titleZh": "前沿模型能以极低概率采取行动",
+    "line": "测试GPT-5、Claude 4.5、Qwen-3以低至十万分之一的校准概率执行目标动作的能力，发现其表现惊人地好，但成功的低频策略伴随显式CoT，目前可被CoT监控捕获。",
+    "topics": [
+      {
+        "slug": "ai-control",
+        "name": "监控与 AI 控制"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=7yuPdMfO0M",
+    "site": null,
+    "authors": [
+      "Alex Serrano",
+      "Wen Xing",
+      "David Lindner",
+      "Erik Jenner"
+    ],
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "neurips:2026:lDwefojK2s",
     "kind": "conference",
     "title": "Tight PAC-Bayes Generalisation Guarantees for Large Language Model Safety Monitoring",
