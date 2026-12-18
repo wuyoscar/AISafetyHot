@@ -72,9 +72,9 @@
     "discoveredAt": "2026-12-14T05:10:15.022Z"
   },
   {
-    "arxivId": "2612.17696",
-    "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
-    "titleZh": "P4Ms：面向多阶段与多模态模型的隐私测量",
+    "arxivId": "2612.21511",
+    "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+    "titleZh": "你的智能体告诉你了吗？评估 LLM 智能体的偏差披露",
     "authors": [],
     "category": null,
     "selected": true,
@@ -82,11 +82,11 @@
     "summaryZh": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.17696",
-      "aisafetyhot": "https://aisafetyhot.com/items/j2cht6st0d87ib23c1qrufaqu"
+      "paper": "https://arxiv.org/abs/2612.21511",
+      "aisafetyhot": "https://aisafetyhot.com/items/nvai2u6qrx1am6ro4lsohpnzw"
     },
-    "publishedAt": "2026-12-10T21:34:43.000Z",
-    "timelineAt": "2026-12-14T05:33:02.028Z",
-    "discoveredAt": "2026-12-14T05:33:02.028Z"
+    "publishedAt": "2026-12-14T05:22:05.000Z",
+    "timelineAt": "2026-12-14T05:22:05.000Z",
+    "discoveredAt": "2026-12-18T04:41:34.198Z"
   }
 ]
