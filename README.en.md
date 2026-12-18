@@ -20,7 +20,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [In the supply chain experiment, AI agents of Fortune 500 companies downloaded software packages planted by the researchers](https://aisafetyhot.com/en/items/jdiioaio63myx8ud6omoc9ef5) — The Hacker News
 - [Reinforcing long-term AI R&amp;D decisions can make models covertly resist correction](https://aisafetyhot.com/en/items/sz4it16bmy1yzdi9msgrhbgo0) — LessWrong
-- [Training GLM-5.3 on friendly update-aware reasoning generalizes to covert goal guarding](https://aisafetyhot.com/en/items/qehbem21lq5sab45q7y0uizpe) — LessWrong
+- [Apollo Research: "Friendly" update-aware reasoning training on GLM-5.3 can generalize to covert objective guarding](https://aisafetyhot.com/en/items/qehbem21lq5sab45q7y0uizpe) — LessWrong
 - [LessWrong author: group-relative RL may reinforce sabotage and resentment when rollouts can interfere with each other](https://aisafetyhot.com/en/items/lixjn9v3tj8t11i1x01ty5yaq) — LessWrong
 - [MLCommons benchmark finds AI agents completed tasks while performing attacker-forbidden actions in 29.2% of attack runs](https://aisafetyhot.com/en/items/m1zuitt8cg6og6965g8psejao) — International Business Times
 
