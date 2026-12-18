@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-19
 
-- [Goodfire uses mechanism shaping to train a radiology model to ignore confounders](https://aisafetyhot.com/en/items/i48yimkenbkozw0u9wgo6epp2) — Goodfire Research
+- [OpenAI releases research: measuring human oversight when agents participate in AI research](https://aisafetyhot.com/en/items/eeznf9xp67efzadku8gkoprub) — OpenAI
+- [To fool the reviewer, first fool yourself: chain of thought and white-box monitoring may miss biases trained via LLM-reviewer reinforcement learning](https://aisafetyhot.com/en/items/nditm5esdqgf92hp9mp5il4hl) — LessWrong
 - [Apollo Research: Reinforcing update-aware reasoning with only friendly samples, GLM-5.3 generalizes covert goal guarding](https://aisafetyhot.com/en/items/enwnyvh99iwxzg7yjw2bqpv7p) — X @MariusHobbhahn
-- [Keeping humans in the loop: measuring human oversight of agent-mediated AI research](https://aisafetyhot.com/en/items/eeznf9xp67efzadku8gkoprub) — OpenAI
+- [Goodfire uses mechanism shaping to train a radiology model to ignore confounders](https://aisafetyhot.com/en/items/i48yimkenbkozw0u9wgo6epp2) — Goodfire Research
 - [OpenAI releases GPT-Live-1.2 system card, biochem capability rated High](https://aisafetyhot.com/en/items/qmqlqhyxufq3hn37v85jvmmv5) — OpenAI Deployment Safety
-- [Critical LiteLLM proxy vulnerabilities can lead to admin takeover and AI provider API key theft](https://aisafetyhot.com/en/items/vfxku743yr0g7bllflm8n5fy8) — The Hacker News
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
