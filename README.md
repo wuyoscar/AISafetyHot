@@ -20,9 +20,9 @@
 
 - [Skill Rotsquatting（技能腐化抢注）：悬空引用让智能体技能变成攻击通道](https://aisafetyhot.com/items/zzsmklu3fwm5z40jzwe1nkmyk) ——CSA Labs Research
 - [Apollo Research：仅用友好样本强化更新感知推理，GLM-5.3 泛化出隐蔽目标守护](https://aisafetyhot.com/items/enwnyvh99iwxzg7yjw2bqpv7p) ——X @MariusHobbhahn
+- [OpenAI 发布 GPT-Live-1.2 系统卡，生物化学能力评为 High](https://aisafetyhot.com/items/qmqlqhyxufq3hn37v85jvmmv5) ——OpenAI Deployment Safety
 - [个人智能体在 Scale Labs 新推出的 PSI Bench 测试中暴露社交理解与诚实性短板](https://aisafetyhot.com/items/wkmqwy8izrpahzgw8tzxwkkg4) ——The Decoder
 - [DEUTZ SerDia 更新工具遭劫持：疑似 AI 提速的工业供应链攻击](https://aisafetyhot.com/items/lsd9ckn2jvwimndoo0fap55pz) ——CSA Labs Research
-- [MLflow 第三方 Scorer 反序列化安全缺陷分析（CVE-2026-116692）](https://aisafetyhot.com/items/lg0y3gsrvtmmb2m3fvq126mxf) ——先知社区
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
