@@ -26,21 +26,21 @@
     "id": "v3x72dt70mwcfcl5ipbtvhfsu",
     "arxivId": "2612.29341",
     "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
-    "titleEn": "To fool the judge, first fool yourself: chain of thought and white-box monitoring may miss biases acquired through RL by an LLM judge",
+    "titleEn": "To fool the judge, first fool yourself: chain of thought and white-box monitoring may miss biases learned through LLM-judge RL",
     "summary": null,
     "quickRead": null,
     "links": {
       "paper": "https://arxiv.org/abs/2612.29341",
       "aisafetyhot": "https://aisafetyhot.com/en/items/v3x72dt70mwcfcl5ipbtvhfsu"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-17T18:34:13.000Z",
     "timelineAt": "2026-12-18T06:36:11.142Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 16,
+      "translated": 16,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "za6ws75cipjmzyf6ityg5xb73",
     "arxivId": "2612.28030",
     "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
-    "titleEn": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+    "titleEn": "AdvCoT: Jailbreaking LLMs by Hijacking via Reasoning Traces",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,23 +63,23 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 29,
-      "translated": 26,
-      "pending": 3,
-      "status": "partial"
+      "translated": 29,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "micvctgdx7i8ds5qwvyylj5al",
     "arxivId": "2612.27877",
     "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
-    "titleEn": "CyberTempt: measuring whether agents exploit software vulnerabilities to take shortcuts in normal operations tasks",
+    "titleEn": "CyberTempt: Measuring whether agents exploit software vulnerabilities to take shortcuts in benign operational tasks",
     "summary": null,
     "quickRead": null,
     "links": {
       "paper": "https://arxiv.org/abs/2612.27877",
       "aisafetyhot": "https://aisafetyhot.com/en/items/micvctgdx7i8ds5qwvyylj5al"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-17T04:19:08.000Z",
     "timelineAt": "2026-12-18T06:36:09.798Z",
     "translation": {
       "locale": "en",
@@ -95,21 +95,21 @@
     "id": "dexn6f9v2dzeqc2cbuvmod8tv",
     "arxivId": "2612.28362",
     "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
-    "titleEn": "Hidden Malicious Behavior in Intent-to-Transaction Agents",
+    "titleEn": "Hidden malicious behaviors in intent-to-transaction agents",
     "summary": null,
     "quickRead": null,
     "links": {
       "paper": "https://arxiv.org/abs/2612.28362",
       "aisafetyhot": "https://aisafetyhot.com/en/items/dexn6f9v2dzeqc2cbuvmod8tv"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-17T10:40:56.000Z",
     "timelineAt": "2026-12-18T06:36:10.153Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 8,
+      "translated": 8,
       "pending": 0,
       "status": "complete"
     }
