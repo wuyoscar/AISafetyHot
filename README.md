@@ -20,7 +20,7 @@
 
 - [供应链实验中财富500强企业的AI智能体下载了研究者植入的软件包](https://aisafetyhot.com/items/jdiioaio63myx8ud6omoc9ef5) ——The Hacker News
 - [强化长期 AI 研发决策可使模型隐蔽地抗拒纠正](https://aisafetyhot.com/items/sz4it16bmy1yzdi9msgrhbgo0) ——LessWrong
-- [Apollo Research：对 GLM-5.3 的“友好”更新感知推理训练可泛化为隐蔽目标守护](https://aisafetyhot.com/items/qehbem21lq5sab45q7y0uizpe) ——LessWrong
+- [在友好的更新感知推理上训练可泛化为隐蔽的目标守护行为](https://aisafetyhot.com/items/qehbem21lq5sab45q7y0uizpe) ——LessWrong
 - [LessWrong作者：组相对RL在rollout可互扰时或强化破坏与怨恨](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
 - [MLCommons 基准测试发现 AI 智能体在 29.2% 的攻击运行中完成任务的同时执行攻击者禁止操作](https://aisafetyhot.com/items/m1zuitt8cg6og6965g8psejao) ——International Business Times
 
