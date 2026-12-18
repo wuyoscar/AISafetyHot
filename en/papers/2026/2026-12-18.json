@@ -39,8 +39,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 16,
-      "translated": 16,
+      "total": 24,
+      "translated": 24,
       "pending": 0,
       "status": "complete"
     }
@@ -72,7 +72,7 @@
     "id": "micvctgdx7i8ds5qwvyylj5al",
     "arxivId": "2612.27877",
     "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
-    "titleEn": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+    "titleEn": "CyberTempt: Measuring whether agents exploit software vulnerabilities to take shortcuts in benign operational tasks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,16 +86,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 12,
-      "translated": 8,
-      "pending": 4,
-      "status": "partial"
+      "translated": 12,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "dexn6f9v2dzeqc2cbuvmod8tv",
     "arxivId": "2612.28362",
     "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
-    "titleEn": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+    "titleEn": "Hidden malicious behaviors in intent-to-transaction agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 16,
-      "translated": 12,
-      "pending": 4,
-      "status": "partial"
+      "translated": 16,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]
