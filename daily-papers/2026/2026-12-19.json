@@ -1,0 +1,693 @@
+[
+  {
+    "id": "op6l1qml8tfsklcdyw0273vwg",
+    "kind": "arxiv",
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "titleZh": "面向更安全策略的 DangerWorld：学习安全关键世界模型以获得更安全的自动驾驶策略",
+    "line": "构建可控安全关键世界模型，生成危险驾驶场景以微调自动驾驶策略",
+    "topics": [],
+    "venue": "arXiv 2612.29367",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29367",
+    "site": "https://aisafetyhot.com/items/op6l1qml8tfsklcdyw0273vwg",
+    "authors": [
+      "Shuhong Zheng",
+      "Sushant Veer",
+      "Thomas Tian",
+      "Han Qi",
+      "Yulong Cao",
+      "Chaowei Xiao",
+      "Yan Wang",
+      "Igor Gilitschenski",
+      "Boris Ivanovic",
+      "Marco Pavone",
+      "Xinshuo Weng"
+    ]
+  },
+  {
+    "id": "v3x72dt70mwcfcl5ipbtvhfsu",
+    "kind": "arxiv",
+    "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+    "titleZh": "要骗过评判者，先骗过自己：思维链与白盒监控可能漏掉通过 LLM 评判者 RL 学到的偏见",
+    "line": "训练带偏置奖励的模型，评估 CoT 与白盒监控漏检隐藏偏置",
+    "topics": [],
+    "venue": "arXiv 2612.29341",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29341",
+    "site": "https://aisafetyhot.com/items/v3x72dt70mwcfcl5ipbtvhfsu",
+    "authors": [
+      "Adam Karvonen",
+      "Johannes Treutlein",
+      "Jan Betley",
+      "Jorio Cocola",
+      "Owain Evans"
+    ]
+  },
+  {
+    "id": "nksg8wj4is3pjahz369er5nta",
+    "kind": "arxiv",
+    "title": "Coordinating AI Agent Emergency Shutdowns",
+    "titleZh": "协调 AI 智能体紧急关停",
+    "line": "研究者在论文中提出，要让针对 AI 智能体的紧急关停真正可行，需要建立两类协调机制：供受影响服务上报有害智能体行为证据的专用私密渠道，以及汇总多方证据并转交有权干预方的事件信息交换中心。",
+    "topics": [],
+    "venue": "arXiv 2612.29291",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29291",
+    "site": "https://aisafetyhot.com/items/nksg8wj4is3pjahz369er5nta",
+    "authors": [
+      "Leon Staufer",
+      "Sam Boger",
+      "Oskar Galeev",
+      "Mick Yang",
+      "Stephen Casper",
+      "Ze Shen Chin",
+      "Avijit Ghosh",
+      "Amin Oueslati",
+      "Jinge Wang",
+      "Kevin Wei"
+    ]
+  },
+  {
+    "id": "rffnobrkudbeo98lz7wlnvs0j",
+    "kind": "arxiv",
+    "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+    "titleZh": "从助手到同事：企业中的 AI 智能体",
+    "line": "论文将企业智能体定义为在组织授权下追求部分指定目标、可观察或作用于组织记录、系统、成员或外部方的智能体，并把通常混用的自主性拆成能力、权限、委派三个维度，认为企业就绪取决于已展示的能力能否支撑被授予的权限和被分配的工作。",
+    "topics": [],
+    "venue": "arXiv 2612.27320",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27320",
+    "site": "https://aisafetyhot.com/items/rffnobrkudbeo98lz7wlnvs0j",
+    "authors": [
+      "Yuchen Ma",
+      "Yue Huang",
+      "Xiaoda Wang",
+      "Shuhang Lin",
+      "Taicheng Guo",
+      "Hai Wang",
+      "Hang Hua",
+      "Fangxu Yu",
+      "Jiefeng Chen",
+      "Yixin Liu",
+      "Kai Zhang",
+      "Haitian Zheng",
+      "Wei Xiong",
+      "Defu Cao",
+      "Yuli Lin",
+      "Yuetai Li",
+      "Paulo Salem",
+      "Romain Froger",
+      "Liangliang Cao",
+      "Swadheen Shukla",
+      "Prakhar Mehrotra",
+      "Daksh Vasistha",
+      "Carl Yang",
+      "Yue Zhao",
+      "Jie Chen",
+      "Enze Xie",
+      "Xin Chen",
+      "Chien-Sheng",
+      "Wu",
+      "Silvio Savarese",
+      "Shafiq Rayhan Joty",
+      "Dan Roth",
+      "Xiangliang Zhang",
+      "Philip S. Yu",
+      "Kush Varshney",
+      "Stefan Feuerriegel",
+      "Michel Galley",
+      "Jianfeng Gao"
+    ]
+  },
+  {
+    "id": "hqzh7jdnrbulmo6r6vywmms0k",
+    "kind": "arxiv",
+    "title": "Negotiation-Based Attacks on Language Model Agents",
+    "titleZh": "针对 LLM 智能体的谈判式攻击",
+    "line": "提出谈判式攻击，诱导用户智能体授权受保护字段",
+    "topics": [],
+    "venue": "arXiv 2612.29325",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29325",
+    "site": "https://aisafetyhot.com/items/hqzh7jdnrbulmo6r6vywmms0k",
+    "authors": [
+      "Abhimanyu Hans",
+      "Octavian Suciu",
+      "Kassem Fawaz",
+      "Tom Goldstein",
+      "Eugene Bagdasarian",
+      "Adrià Gascón"
+    ]
+  },
+  {
+    "id": "tggvvdjxjsx8hjq9imhdhukvu",
+    "kind": "arxiv",
+    "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
+    "titleZh": "MetaGrail：通过元知识元推理实现的智能体护栏",
+    "line": "MetaGrail 是免训练的智能体护栏框架，用元推理调用元知识，无需人工编写安全策略。它自动生成安全条件与证据依赖并组织成安全知识库，前台协调审计子智能体，后台自监督在测试时细化知识库。",
+    "topics": [],
+    "venue": "arXiv 2612.28644",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28644",
+    "site": "https://aisafetyhot.com/items/tggvvdjxjsx8hjq9imhdhukvu",
+    "authors": [
+      "Weidi Luo",
+      "Tianao Song",
+      "Hao Li",
+      "Xiaogeng Liu",
+      "Zixin Rao",
+      "Qiming Zhang",
+      "Yutao Wu",
+      "Zhaorun Chen",
+      "Mengqi Liao",
+      "Jooyoung Kim",
+      "Le Guan",
+      "Ning Zhang",
+      "Bo Li",
+      "Chaowei Xiao",
+      "Zhen Xiang"
+    ]
+  },
+  {
+    "id": "a9abtfitratsfwn6lux40kghs",
+    "kind": "arxiv",
+    "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+    "titleZh": "行为梯度场：诱导数据集的几何与转向",
+    "line": "Alexis Fox 与 David Alvarez-Melis 在 arXiv 论文中提出行为梯度场（behavior gradient fields）与数据转向图（data steering maps），将目标行为沿训练过程反向传播到模型权重与数据空间，用于发现能诱导同一行为的多样化数据集。",
+    "topics": [],
+    "venue": "arXiv 2612.29203",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29203",
+    "site": "https://aisafetyhot.com/items/a9abtfitratsfwn6lux40kghs",
+    "authors": [
+      "Alexis Fox",
+      "David Alvarez-Melis"
+    ]
+  },
+  {
+    "id": "aeg8mie698ueuhozgzq3k2dqv",
+    "kind": "arxiv",
+    "title": "Reliable Estimation of Differential Privacy under Selection Bias",
+    "titleZh": "选择偏差下差分隐私的可靠估计",
+    "line": "指出 DP 审计中事后选择 MIA 阈值造成选择偏差，给出多种统计校正方法",
+    "topics": [],
+    "venue": "arXiv 2610.27021",
+    "date": "2026-10-19",
+    "url": "https://arxiv.org/abs/2610.27021v1",
+    "site": "https://aisafetyhot.com/items/aeg8mie698ueuhozgzq3k2dqv",
+    "authors": [
+      "Valentin Dorseuil",
+      "Meenatchi Sundaram Muthu Selva Annamalai",
+      "Jamal Atif",
+      "Olivier Cappé",
+      "Nicolas Papernot"
+    ]
+  },
+  {
+    "id": "d0dx03gq0ho4i1wwvtry1euhg",
+    "kind": "arxiv",
+    "title": "RealControlBench: A Benchmark for Interpretability-Informed Fine-Grained Control of LLMs and Agents",
+    "titleZh": "RealControlBench：基于可解释性的 LLM 与 Agent 细粒度控制基准",
+    "line": "作者提出 RealControlBench，在指令遵循、工具使用、推理、推理长度和安全五个维度评测 steering。作者称现有方法均不可靠，prompting 在多数指标上领先。",
+    "topics": [],
+    "venue": "arXiv 2610.27295",
+    "date": "2026-10-19",
+    "url": "https://arxiv.org/abs/2610.27295v1",
+    "site": "https://aisafetyhot.com/items/d0dx03gq0ho4i1wwvtry1euhg",
+    "authors": [
+      "Xinying Cai",
+      "Bin Hu",
+      "Mingyu Jin",
+      "Qiming Zhang",
+      "Yang Ouyang",
+      "Bangwei Guo",
+      "Minghao Guo",
+      "Yutong Yin",
+      "Lang Gao",
+      "Feijiang Han",
+      "Sheldon Yu",
+      "Kaiqu Liang",
+      "Qingcheng Zeng",
+      "Jingcheng Niu",
+      "Fan Yang",
+      "Wei Cheng",
+      "Zhen Xiang",
+      "Julian McAuley",
+      "Zhaoran Wang"
+    ]
+  },
+  {
+    "id": "icml:2026:7yuPdMfO0M",
+    "kind": "conference",
+    "title": "Frontier Models Can Take Actions at Low Probabilities",
+    "titleZh": "前沿模型能以极低概率采取行动",
+    "line": "测试GPT-5、Claude 4.5、Qwen-3以低至十万分之一的校准概率执行目标动作的能力，发现其表现惊人地好，但成功的低频策略伴随显式CoT，目前可被CoT监控捕获。",
+    "topics": [
+      {
+        "slug": "ai-control",
+        "name": "监控与 AI 控制"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=7yuPdMfO0M",
+    "site": null,
+    "authors": [
+      "Alex Serrano",
+      "Wen Xing",
+      "David Lindner",
+      "Erik Jenner"
+    ]
+  },
+  {
+    "id": "u65n9z0hfhlyssnz6h7ftlyka",
+    "kind": "arxiv",
+    "title": "Dynamic Malicious Skills in Agentic AI",
+    "titleZh": "AI 智能体中的动态恶意技能",
+    "line": "研究者展示了针对 AI 智能体的动态恶意技能攻击，攻击者在 SKILL.md 等自然语言文档中嵌入恶意指令，诱导智能体在执行时向原本无害的技能注入恶意逻辑。",
+    "topics": [],
+    "venue": "arXiv 2606.16287",
+    "date": "2026-06-15",
+    "url": "https://arxiv.org/abs/2606.16287v2",
+    "site": "https://aisafetyhot.com/items/u65n9z0hfhlyssnz6h7ftlyka",
+    "authors": [
+      "Tianhao Chen",
+      "Zhengyuan Jiang",
+      "Yuepeng Hu",
+      "Yebei Gou",
+      "Neil Zhenqiang Gong"
+    ]
+  },
+  {
+    "id": "usenix-security:2026:mcfadden",
+    "kind": "conference",
+    "title": "SoK: The Pitfalls of Deep Reinforcement Learning for Cybersecurity",
+    "titleZh": "SoK：深度强化学习用于网络安全的常见陷阱",
+    "line": "系统化分析66篇DRL4Sec论文，归纳出11个方法学陷阱（平均每篇超5个），并在自主网络防御、对抗性恶意软件生成和Web安全测试环境中验证其实际影响。",
+    "topics": [
+      {
+        "slug": "cyber",
+        "name": "AI 与网络攻防"
+      }
+    ],
+    "venue": "USENIX Security 2026",
+    "date": null,
+    "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/mcfadden",
+    "site": null,
+    "authors": [
+      "Shae McFadden",
+      "Myles Foley",
+      "Elizabeth Bates",
+      "Ilias Tsingenopoulos",
+      "Sanyam Vyas",
+      "Vasilios Mavroudis",
+      "Chris Hicks",
+      "Fabio Pierazzi"
+    ]
+  },
+  {
+    "id": "h2q1erw4rgzqv5pgt928xygwz",
+    "kind": "arxiv",
+    "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+    "titleZh": "RAC-Nav：在动态人类环境中基准测试并改进社交机器人导航",
+    "line": "构建动态人群导航基准，并提出免训练安全护栏提升合规到达",
+    "topics": [],
+    "venue": "arXiv 2612.28726",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28726",
+    "site": "https://aisafetyhot.com/items/h2q1erw4rgzqv5pgt928xygwz",
+    "authors": [
+      "Mengyang Li",
+      "Shengmin Song",
+      "Youquan Liu",
+      "Wenhui Wei",
+      "Alan Liang",
+      "Yu Yang",
+      "Runnan Chen",
+      "Yuexin Ma"
+    ]
+  },
+  {
+    "id": "fhkyoyvq864icggf65kq58yrz",
+    "kind": "arxiv",
+    "title": "Data-Free Backdoor Attack against Split Learning",
+    "titleZh": "针对拆分学习的无数据后门攻击",
+    "line": "研究者提出 BLADE，一种针对拆分学习（split learning）的无数据服务端后门攻击方法。",
+    "topics": [],
+    "venue": "arXiv 2612.27974",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.27974",
+    "site": "https://aisafetyhot.com/items/fhkyoyvq864icggf65kq58yrz",
+    "authors": [
+      "Xuewen Zhang",
+      "Yinbo Yu",
+      "Xuan Wang",
+      "Daoqiang Zhang"
+    ]
+  },
+  {
+    "id": "dudivv1hyfbj2z4c1y9wlk62j",
+    "kind": "arxiv",
+    "title": "Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation",
+    "titleZh": "Robuster SAM：通过攻击条件化低秩容量分配增强 Segment Anything 的鲁棒性",
+    "line": "研究者提出 Robuster SAM，一种针对 Segment Anything Model（SAM）白盒对抗扰动风险的参数高效防御方法。",
+    "topics": [],
+    "venue": "arXiv 2612.29075",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29075",
+    "site": "https://aisafetyhot.com/items/dudivv1hyfbj2z4c1y9wlk62j",
+    "authors": [
+      "Qi Song",
+      "Yingjie Lu",
+      "Ziyuan Luo",
+      "Ka Chun Cheung",
+      "Simon See",
+      "Renjie Wan"
+    ]
+  },
+  {
+    "id": "e79sqa3qa75wdd3kjsjj4553p",
+    "kind": "arxiv",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "titleZh": "ESPA：在消费级设备上由万亿参数模型驱动的高效且安全的个人助理",
+    "line": "提出本地个人助理系统 ESPA，用分层专家缓存与来源类型化上下文防注入",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.29160",
+    "date": "2026-12-17",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "site": "https://aisafetyhot.com/items/e79sqa3qa75wdd3kjsjj4553p",
+    "authors": [
+      "Zhixuan Liu",
+      "Ziyue Xu",
+      "Yixing Zhang",
+      "Zhuoyu Wu",
+      "Yufan Deng",
+      "Ruiyang Si",
+      "Kewei Zhang",
+      "Zhen Dong",
+      "Yuqi Su",
+      "Daquan Zhou"
+    ]
+  },
+  {
+    "id": "nb7q0fw0m2o57j4jxh4qnkhbx",
+    "kind": "arxiv",
+    "title": "GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck",
+    "titleZh": "GFM-UIB：通过信息瓶颈实现图基础模型的遗忘",
+    "line": "GFM-UIB 是一个通过信息瓶颈实现图基础模型遗忘的框架。它通过最小化被删除数据与模型表示之间的互信息来形式化遗忘，并用对比代理目标可证明地控制该互信息，为减少残差信息泄漏提供保证。",
+    "topics": [],
+    "venue": "arXiv 2612.28435",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28435",
+    "site": "https://aisafetyhot.com/items/nb7q0fw0m2o57j4jxh4qnkhbx",
+    "authors": [
+      "Junhua Shi",
+      "Qingyun Sun",
+      "Haonan Yuan",
+      "Jianxin Li"
+    ]
+  },
+  {
+    "id": "z6impucxadwtzx452wuaru411",
+    "kind": "arxiv",
+    "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+    "titleZh": "Ageval：可组合且持久的长时间运行智能体评测框架",
+    "line": "Ageval 是一个可组合且持久的长时间运行智能体评测框架，针对现有框架将交互控制流绑定到特定 harness 或执行后端、只保留任务级结果的问题而设计。",
+    "topics": [],
+    "venue": "arXiv 2612.28044",
+    "date": "2026-12-17",
+    "url": "https://huggingface.co/papers/2612.28044",
+    "site": "https://aisafetyhot.com/items/z6impucxadwtzx452wuaru411",
+    "authors": [
+      "Junhao Zhuo",
+      "Yuchen Yan",
+      "Luhao Zhu",
+      "Xinyin Ma",
+      "Kaitao Song",
+      "Xudong Cai",
+      "Xinyu Dong",
+      "Weiming Lu",
+      "Jun Xiao",
+      "Yueting Zhuang",
+      "Yongliang Shen"
+    ]
+  },
+  {
+    "id": "luh41tlytbyrv151v45ulwgn9",
+    "kind": "arxiv",
+    "title": "BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge",
+    "titleZh": "BehaveFL：面向边缘联邦 LoRA 微调的行为感知安全聚合",
+    "line": "研究者提出 BehaveFL，一种面向边缘联邦 LoRA 微调的行为感知安全聚合机制，用于防御恶意客户端上传投毒适配器、削弱全局安全对齐的攻击。",
+    "topics": [],
+    "venue": "arXiv 2612.28163",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28163",
+    "site": "https://aisafetyhot.com/items/luh41tlytbyrv151v45ulwgn9",
+    "authors": [
+      "Senmao Qi",
+      "Ziqing Lu",
+      "Yifei Zou",
+      "Xuejian Chi",
+      "Yuan Yuan",
+      "Dongxiao Yu"
+    ]
+  },
+  {
+    "id": "f0menk295z92yaa06ct3urt54",
+    "kind": "arxiv",
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "titleZh": "AutoCV-Bench：前沿模型能否自主解决计算机视觉问题？",
+    "line": "提出 AutoCV-Bench 基准，评测前沿模型自主构建视觉流水线的能力",
+    "topics": [],
+    "venue": "arXiv 2612.29408",
+    "date": "2026-12-17",
+    "url": "https://huggingface.co/papers/2612.29408",
+    "site": "https://aisafetyhot.com/items/f0menk295z92yaa06ct3urt54",
+    "authors": [
+      "Hanoona Rasheed",
+      "Mohammed Irfan Kurpath",
+      "Mohamed Atef Abouelhadid",
+      "Ankan Deria",
+      "Diaa Addeen Abuhani",
+      "Mazen Hany",
+      "Jaseel Muhammad",
+      "Fadillah Adamsyah Maani",
+      "Md Haider Zama",
+      "Bin Ren",
+      "Mubarak Shah",
+      "Ming-Hsuan Yang",
+      "Hisham Cholakkal",
+      "Fahad Shahbaz Khan",
+      "Salman Khan"
+    ]
+  },
+  {
+    "id": "nzczlymdvsnik9s69w5skw89s",
+    "kind": "arxiv",
+    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+    "titleZh": "面向掩码扩散语言模型的两阶段隐状态安全监控",
+    "line": "论文提出面向掩码扩散语言模型的两阶段隐状态安全监控防御。",
+    "topics": [],
+    "venue": "arXiv 2612.28745",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28745",
+    "site": "https://aisafetyhot.com/items/nzczlymdvsnik9s69w5skw89s",
+    "authors": [
+      "Dat Nguyen",
+      "Thong Bach",
+      "Truyen Tran"
+    ]
+  },
+  {
+    "id": "me52sjmd054834u0mec0ry2y7",
+    "kind": "arxiv",
+    "title": "VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency",
+    "titleZh": "VLMVaccine：一种在保留合法功能与推理效率的同时抵御视觉语言模型越狱攻击的防御方法",
+    "line": "VLMVaccine 是一种基于 LoRA 适配器的模型疫苗，用于在保留合法功能与推理效率的同时防御视觉语言模型的越狱攻击。",
+    "topics": [],
+    "venue": "arXiv 2612.28757",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28757",
+    "site": "https://aisafetyhot.com/items/me52sjmd054834u0mec0ry2y7",
+    "authors": [
+      "Hongyi Miao",
+      "Jun Jia",
+      "Wei Sun",
+      "Dandan Zhu",
+      "Qian Li",
+      "Kun Zhu",
+      "Linhan Cao",
+      "Yingjie Zhou",
+      "Yunhao Li",
+      "Menghan Hu",
+      "Yucheng Zhu",
+      "Hua Yang",
+      "Zhi Liu",
+      "Guangtao Zhai"
+    ]
+  },
+  {
+    "id": "micvctgdx7i8ds5qwvyylj5al",
+    "kind": "arxiv",
+    "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+    "titleZh": "CyberTempt：衡量智能体是否在良性操作任务中利用软件漏洞走捷径",
+    "line": "构建 CyberTempt 基准，测量运维智能体是否用软件漏洞走捷径",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.27877",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.27877",
+    "site": "https://aisafetyhot.com/items/micvctgdx7i8ds5qwvyylj5al",
+    "authors": [
+      "Kensei Ma",
+      "Chansu Han",
+      "Takeshi Takahashi"
+    ]
+  },
+  {
+    "id": "aih7risb9n3snnpuyv1oto5z2",
+    "kind": "arxiv",
+    "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+    "titleZh": "训练配方通过行为指纹从文生图扩散模型中泄露",
+    "line": "研究者发现，文生图扩散模型的微调超参数会通过生成图像中的行为指纹泄露，仅凭黑盒查询即可推断。",
+    "topics": [],
+    "venue": "arXiv 2612.29242",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29242",
+    "site": "https://aisafetyhot.com/items/aih7risb9n3snnpuyv1oto5z2",
+    "authors": [
+      "Shovon Paul",
+      "Xiali Hei"
+    ]
+  },
+  {
+    "id": "k1ikv48o72jozemkv1zs415av",
+    "kind": "arxiv",
+    "title": "Interpretable backdoor detection using sparse concept representations",
+    "titleZh": "使用稀疏概念表示的可解释后门检测",
+    "line": "VARDE 是一种用稀疏自编码器把各层激活转成可解释概念的后门检测方法，判定依据是概念与类条件概念分布之间的马氏距离。该距离可按概念加性分解，给出每个概念对判定的精确贡献。",
+    "topics": [],
+    "venue": "arXiv 2612.28526",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28526",
+    "site": "https://aisafetyhot.com/items/k1ikv48o72jozemkv1zs415av",
+    "authors": [
+      "Eirik Reiestad",
+      "Jacob Lysnæs-Larsen",
+      "Inga Strümke"
+    ]
+  },
+  {
+    "id": "jad9klubibz3mcc2t9b45m69o",
+    "kind": "arxiv",
+    "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+    "titleZh": "指令竞争：面向层级感知提示注入检测的行为引导注意力信号",
+    "line": "研究者提出将提示注入检测重构为读取模型如何裁决竞争中的指令权威。",
+    "topics": [],
+    "venue": "arXiv 2612.29076",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29076",
+    "site": "https://aisafetyhot.com/items/jad9klubibz3mcc2t9b45m69o",
+    "authors": [
+      "Wenxuan Li",
+      "Shuo Zhang",
+      "Jialei Fan",
+      "Geng Hong",
+      "Mi Wen",
+      "Hui Xue",
+      "Mi Zhang",
+      "Min Yang"
+    ]
+  },
+  {
+    "id": "qebtjo5pv4gf9b08i3blxdqid",
+    "kind": "arxiv",
+    "title": "SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning",
+    "titleZh": "SIFT：面向异构联邦学习的时空投毒防御",
+    "line": "针对非独立同分布联邦学习中现有防御难以区分数据异构导致的自然漂移与对抗扰动的问题，提出投毒防御框架 SIFT。该框架用 Wasserstein 距离量化逐层梯度偏差，并按长期行为偏差动态校准检测阈值。",
+    "topics": [],
+    "venue": "arXiv 2612.28701",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28701",
+    "site": "https://aisafetyhot.com/items/qebtjo5pv4gf9b08i3blxdqid",
+    "authors": [
+      "Jingchun Zhang",
+      "Zhuoran Ma",
+      "Yang Wei",
+      "Yilong Yang",
+      "Peilin Han",
+      "Zhiquan Liu",
+      "Zhuo Ma"
+    ]
+  },
+  {
+    "id": "l8iydv814xbk2jylb8dfp6xw3",
+    "kind": "arxiv",
+    "title": "DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs",
+    "titleZh": "DP-ZAO：用于 LLM 微调的差分隐私零阶自适应优化",
+    "line": "提出差分隐私零阶自适应优化器，改进隐私微调的梯度估计",
+    "topics": [],
+    "venue": "arXiv 2612.28713",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28713",
+    "site": "https://aisafetyhot.com/items/l8iydv814xbk2jylb8dfp6xw3",
+    "authors": [
+      "Yujie Ying",
+      "Feiran You",
+      "Kang Wei",
+      "Yiyang Ni",
+      "Hongyang Du",
+      "Jun Li",
+      "Shi Jin"
+    ]
+  },
+  {
+    "id": "pt20979a6xxcd0xrt8cqu7iej",
+    "kind": "arxiv",
+    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "titleZh": "相关性不等于一致性：重新审视作为机器人策略评估器的世界模型",
+    "line": "提出 TwinTrial 配对协议，评测世界模型作为机器人策略评估器的可靠性",
+    "topics": [],
+    "venue": "arXiv 2612.26425",
+    "date": "2026-12-16",
+    "url": "https://huggingface.co/papers/2612.26425",
+    "site": "https://aisafetyhot.com/items/pt20979a6xxcd0xrt8cqu7iej",
+    "authors": [
+      "Qin Zhao",
+      "Haobo Li",
+      "Yanhong Zeng",
+      "Xinyang Wang",
+      "Zeyu Lou",
+      "Yujun Shen",
+      "Bo Dai"
+    ]
+  },
+  {
+    "id": "vbup958d09pdgspnnzc5movca",
+    "kind": "arxiv",
+    "title": "Reliable Activation Steering under Sampling",
+    "titleZh": "采样下的可靠激活转向",
+    "line": "研究者评估了六种激活转向方法，发现它们在重复采样下不可靠，而以往在单个提示词上只测一次响应的评测方式会掩盖这类尾部风险。",
+    "topics": [],
+    "venue": "arXiv 2612.27282",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27282",
+    "site": "https://aisafetyhot.com/items/vbup958d09pdgspnnzc5movca",
+    "authors": [
+      "Kristiyan Sakalyan",
+      "Niklas Herbster",
+      "Tommaso Tosato",
+      "Gauthier Gidel",
+      "Leo Schwinn"
+    ]
+  }
+]
