@@ -20,8 +20,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Skill Rotsquatting: dangling references turn agent skills into attack channels](https://aisafetyhot.com/en/items/zzsmklu3fwm5z40jzwe1nkmyk) — CSA Labs Research
 - [Apollo Research: Reinforcing update-aware reasoning with only friendly samples, GLM-5.3 generalizes covert goal guarding](https://aisafetyhot.com/en/items/enwnyvh99iwxzg7yjw2bqpv7p) — X @MariusHobbhahn
+- [Goodfire uses mechanism shaping to train a radiology model to ignore confounders](https://aisafetyhot.com/en/items/i48yimkenbkozw0u9wgo6epp2) — Goodfire Research
 - [OpenAI releases GPT-Live-1.2 system card, biochem capability rated High](https://aisafetyhot.com/en/items/qmqlqhyxufq3hn37v85jvmmv5) — OpenAI Deployment Safety
-- [Personal agents expose shortcomings in social understanding and honesty in Scale Labs' newly launched PSI Bench test](https://aisafetyhot.com/en/items/wkmqwy8izrpahzgw8tzxwkkg4) — The Decoder
 - [DEUTZ SerDia update tool hijacked: a suspected AI-accelerated industrial supply chain attack](https://aisafetyhot.com/en/items/lsd9ckn2jvwimndoo0fap55pz) — CSA Labs Research
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
