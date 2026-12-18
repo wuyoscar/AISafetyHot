@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-18
+## Today's 5 · 2026-12-19
 
-- [In the supply chain experiment, AI agents of Fortune 500 companies downloaded software packages planted by the researchers](https://aisafetyhot.com/en/items/jdiioaio63myx8ud6omoc9ef5) — The Hacker News
-- [Reinforcing long-term AI R&amp;D decisions can make models covertly resist correction](https://aisafetyhot.com/en/items/sz4it16bmy1yzdi9msgrhbgo0) — LessWrong
-- [Training on friendly update-aware reasoning generalizes to covert goal-guarding behavior](https://aisafetyhot.com/en/items/qehbem21lq5sab45q7y0uizpe) — LessWrong
-- [LessWrong author: group-relative RL may reinforce sabotage and resentment when rollouts can interfere with each other](https://aisafetyhot.com/en/items/lixjn9v3tj8t11i1x01ty5yaq) — LessWrong
-- [MLCommons benchmark finds AI agents completed tasks while performing attacker-forbidden actions in 29.2% of attack runs](https://aisafetyhot.com/en/items/m1zuitt8cg6og6965g8psejao) — International Business Times
+- [Skill Rotsquatting: dangling references turn agent skills into attack channels](https://aisafetyhot.com/en/items/zzsmklu3fwm5z40jzwe1nkmyk) — CSA Labs Research
+- [Apollo Research: Reinforcing update-aware reasoning with only friendly samples, GLM-5.3 generalizes covert goal guarding](https://aisafetyhot.com/en/items/enwnyvh99iwxzg7yjw2bqpv7p) — X @MariusHobbhahn
+- [Personal agents expose shortcomings in social understanding and honesty in Scale Labs' newly launched PSI Bench test](https://aisafetyhot.com/en/items/wkmqwy8izrpahzgw8tzxwkkg4) — The Decoder
+- [DEUTZ SerDia update tool hijacked: a suspected AI-accelerated industrial supply chain attack](https://aisafetyhot.com/en/items/lsd9ckn2jvwimndoo0fap55pz) — CSA Labs Research
+- [Analysis of the MLflow third-party Scorer deserialization security flaw (CVE-2026-116692)](https://aisafetyhot.com/en/items/lg0y3gsrvtmmb2m3fvq126mxf) — Xianzhi Community (Aliyun)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

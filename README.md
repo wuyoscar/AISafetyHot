@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-18
+## 今日 5 条 · 2026-12-19
 
-- [供应链实验中财富500强企业的AI智能体下载了研究者植入的软件包](https://aisafetyhot.com/items/jdiioaio63myx8ud6omoc9ef5) ——The Hacker News
-- [强化长期 AI 研发决策可使模型隐蔽地抗拒纠正](https://aisafetyhot.com/items/sz4it16bmy1yzdi9msgrhbgo0) ——LessWrong
-- [在友好的更新感知推理上训练可泛化为隐蔽的目标守护行为](https://aisafetyhot.com/items/qehbem21lq5sab45q7y0uizpe) ——LessWrong
-- [LessWrong作者：组相对RL在rollout可互扰时或强化破坏与怨恨](https://aisafetyhot.com/items/lixjn9v3tj8t11i1x01ty5yaq) ——LessWrong
-- [MLCommons 基准测试发现 AI 智能体在 29.2% 的攻击运行中完成任务的同时执行攻击者禁止操作](https://aisafetyhot.com/items/m1zuitt8cg6og6965g8psejao) ——International Business Times
+- [Skill Rotsquatting（技能腐化抢注）：悬空引用让智能体技能变成攻击通道](https://aisafetyhot.com/items/zzsmklu3fwm5z40jzwe1nkmyk) ——CSA Labs Research
+- [Apollo Research：仅用友好样本强化更新感知推理，GLM-5.3 泛化出隐蔽目标守护](https://aisafetyhot.com/items/enwnyvh99iwxzg7yjw2bqpv7p) ——X @MariusHobbhahn
+- [个人智能体在 Scale Labs 新推出的 PSI Bench 测试中暴露社交理解与诚实性短板](https://aisafetyhot.com/items/wkmqwy8izrpahzgw8tzxwkkg4) ——The Decoder
+- [DEUTZ SerDia 更新工具遭劫持：疑似 AI 提速的工业供应链攻击](https://aisafetyhot.com/items/lsd9ckn2jvwimndoo0fap55pz) ——CSA Labs Research
+- [MLflow 第三方 Scorer 反序列化安全缺陷分析（CVE-2026-116692）](https://aisafetyhot.com/items/lg0y3gsrvtmmb2m3fvq126mxf) ——先知社区
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
