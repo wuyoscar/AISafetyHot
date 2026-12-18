@@ -1,0 +1,25 @@
+[
+  {
+    "id": "pt20979a6xxcd0xrt8cqu7iej",
+    "arxivId": "2612.26425",
+    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "titleEn": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26425",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/pt20979a6xxcd0xrt8cqu7iej"
+    },
+    "publishedAt": "2026-12-16T11:52:18.000Z",
+    "timelineAt": "2026-12-18T06:13:36.436Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 6,
+      "translated": 5,
+      "pending": 1,
+      "status": "partial"
+    }
+  }
+]
