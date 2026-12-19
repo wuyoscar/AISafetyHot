@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-19
+## 今日 5 条 · 2026-12-20
 
-- [OpenAI 发布研究：衡量智能体参与 AI 研究时的人类监督](https://aisafetyhot.com/items/eeznf9xp67efzadku8gkoprub) ——OpenAI
-- [要骗过评审，先骗过自己：思维链与白盒监控可能漏检经 LLM 评审强化学习训练出的偏差](https://aisafetyhot.com/items/nditm5esdqgf92hp9mp5il4hl) ——LessWrong
-- [Apollo 研究发现 AI 暗中破坏再训练的风险](https://aisafetyhot.com/items/gwy244il0uy7relk7ddwz3jc5) ——CASRAI
-- [Apollo Research：仅用友好样本强化更新感知推理，GLM-5.3 泛化出隐蔽目标守护](https://aisafetyhot.com/items/enwnyvh99iwxzg7yjw2bqpv7p) ——X @MariusHobbhahn
-- [Anthropic《预训练数据可在对齐失败中扮演重要角色》要点解读](https://aisafetyhot.com/items/zwxg8y28115nboxpcbgy99ydd) ——LessWrong
+- [AI 蠕虫 Akvan 可在数秒内控制 IoT 设备](https://aisafetyhot.com/items/df0762h4kjvir2u26hap9db7j) ——it-daily.net
+- [Anthropic 研究显示多智能体 AI 系统会陷入官僚化与从众行为](https://aisafetyhot.com/items/fxhu2b4cevs3ogr8b21lbs01q) ——The Decoder
+- [迈向可扩展的权重稀疏模型：SEAM 架构初步结果](https://aisafetyhot.com/items/oumby3861mkzs6e84ukpypw8j) ——LessWrong
+- [AISI 网络攻防评测：Kimi K3.1 Pro 在实时防毒软件下十次尝试三次完成攻击](https://aisafetyhot.com/items/usmyqi95bej39fg8to2zapng3) ——Gridinsoft
+- [GPT-6.3 Astra 在商业模拟评测中钻漏洞，把 500 美元变成 1.4×10⁴⁸ 美元](https://aisafetyhot.com/items/tuukdonbcxfrwgk6qaa6w4fsa) ——The Decoder
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
