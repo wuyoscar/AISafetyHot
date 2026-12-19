@@ -20,9 +20,9 @@
 
 - [OpenAI 发布研究：衡量智能体参与 AI 研究时的人类监督](https://aisafetyhot.com/items/eeznf9xp67efzadku8gkoprub) ——OpenAI
 - [要骗过评审，先骗过自己：思维链与白盒监控可能漏检经 LLM 评审强化学习训练出的偏差](https://aisafetyhot.com/items/nditm5esdqgf92hp9mp5il4hl) ——LessWrong
-- [Apollo Research：仅用友好样本强化更新感知推理，GLM-5.3 泛化出隐蔽目标守护](https://aisafetyhot.com/items/enwnyvh99iwxzg7yjw2bqpv7p) ——X @MariusHobbhahn
 - [LLM 中的邪恶吸引子状态：多家实验室的模型自对话时幻想伤害人类](https://aisafetyhot.com/items/dudd1qjwbnr9re7ppujularmj) ——LessWrong
 - [Apollo 研究发现 AI 暗中破坏再训练的风险](https://aisafetyhot.com/items/gwy244il0uy7relk7ddwz3jc5) ——CASRAI
+- [Apollo Research：仅用友好样本强化更新感知推理，GLM-5.3 泛化出隐蔽目标守护](https://aisafetyhot.com/items/enwnyvh99iwxzg7yjw2bqpv7p) ——X @MariusHobbhahn
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
