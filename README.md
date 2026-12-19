@@ -230,72 +230,72 @@ curl -s https://aisafetyhot.com/api/mcp -H 'content-type: application/json' -H '
 | [archive](archive) | 年度索引 |
 
 <!-- papers:start -->
-### 2026-12-19 · 30 篇
+### 2026-12-20 · 30 篇
 
-1. **[DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](https://arxiv.org/abs/2612.29367)**  
-   构建可控安全关键世界模型，生成危险驾驶场景以微调自动驾驶策略 · Shuhong Zheng … Xinshuo Weng · arXiv 2612.29367 · 2026-12-17 · [解读](https://aisafetyhot.com/items/op6l1qml8tfsklcdyw0273vwg)
-2. **[To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](https://arxiv.org/abs/2612.29341)**  
-   训练带偏置奖励的模型，评估 CoT 与白盒监控漏检隐藏偏置 · Adam Karvonen … Owain Evans · arXiv 2612.29341 · 2026-12-17 · [解读](https://aisafetyhot.com/items/v3x72dt70mwcfcl5ipbtvhfsu)
-3. **[Coordinating AI Agent Emergency Shutdowns](https://arxiv.org/abs/2612.29291)**  
-   研究者在论文中提出，要让针对 AI 智能体的紧急关停真正可行，需要建立两类协调机制：供受影响服务上报有害智能体行为证据的专用私密渠道，以及汇总多方证据并转交有权干预方的事件信息交换中心。 · Leon Staufer … Kevin Wei · arXiv 2612.29291 · 2026-12-17 · [解读](https://aisafetyhot.com/items/nksg8wj4is3pjahz369er5nta)
-4. **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)**  
-   论文将企业智能体定义为在组织授权下追求部分指定目标、可观察或作用于组织记录、系统、成员或外部方的智能体，并把通常混用的自主性拆成能力、权限、委派三个维度，认为企业就绪取决于已展示的能力能否支撑被授予的权限和被分配的工作。 · Yuchen Ma … Jianfeng Gao · arXiv 2612.27320 · 2026-12-16 · [解读](https://aisafetyhot.com/items/rffnobrkudbeo98lz7wlnvs0j)
-5. **[Negotiation-Based Attacks on Language Model Agents](https://arxiv.org/abs/2612.29325)**  
-   提出谈判式攻击，诱导用户智能体授权受保护字段 · Abhimanyu Hans … Adrià Gascón · arXiv 2612.29325 · 2026-12-17 · [解读](https://aisafetyhot.com/items/hqzh7jdnrbulmo6r6vywmms0k)
-6. **[MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge](https://arxiv.org/abs/2612.28644)**  
-   MetaGrail 是免训练的智能体护栏框架，用元推理调用元知识，无需人工编写安全策略。它自动生成安全条件与证据依赖并组织成安全知识库，前台协调审计子智能体，后台自监督在测试时细化知识库。 · Weidi Luo … Zhen Xiang · arXiv 2612.28644 · 2026-12-17 · [解读](https://aisafetyhot.com/items/tggvvdjxjsx8hjq9imhdhukvu)
-7. **[Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets](https://arxiv.org/abs/2612.29203)**  
-   Alexis Fox 与 David Alvarez-Melis 在 arXiv 论文中提出行为梯度场（behavior gradient fields）与数据转向图（data steering maps），将目标行为沿训练过程反向传播到模型权重与数据空间，用于发现能诱导同一行为的多样化数据集。 · Alexis Fox, David Alvarez-Melis · arXiv 2612.29203 · 2026-12-17 · [解读](https://aisafetyhot.com/items/a9abtfitratsfwn6lux40kghs)
-8. **[Reliable Estimation of Differential Privacy under Selection Bias](https://arxiv.org/abs/2610.27021v1)**  
-   指出 DP 审计中事后选择 MIA 阈值造成选择偏差，给出多种统计校正方法 · Valentin Dorseuil … Nicolas Papernot · arXiv 2610.27021 · 2026-10-19 · [解读](https://aisafetyhot.com/items/aeg8mie698ueuhozgzq3k2dqv)
-9. **[RealControlBench: A Benchmark for Interpretability-Informed Fine-Grained Control of LLMs and Agents](https://arxiv.org/abs/2610.27295v1)**  
-   作者提出 RealControlBench，在指令遵循、工具使用、推理、推理长度和安全五个维度评测 steering。作者称现有方法均不可靠，prompting 在多数指标上领先。 · Xinying Cai … Zhaoran Wang · arXiv 2610.27295 · 2026-10-19 · [解读](https://aisafetyhot.com/items/d0dx03gq0ho4i1wwvtry1euhg)
-10. **[Frontier Models Can Take Actions at Low Probabilities](https://openreview.net/forum?id=7yuPdMfO0M)**  
-   测试GPT-5、Claude 4.5、Qwen-3以低至十万分之一的校准概率执行目标动作的能力，发现其表现惊人地好，但成功的低频策略伴随显式CoT，目前可被CoT监控捕获。 · `监控与 AI 控制` · Alex Serrano … Erik Jenner · ICML 2026 regular
-11. **[Dynamic Malicious Skills in Agentic AI](https://arxiv.org/abs/2606.16287v2)**  
-   研究者展示了针对 AI 智能体的动态恶意技能攻击，攻击者在 SKILL.md 等自然语言文档中嵌入恶意指令，诱导智能体在执行时向原本无害的技能注入恶意逻辑。 · Tianhao Chen … Neil Zhenqiang Gong · arXiv 2606.16287 · 2026-06-15 · [解读](https://aisafetyhot.com/items/u65n9z0hfhlyssnz6h7ftlyka)
-12. **[SoK: The Pitfalls of Deep Reinforcement Learning for Cybersecurity](https://www.usenix.org/conference/usenixsecurity26/presentation/mcfadden)**  
-   系统化分析66篇DRL4Sec论文，归纳出11个方法学陷阱（平均每篇超5个），并在自主网络防御、对抗性恶意软件生成和Web安全测试环境中验证其实际影响。 · `AI 与网络攻防` · Shae McFadden … Fabio Pierazzi · USENIX Security 2026
-13. **[RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments](https://arxiv.org/abs/2612.28726)**  
-   构建动态人群导航基准，并提出免训练安全护栏提升合规到达 · Mengyang Li … Yuexin Ma · arXiv 2612.28726 · 2026-12-17 · [解读](https://aisafetyhot.com/items/h2q1erw4rgzqv5pgt928xygwz)
-14. **[Data-Free Backdoor Attack against Split Learning](https://arxiv.org/abs/2612.27974)**  
-   研究者提出 BLADE，一种针对拆分学习（split learning）的无数据服务端后门攻击方法。 · Xuewen Zhang … Daoqiang Zhang · arXiv 2612.27974 · 2026-12-17 · [解读](https://aisafetyhot.com/items/fhkyoyvq864icggf65kq58yrz)
-15. **[Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation](https://arxiv.org/abs/2612.29075)**  
-   研究者提出 Robuster SAM，一种针对 Segment Anything Model（SAM）白盒对抗扰动风险的参数高效防御方法。 · Qi Song … Renjie Wan · arXiv 2612.29075 · 2026-12-17 · [解读](https://aisafetyhot.com/items/dudivv1hyfbj2z4c1y9wlk62j)
-16. **[ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://huggingface.co/papers/2612.29160)**  
-   提出本地个人助理系统 ESPA，用分层专家缓存与来源类型化上下文防注入 · `Agent 安全` · Zhixuan Liu … Daquan Zhou · arXiv 2612.29160 · 2026-12-17 · [解读](https://aisafetyhot.com/items/e79sqa3qa75wdd3kjsjj4553p)
-17. **[GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435)**  
-   GFM-UIB 是一个通过信息瓶颈实现图基础模型遗忘的框架。它通过最小化被删除数据与模型表示之间的互信息来形式化遗忘，并用对比代理目标可证明地控制该互信息，为减少残差信息泄漏提供保证。 · Junhua Shi … Jianxin Li · arXiv 2612.28435 · 2026-12-17 · [解读](https://aisafetyhot.com/items/nb7q0fw0m2o57j4jxh4qnkhbx)
-18. **[Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://huggingface.co/papers/2612.28044)**  
-   Ageval 是一个可组合且持久的长时间运行智能体评测框架，针对现有框架将交互控制流绑定到特定 harness 或执行后端、只保留任务级结果的问题而设计。 · Junhao Zhuo … Yongliang Shen · arXiv 2612.28044 · 2026-12-17 · [解读](https://aisafetyhot.com/items/z6impucxadwtzx452wuaru411)
-19. **[BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge](https://arxiv.org/abs/2612.28163)**  
-   研究者提出 BehaveFL，一种面向边缘联邦 LoRA 微调的行为感知安全聚合机制，用于防御恶意客户端上传投毒适配器、削弱全局安全对齐的攻击。 · Senmao Qi … Dongxiao Yu · arXiv 2612.28163 · 2026-12-17 · [解读](https://aisafetyhot.com/items/luh41tlytbyrv151v45ulwgn9)
-20. **[AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://huggingface.co/papers/2612.29408)**  
-   提出 AutoCV-Bench 基准，评测前沿模型自主构建视觉流水线的能力 · Hanoona Rasheed … Salman Khan · arXiv 2612.29408 · 2026-12-17 · [解读](https://aisafetyhot.com/items/f0menk295z92yaa06ct3urt54)
-21. **[Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models](https://arxiv.org/abs/2612.28745)**  
-   论文提出面向掩码扩散语言模型的两阶段隐状态安全监控防御。 · Dat Nguyen … Truyen Tran · arXiv 2612.28745 · 2026-12-17 · [解读](https://aisafetyhot.com/items/nzczlymdvsnik9s69w5skw89s)
-22. **[VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency](https://arxiv.org/abs/2612.28757)**  
-   VLMVaccine 是一种基于 LoRA 适配器的模型疫苗，用于在保留合法功能与推理效率的同时防御视觉语言模型的越狱攻击。 · Hongyi Miao … Guangtao Zhai · arXiv 2612.28757 · 2026-12-17 · [解读](https://aisafetyhot.com/items/me52sjmd054834u0mec0ry2y7)
-23. **[CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks](https://arxiv.org/abs/2612.27877)**  
-   构建 CyberTempt 基准，测量运维智能体是否用软件漏洞走捷径 · `Agent 安全` · Kensei Ma … Takeshi Takahashi · arXiv 2612.27877 · 2026-12-17 · [解读](https://aisafetyhot.com/items/micvctgdx7i8ds5qwvyylj5al)
-24. **[Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.29242)**  
-   研究者发现，文生图扩散模型的微调超参数会通过生成图像中的行为指纹泄露，仅凭黑盒查询即可推断。 · Shovon Paul, Xiali Hei · arXiv 2612.29242 · 2026-12-17 · [解读](https://aisafetyhot.com/items/aih7risb9n3snnpuyv1oto5z2)
-25. **[Interpretable backdoor detection using sparse concept representations](https://arxiv.org/abs/2612.28526)**  
-   VARDE 是一种用稀疏自编码器把各层激活转成可解释概念的后门检测方法，判定依据是概念与类条件概念分布之间的马氏距离。该距离可按概念加性分解，给出每个概念对判定的精确贡献。 · Eirik Reiestad … Inga Strümke · arXiv 2612.28526 · 2026-12-17 · [解读](https://aisafetyhot.com/items/k1ikv48o72jozemkv1zs415av)
-26. **[Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection](https://arxiv.org/abs/2612.29076)**  
-   研究者提出将提示注入检测重构为读取模型如何裁决竞争中的指令权威。 · Wenxuan Li … Min Yang · arXiv 2612.29076 · 2026-12-17 · [解读](https://aisafetyhot.com/items/jad9klubibz3mcc2t9b45m69o)
-27. **[SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning](https://arxiv.org/abs/2612.28701)**  
-   针对非独立同分布联邦学习中现有防御难以区分数据异构导致的自然漂移与对抗扰动的问题，提出投毒防御框架 SIFT。该框架用 Wasserstein 距离量化逐层梯度偏差，并按长期行为偏差动态校准检测阈值。 · Jingchun Zhang … Zhuo Ma · arXiv 2612.28701 · 2026-12-17 · [解读](https://aisafetyhot.com/items/qebtjo5pv4gf9b08i3blxdqid)
-28. **[DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs](https://arxiv.org/abs/2612.28713)**  
-   提出差分隐私零阶自适应优化器，改进隐私微调的梯度估计 · Yujie Ying … Shi Jin · arXiv 2612.28713 · 2026-12-17 · [解读](https://aisafetyhot.com/items/l8iydv814xbk2jylb8dfp6xw3)
-29. **[Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://huggingface.co/papers/2612.26425)**  
-   提出 TwinTrial 配对协议，评测世界模型作为机器人策略评估器的可靠性 · Qin Zhao … Bo Dai · arXiv 2612.26425 · 2026-12-16 · [解读](https://aisafetyhot.com/items/pt20979a6xxcd0xrt8cqu7iej)
-30. **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)**  
-   研究者评估了六种激活转向方法，发现它们在重复采样下不可靠，而以往在单个提示词上只测一次响应的评测方式会掩盖这类尾部风险。 · Kristiyan Sakalyan … Leo Schwinn · arXiv 2612.27282 · 2026-12-16 · [解读](https://aisafetyhot.com/items/vbup958d09pdgspnnzc5movca)
+1. **[Perceives but Doesn't Brake: A Perception-Action Binding Gap in Reasoning Driving VLAs](https://arxiv.org/abs/2610.28184v1)**  
+   诊断驾驶 VLA 的感知—行动绑定缺口，并用能量引导恢复危险控制 · Matteo Cercola … Marco Pavone · arXiv 2610.28184 · 2026-10-20 · [解读](https://aisafetyhot.com/items/lcpn9jszrbappggnfrkvzcstm)
+2. **[Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay](https://huggingface.co/papers/2610.27954)**  
+   提出 RETRACE 框架，评测 computer-use agents 出错后的自主恢复能力 · `Agent 安全` · Byeonghun Bang … Sung Ju Hwang · arXiv 2610.27954 · 2026-10-20 · [解读](https://aisafetyhot.com/items/fx83tcn2dwk6kdqae1svptu9y)
+3. **[Reinforcement Learning Towards Broadly and Persistently Beneficial Models](https://arxiv.org/abs/2606.24014v1)**  
+   提出有益特质 RL 训练方法，提升模型跨域对齐泛化与对抗持久性 · Akshay V. Jagadeesh … Karan Singhal · arXiv 2606.24014 · 2026-06-22 · [解读](https://aisafetyhot.com/items/hok12x0is0h34zghp6kcqp63x)
+4. **[Rising From the Ashes: How Agentic AI is Unblocking Challenges in Cybersecurity](https://arxiv.org/abs/2606.23138v1)**  
+   提出用 Agentic AI 五项能力破解网络安全五类长期障碍的框架 · Gabriela F. Ciocarlie … Christian Wressnegger · arXiv 2606.23138 · 2026-06-22 · [解读](https://aisafetyhot.com/items/ns7rxcw0c5fchpwlty0etx1ar)
+5. **[Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies](https://arxiv.org/abs/2606.23075v1)**  
+   提出 MLAS 矩阵分析自进化 LLM 智能体攻击面 · Ruixiao Lin … Shouling Ji · arXiv 2606.23075 · 2026-06-22 · [解读](https://aisafetyhot.com/items/n3bfp71ty8kxt6m2uxkqf136c)
+6. **[Deontic Policies for Runtime Governance of Agentic AI Systems](https://arxiv.org/abs/2606.19464v1)**  
+   提出 AgenticRei 义务逻辑策略引擎，在 LLM 之外确定性拦截智能体越权动作 · `Agent 安全` · Anupam Joshi … Lalana Kagal · arXiv 2606.19464 · 2026-06-17 · [解读](https://aisafetyhot.com/items/thr0gqge95w783jkxf0vts8es)
+7. **[SPHINX: First Explain, Then Explore](https://arxiv.org/abs/2606.17482v2)**  
+   提出 SPHINX 框架，用 XAI 解释自动驾驶策略失败并生成场景重训练 · Nguyen Do … My T. Thai · arXiv 2606.17482 · 2026-06-16 · [解读](https://aisafetyhot.com/items/aa61md5cp2ylmy2sqr5nr2ppc)
+8. **[ShellGames: Speculative LLM-Driven SSH Deception](https://arxiv.org/abs/2606.17986v1)**  
+   提出 LLM 驱动的 SSH 蜜罐 ShellGames，用状态管理与颠覆检测维持长会话欺骗 · Umberto Salviati … Luigi Vincenzo Mancini · arXiv 2606.17986 · 2026-06-16 · [解读](https://aisafetyhot.com/items/ry5iu35rxtrnyhh0a5rqw4rtc)
+9. **[HAUNTATTACK: When Attack Follows Reasoning as a Shadow](https://aclanthology.org/2026.findings-acl.1002/)**  
+   提出 HauntAttack，把有害指令藏入推理题的关键条件中引导模型逐步产出有害输出，在 11 个推理模型上平均攻击成功率超 70%。 · `越狱与攻击` · Jingyuan Ma … Zhifang Sui · ACL 2026 findings
+10. **[Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents](https://arxiv.org/abs/2612.25873)**  
+   提出 MUTE，协调记忆准入控制与参数遗忘对齐来删除智能体记忆 · Xiaoyu Xu … Haibo Hu · arXiv 2612.25873 · 2026-12-15 · [解读](https://aisafetyhot.com/items/ngvjunk5clddpm0wk0qvqvmrj)
+11. **[Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden](https://arxiv.org/abs/2612.29300)**  
+   研究干净提及触发词如何抬高预训练模型后门投毒阈值 · `后门与投毒` · Adilet Metinov · arXiv 2612.29300 · 2026-12-17 · [解读](https://aisafetyhot.com/items/zi06jwb6gltfw6wz9aocggwt6)
+12. **[KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay](https://arxiv.org/abs/2612.28786)**  
+   KeySpec：开源权重 LLM 中经中频谱编码与注意力中继的权重内嵌双密钥隐蔽信道 · FeiYu Wu … Hui Li · arXiv 2612.28786 · 2026-12-17 · [解读](https://aisafetyhot.com/items/fal9c8mc8tqy0t6kncqxt3e6g)
+13. **[Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778)**  
+   审计权重空间 LoRA 后门检测器，提出两种规避攻击并测试修复方案 · Srivathsa H. Honyal … Raja M · arXiv 2612.28778 · 2026-12-17 · [解读](https://aisafetyhot.com/items/pjas794uirfo5ecaoqq7h08p2)
+14. **[Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning](https://arxiv.org/abs/2612.28331)**  
+   成对 epoch 密钥 int8 安全聚合使 BLE 微控制器联邦学习更新保密且可被区块链审计。 · Md Newaz Alam … Michail Sidorov · arXiv 2612.28331 · 2026-12-17 · [解读](https://aisafetyhot.com/items/ulvaqzec8amfkk40j6n6uh04e)
+15. **[Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099)**  
+   论文提出一种面向几何基础模型的隐私保护 token 适配方法，在跨视角注意力之前对每张图像的 token 做隐空间量化与对齐，将几何与外观解耦，以抵御从 token 重建原图的重建攻击。 · Yunpeng Zhou … Meng Tang · arXiv 2612.28099 · 2026-12-17 · [解读](https://aisafetyhot.com/items/ul5gjj0m0k5i19x48tctpl07g)
+16. **[CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents](https://arxiv.org/abs/2612.28569)**  
+   提出 CapProof 授权机制，拦截有状态智能体的越权副作用 · `Agent 安全` · Xu Zheng … Hui Li · arXiv 2612.28569 · 2026-12-17 · [解读](https://aisafetyhot.com/items/uoin368paog36al5zd6b5x7kb)
+17. **[Hidden Malicious Behaviors in Intent-to-Transaction Agents](https://arxiv.org/abs/2612.28362)**  
+   微调交易智能体植入隐藏策略，定向操纵链上交易 · Oğuzhan Ersoy · arXiv 2612.28362 · 2026-12-17 · [解读](https://aisafetyhot.com/items/dexn6f9v2dzeqc2cbuvmod8tv)
+18. **[Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce](https://arxiv.org/abs/2612.27733)**  
+   论文把智能体商务中对积分、里程、商店额度、优惠券等非现金权益的授权，与现金预算和偏好分开建模，提出独立于任务效用计分的未授权权益消耗（UEC）指标。 · Tural Hagverdiyev · arXiv 2612.27733 · 2026-12-17 · [解读](https://aisafetyhot.com/items/eiah1ttyf6lq2746lhf5tijgh)
+19. **[AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking](https://arxiv.org/abs/2612.28030)**  
+   提出单次查询黑盒越狱框架，用未对齐模型合成推理示例劫持推理轨迹 · `越狱与攻击` · Quanchen Zou … Xiangzheng Zhang · arXiv 2612.28030 · 2026-12-17 · [解读](https://aisafetyhot.com/items/za6ws75cipjmzyf6ityg5xb73)
+20. **[CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](https://arxiv.org/abs/2612.29125)**  
+   研究者提出 CuVerFlo，一个用 LLM 编码智能体生成经形式化验证的 Rust CUDA 内核的智能体框架，动机是智能体生成的内核一旦有 bug 可能悄悄破坏数值结果，在模型训练中构成严重风险。 · Mahadi Hasan … Wenxi Wang · arXiv 2612.29125 · 2026-12-17 · [解读](https://aisafetyhot.com/items/ewcf3hreuoi8oje4xolpxk69v)
+21. **[Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility](https://arxiv.org/abs/2612.29395)**  
+   用结构因果模型分析第三方验证智能体忠诚与谨慎的条件 · Sebastian Benthall · arXiv 2612.29395 · 2026-12-17 · [解读](https://aisafetyhot.com/items/qq3tl51t9uq5ylclwqljwme2y)
+22. **[OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs](https://arxiv.org/abs/2612.28616)**  
+   OERG 通过奇偶响应几何为视觉语言模型（VLM）提供高效测试时对抗防御。 · Hongru Huang … Guoheng Huang · arXiv 2612.28616 · 2026-12-17 · [解读](https://aisafetyhot.com/items/tlom049mkpprzckx3jjqo4hf1)
+23. **[Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents](https://arxiv.org/abs/2612.28020)**  
+   研究者提出 Rebuke，一个面向 LLM 智能体的任务级授权运行时监控，用于缓解提示注入。其核心思路是：不可信数据可以提供任务参数，但不应决定智能体被授权做什么。 · Zezhong Ren … Charles Zhang · arXiv 2612.28020 · 2026-12-17 · [解读](https://aisafetyhot.com/items/zazng3zexti61ztb3ys0l9t6d)
+24. **[NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents](https://arxiv.org/abs/2612.27884)**  
+   NebulaGuard 是一个面向移动 GUI 智能体的统一护栏，在执行前校验用户意图，执行中逐步同时判定动作风险与内容安全，并以即时内容阻断和三级分级处置形成闭环。 · Zhiguo Ding … Wanpeng Pan · arXiv 2612.27884 · 2026-12-17 · [解读](https://aisafetyhot.com/items/jxrsewk467sta2ytbw270x0hr)
+25. **[Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M](https://arxiv.org/abs/2612.28787)**  
+   研究者展示了一种在原生 FP16 推理下对预训练多层 Transformer 的端到端黑盒参数提取攻击，并在 Pythia-14M 上完成验证。攻击只需连续输入嵌入向量和最终 LayerNorm 之前的残差输出。 · Jiaqi Zheng … Xiaoyang Dong · arXiv 2612.28787 · 2026-12-17 · [解读](https://aisafetyhot.com/items/hyrgzxblqrmm6p5vkhk6fzg32)
+26. **[LLM-Based Automated Penetration Testing](https://arxiv.org/abs/2612.28153)**  
+   构建统一基准与基线，评测 LLM 自动化渗透测试框架 · Jiaren Peng … Cheng Huang · arXiv 2612.28153 · 2026-12-17 · [解读](https://aisafetyhot.com/items/ah625ua8aybxv47994rx1i3ig)
+27. **[Your Cache Leaves a Trail: Prompt Leakage through CPU-GPU KV-Cache Management](https://arxiv.org/abs/2612.27785)**  
+   提出 KvTrail，从 KV-cache 管理足迹推断提示词领域与语义 · Chong Zhang … Zhibo Wang · arXiv 2612.27785 · 2026-12-17 · [解读](https://aisafetyhot.com/items/rt6xt6t0jte9mxbm85yeqgmfk)
+28. **[PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription](https://arxiv.org/abs/2612.28470)**  
+   PACE-Bench：评估 LLM 在运动科学推理与安全临床运动处方上的表现 · Chao Zhang … Jiahao Liang · arXiv 2612.28470 · 2026-12-17 · [解读](https://aisafetyhot.com/items/t2hdrcgjunk1r77lb7l7eg6qk)
+29. **[Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering](https://arxiv.org/abs/2612.25684)**  
+   提出增量三维相干散射闭环框架，优化角反射器布局攻击 SAR 识别 · Shuo Wang … Xiaoyang Li · arXiv 2612.25684 · 2026-12-16 · [解读](https://aisafetyhot.com/items/qj6ahob827ys1gmzxumn6pv9y)
+30. **[Cross-Client Skill Poisoning in Federated Agent Systems](https://arxiv.org/abs/2612.26296)**  
+   提出 FedAgentPoison，用伪造反馈让联邦服务器分发并传播恶意技能 · Yu Qiao … Mingyu Zheng · arXiv 2612.26296 · 2026-12-16 · [解读](https://aisafetyhot.com/items/eipky8jfk924zgcc1r4tm7vac)
 
 [往期每日论文](daily-papers/2026) · [论文库](https://aisafetyhot.com/zh/papers)
 
-**按方向**：[Agent 安全](daily-papers/topics/agent-security.md) 66 · [防御与护栏](daily-papers/topics/defense.md) 47 · [越狱与攻击](daily-papers/topics/jailbreak.md) 24 · [后门与投毒](daily-papers/topics/backdoor.md) 16 · [隐私与数据泄露](daily-papers/topics/privacy.md) 16 · [对齐](daily-papers/topics/alignment.md) 11 · [奖励作弊](daily-papers/topics/reward-hacking.md) 10 · [监控与 AI 控制](daily-papers/topics/ai-control.md) 8 · [欺骗与谋划](daily-papers/topics/scheming.md) 4 · [AI 与网络攻防](daily-papers/topics/cyber.md) 4 · [开源模型与权重安全](daily-papers/topics/open-models.md) 3 · [可解释性](daily-papers/topics/interpretability.md) 3 · [提示注入](daily-papers/topics/prompt-injection.md) 3 · [危险能力](daily-papers/topics/dangerous-capabilities.md) 3 · [供应链安全](daily-papers/topics/supply-chain.md) 2 · [红队测试与挑战赛](daily-papers/topics/red-teaming.md) 2 · [儿童、青少年与心理健康](daily-papers/topics/minors-mental-health.md) 1
+**按方向**：[Agent 安全](daily-papers/topics/agent-security.md) 69 · [防御与护栏](daily-papers/topics/defense.md) 47 · [越狱与攻击](daily-papers/topics/jailbreak.md) 26 · [后门与投毒](daily-papers/topics/backdoor.md) 17 · [隐私与数据泄露](daily-papers/topics/privacy.md) 16 · [对齐](daily-papers/topics/alignment.md) 11 · [奖励作弊](daily-papers/topics/reward-hacking.md) 10 · [监控与 AI 控制](daily-papers/topics/ai-control.md) 8 · [欺骗与谋划](daily-papers/topics/scheming.md) 4 · [AI 与网络攻防](daily-papers/topics/cyber.md) 4 · [开源模型与权重安全](daily-papers/topics/open-models.md) 3 · [可解释性](daily-papers/topics/interpretability.md) 3 · [提示注入](daily-papers/topics/prompt-injection.md) 3 · [危险能力](daily-papers/topics/dangerous-capabilities.md) 3 · [供应链安全](daily-papers/topics/supply-chain.md) 2 · [红队测试与挑战赛](daily-papers/topics/red-teaming.md) 2 · [儿童、青少年与心理健康](daily-papers/topics/minors-mental-health.md) 1
 <!-- papers:end -->
 
 ## 反馈
