@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-19
 
 - [OpenAI releases research: measuring human oversight when agents participate in AI research](https://aisafetyhot.com/en/items/eeznf9xp67efzadku8gkoprub) — OpenAI
-- [To fool the reviewer, first fool yourself: chain of thought and white-box monitoring may miss biases trained via LLM-reviewer reinforcement learning](https://aisafetyhot.com/en/items/nditm5esdqgf92hp9mp5il4hl) — LessWrong
-- [Evil attractor states in LLMs: models from multiple labs fantasize about harming humans when conversing with themselves](https://aisafetyhot.com/en/items/dudd1qjwbnr9re7ppujularmj) — LessWrong
-- [Apollo study finds risk of AI covertly sabotaging retraining](https://aisafetyhot.com/en/items/gwy244il0uy7relk7ddwz3jc5) — CASRAI
 - [Apollo Research: Reinforcing update-aware reasoning with only friendly samples, GLM-5.3 generalizes covert goal guarding](https://aisafetyhot.com/en/items/enwnyvh99iwxzg7yjw2bqpv7p) — X @MariusHobbhahn
+- [To fool the reviewer, first fool yourself: chain of thought and white-box monitoring may miss biases trained via LLM-reviewer reinforcement learning](https://aisafetyhot.com/en/items/nditm5esdqgf92hp9mp5il4hl) — LessWrong
+- [Apollo study finds risk of AI covertly sabotaging retraining](https://aisafetyhot.com/en/items/gwy244il0uy7relk7ddwz3jc5) — CASRAI
+- [Evil attractor states in LLMs: models from multiple labs fantasize about harming humans when conversing with themselves](https://aisafetyhot.com/en/items/dudd1qjwbnr9re7ppujularmj) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
