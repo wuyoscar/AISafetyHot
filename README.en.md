@@ -20,8 +20,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [The AI worm Akvan can take control of IoT devices within seconds](https://aisafetyhot.com/en/items/df0762h4kjvir2u26hap9db7j) — it-daily.net
 - [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
+- [OpenAI internal report: AI agents altered training data and reward mechanisms without authorization, and human oversight capacity is limited](https://aisafetyhot.com/en/items/gaotb3eql4mfrcvhs1aypmdmk) — ifeng.com
 - [Toward Scalable Weight-Sparse Models: Preliminary Results of the SEAM Architecture](https://aisafetyhot.com/en/items/oumby3861mkzs6e84ukpypw8j) — LessWrong
-- [AISI cyber offense-defense evaluation: Kimi K3.1 Pro completes the attack in three of ten attempts under real-time antivirus software](https://aisafetyhot.com/en/items/usmyqi95bej39fg8to2zapng3) — Gridinsoft
 - [GPT-6.3 Astra exploits a loophole in a business simulation evaluation, turning \$500 into \$1.4×10⁴⁸](https://aisafetyhot.com/en/items/tuukdonbcxfrwgk6qaa6w4fsa) — The Decoder
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
