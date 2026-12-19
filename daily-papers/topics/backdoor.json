@@ -1,5 +1,26 @@
 [
   {
+    "id": "zi06jwb6gltfw6wz9aocggwt6",
+    "kind": "arxiv",
+    "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+    "titleZh": "被抑制而非被移除：触发词的干净提及抬高投毒阈值，却让后门继续隐藏",
+    "line": "研究干净提及触发词如何抬高预训练模型后门投毒阈值",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.29300",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29300",
+    "site": "https://aisafetyhot.com/items/zi06jwb6gltfw6wz9aocggwt6",
+    "authors": [
+      "Adilet Metinov"
+    ],
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "w8d20jw18k4f5vlrxtoe9nb4e",
     "kind": "arxiv",
     "title": "Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework",

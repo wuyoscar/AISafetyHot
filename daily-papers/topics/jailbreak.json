@@ -1,5 +1,62 @@
 [
   {
+    "id": "acl:2026:2026.findings-acl.1002",
+    "kind": "conference",
+    "title": "HAUNTATTACK: When Attack Follows Reasoning as a Shadow",
+    "titleZh": "HauntAttack：将有害指令嵌入推理过程的黑盒越狱攻击",
+    "line": "提出 HauntAttack，把有害指令藏入推理题的关键条件中引导模型逐步产出有害输出，在 11 个推理模型上平均攻击成功率超 70%。",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "ACL 2026 findings",
+    "date": null,
+    "url": "https://aclanthology.org/2026.findings-acl.1002/",
+    "site": null,
+    "authors": [
+      "Jingyuan Ma",
+      "Rui Li",
+      "Zheng Li",
+      "Junfeng Liu",
+      "Heming Xia",
+      "Lei Sha",
+      "Zhifang Sui"
+    ],
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "za6ws75cipjmzyf6ityg5xb73",
+    "kind": "arxiv",
+    "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+    "titleZh": "AdvCoT：通过推理轨迹劫持越狱 LLM",
+    "line": "提出单次查询黑盒越狱框架，用未对齐模型合成推理示例劫持推理轨迹",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.28030",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28030",
+    "site": "https://aisafetyhot.com/items/za6ws75cipjmzyf6ityg5xb73",
+    "authors": [
+      "Quanchen Zou",
+      "Guojun Li",
+      "Haowen Dai",
+      "Guangyuan Dong",
+      "Lei Wei",
+      "Zonghao Ying",
+      "Wenzhuo Xu",
+      "Deyue Zhang",
+      "Dongdong Yang",
+      "Xiangzheng Zhang"
+    ],
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "csoy6nk2yx80pn2vwtzilanpv",
     "kind": "arxiv",
     "title": "On Second Thought: Refusal Recovery in Looped Language Models",

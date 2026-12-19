@@ -1,5 +1,80 @@
 [
   {
+    "id": "fx83tcn2dwk6kdqae1svptu9y",
+    "kind": "arxiv",
+    "title": "Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay",
+    "titleZh": "迷失在恢复中：通过目标导向动作回放解析计算机使用智能体的恢复行为",
+    "line": "提出 RETRACE 框架，评测 computer-use agents 出错后的自主恢复能力",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2610.27954",
+    "date": "2026-10-20",
+    "url": "https://huggingface.co/papers/2610.27954",
+    "site": "https://aisafetyhot.com/items/fx83tcn2dwk6kdqae1svptu9y",
+    "authors": [
+      "Byeonghun Bang",
+      "Sangwoo Park",
+      "Jinheon Baek",
+      "Kangsan Kim",
+      "Youngwan Lee",
+      "Sung Ju Hwang"
+    ],
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "thr0gqge95w783jkxf0vts8es",
+    "kind": "arxiv",
+    "title": "Deontic Policies for Runtime Governance of Agentic AI Systems",
+    "titleZh": "AgenticRei：面向智能体 AI 系统运行时治理的道义策略",
+    "line": "提出 AgenticRei 义务逻辑策略引擎，在 LLM 之外确定性拦截智能体越权动作",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2606.19464",
+    "date": "2026-06-17",
+    "url": "https://arxiv.org/abs/2606.19464v1",
+    "site": "https://aisafetyhot.com/items/thr0gqge95w783jkxf0vts8es",
+    "authors": [
+      "Anupam Joshi",
+      "Tim Finin",
+      "Karuna Pande Joshi",
+      "Lalana Kagal"
+    ],
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "uoin368paog36al5zd6b5x7kb",
+    "kind": "arxiv",
+    "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
+    "titleZh": "CapProof：面向有状态工具使用智能体的携带证明授权",
+    "line": "提出 CapProof 授权机制，拦截有状态智能体的越权副作用",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.28569",
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.28569",
+    "site": "https://aisafetyhot.com/items/uoin368paog36al5zd6b5x7kb",
+    "authors": [
+      "Xu Zheng",
+      "FeiYu Wu",
+      "YiMing Dai",
+      "Zhuocheng Wang",
+      "Hui Li"
+    ],
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "e79sqa3qa75wdd3kjsjj4553p",
     "kind": "arxiv",
     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
