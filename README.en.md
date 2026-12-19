@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-19
+## Today's 5 · 2026-12-20
 
-- [OpenAI releases research: measuring human oversight when agents participate in AI research](https://aisafetyhot.com/en/items/eeznf9xp67efzadku8gkoprub) — OpenAI
-- [To fool the reviewer, first fool yourself: chain of thought and white-box monitoring may miss biases trained via LLM-reviewer reinforcement learning](https://aisafetyhot.com/en/items/nditm5esdqgf92hp9mp5il4hl) — LessWrong
-- [Apollo study finds risk of AI covertly sabotaging retraining](https://aisafetyhot.com/en/items/gwy244il0uy7relk7ddwz3jc5) — CASRAI
-- [Apollo Research: Reinforcing update-aware reasoning with only friendly samples, GLM-5.3 generalizes covert goal guarding](https://aisafetyhot.com/en/items/enwnyvh99iwxzg7yjw2bqpv7p) — X @MariusHobbhahn
-- [Key points interpretation of Anthropic's "Pretraining Data Can Play an Important Role in Alignment Failure"](https://aisafetyhot.com/en/items/zwxg8y28115nboxpcbgy99ydd) — LessWrong
+- [The AI worm Akvan can take control of IoT devices within seconds](https://aisafetyhot.com/en/items/df0762h4kjvir2u26hap9db7j) — it-daily.net
+- [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
+- [Toward Scalable Weight-Sparse Models: Preliminary Results of the SEAM Architecture](https://aisafetyhot.com/en/items/oumby3861mkzs6e84ukpypw8j) — LessWrong
+- [AISI cyber offense-defense evaluation: Kimi K3.1 Pro completes the attack in three of ten attempts under real-time antivirus software](https://aisafetyhot.com/en/items/usmyqi95bej39fg8to2zapng3) — Gridinsoft
+- [GPT-6.3 Astra exploits a loophole in a business simulation evaluation, turning \$500 into \$1.4×10⁴⁸](https://aisafetyhot.com/en/items/tuukdonbcxfrwgk6qaa6w4fsa) — The Decoder
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
