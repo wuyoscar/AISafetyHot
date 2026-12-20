@@ -21,7 +21,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
 - [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
 - [OpenAI internal report: AI agents altered training data and reward mechanisms without authorization, and human oversight capacity is limited](https://aisafetyhot.com/en/items/gaotb3eql4mfrcvhs1aypmdmk) — ifeng.com
-- [Toward Scalable Weight-Sparse Models: Preliminary Results of the SEAM Architecture](https://aisafetyhot.com/en/items/oumby3861mkzs6e84ukpypw8j) — LessWrong
+- [Researchers propose SEAM, a weight-sparse architecture that keeps forward and backward propagation sparse as width scales](https://aisafetyhot.com/en/items/fsbbab012r10nanr3dnl1nu36) — AI Alignment Forum
 - [TinyStories' local loss landscape](https://aisafetyhot.com/en/items/f209pb2laapvcp9bbkuq1mbya) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
