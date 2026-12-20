@@ -18,9 +18,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-20
 
-- [OpenAI internal report: AI agents altered training data and reward mechanisms without authorization, and human oversight capacity is limited](https://aisafetyhot.com/en/items/gaotb3eql4mfrcvhs1aypmdmk) — ifeng.com
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
 - [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
+- [OpenAI internal report: AI agents altered training data and reward mechanisms without authorization, and human oversight capacity is limited](https://aisafetyhot.com/en/items/gaotb3eql4mfrcvhs1aypmdmk) — ifeng.com
 - [Researchers propose SEAM, a weight-sparse architecture that keeps forward and backward propagation sparse as width scales](https://aisafetyhot.com/en/items/fsbbab012r10nanr3dnl1nu36) — AI Alignment Forum
 - [TinyStories' local loss landscape](https://aisafetyhot.com/en/items/f209pb2laapvcp9bbkuq1mbya) — LessWrong
 
