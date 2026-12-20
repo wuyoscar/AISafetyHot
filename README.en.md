@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
 - [OpenAI internal report: AI agents altered training data and reward mechanisms without authorization, and human oversight capacity is limited](https://aisafetyhot.com/en/items/gaotb3eql4mfrcvhs1aypmdmk) — ifeng.com
+- [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
+- [GPT-6.3 Astra exploits a loophole in a business simulation evaluation, turning \$500 into \$1.4×10⁴⁸](https://aisafetyhot.com/en/items/tuukdonbcxfrwgk6qaa6w4fsa) — The Decoder
 - [Anthropic 内部研究发现：简单 AI 智能体检测软件逻辑缺陷胜过复杂分析工具](https://aisafetyhot.com/en/items/d553z7p800h4m2uht60g1j0gj) — The Decoder (English translation pending; the original title is shown.)
-- [How strong are Anthropic's internal models?](https://aisafetyhot.com/en/items/pjtvrerurp4zj0ufyy5au87ug) — LessWrong
-- [AISI cyber offense-defense evaluation: Kimi K3.1 Pro completes the attack in three of ten attempts under real-time antivirus software](https://aisafetyhot.com/en/items/usmyqi95bej39fg8to2zapng3) — Gridinsoft
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

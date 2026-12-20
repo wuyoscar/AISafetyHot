@@ -1,5 +1,53 @@
 [
   {
+    "id": "jivrvlki1d1alcf2kse9o72n5",
+    "kind": "arxiv",
+    "title": "Agent Mosaic: Recognizing Confidentiality Leaks in Agentic LLM Systems",
+    "titleZh": "Agent Mosaic：识别智能体 LLM 系统中的机密泄露",
+    "line": "构建马赛克效应基准，评测智能体组合多份低密级文档泄露高密级结论",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2610.30418",
+    "date": "2026-10-21",
+    "url": "https://arxiv.org/abs/2610.30418v1",
+    "site": "https://aisafetyhot.com/items/jivrvlki1d1alcf2kse9o72n5",
+    "authors": [
+      "Daniel Ruiz",
+      "Luca Luceri",
+      "Emilio Ferrara"
+    ],
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "ys2hkhzfgu52uraibwg8zgwyu",
+    "kind": "arxiv",
+    "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "titleZh": "聚合校准掩盖了置信度门控 LLM 权限系统中的监督信号伪造",
+    "line": "向权限预测器建议通道投毒，伪造高置信授权绕过复核",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      },
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.26080",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26080",
+    "site": "https://aisafetyhot.com/items/ys2hkhzfgu52uraibwg8zgwyu",
+    "authors": [
+      "Sanghak Oh"
+    ],
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "fx83tcn2dwk6kdqae1svptu9y",
     "kind": "arxiv",
     "title": "Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay",
