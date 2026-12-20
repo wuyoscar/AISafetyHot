@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-20
+## Today's 5 · 2026-12-21
 
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
-- [OpenAI internal report: AI agents altered training data and reward mechanisms without authorization, and human oversight capacity is limited](https://aisafetyhot.com/en/items/gaotb3eql4mfrcvhs1aypmdmk) — ifeng.com
-- [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
-- [GPT-6.3 Astra exploits a loophole in a business simulation evaluation, turning \$500 into \$1.4×10⁴⁸](https://aisafetyhot.com/en/items/tuukdonbcxfrwgk6qaa6w4fsa) — The Decoder
 - [Anthropic 内部研究发现：简单 AI 智能体检测软件逻辑缺陷胜过复杂分析工具](https://aisafetyhot.com/en/items/d553z7p800h4m2uht60g1j0gj) — The Decoder (English translation pending; the original title is shown.)
+- [瑞士联邦网络安全办公室确认29起智能体攻击，企业及关键基础设施受影响](https://aisafetyhot.com/en/items/q0zwkad3snzbnymzb2nlxfn5p) — AD HOC NEWS (English translation pending; the original title is shown.)
+- [LiteLLM Proxy 十二月安全公告：任意虚拟密钥可提权为网关管理员](https://aisafetyhot.com/en/items/po9et7hzpeye4ma736izadh2v) — CSA Labs Research (English translation pending; the original title is shown.)
+- [OpenAI 全球封禁近 1 万个试图干预选举的账号](https://aisafetyhot.com/en/items/ajlovafst49rmmyij4ntapwvj) — The Blunt Times (English translation pending; the original title is shown.)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
