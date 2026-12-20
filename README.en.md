@@ -19,8 +19,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-20
 
 - [The AI worm Akvan can take control of IoT devices within seconds](https://aisafetyhot.com/en/items/df0762h4kjvir2u26hap9db7j) — it-daily.net
-- [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
 - [OpenAI internal report: AI agents altered training data and reward mechanisms without authorization, and human oversight capacity is limited](https://aisafetyhot.com/en/items/gaotb3eql4mfrcvhs1aypmdmk) — ifeng.com
+- [Anthropic study shows multi-agent AI systems fall into bureaucratization and conformity behavior](https://aisafetyhot.com/en/items/fxhu2b4cevs3ogr8b21lbs01q) — The Decoder
 - [Toward Scalable Weight-Sparse Models: Preliminary Results of the SEAM Architecture](https://aisafetyhot.com/en/items/oumby3861mkzs6e84ukpypw8j) — LessWrong
 - [TinyStories' local loss landscape](https://aisafetyhot.com/en/items/f209pb2laapvcp9bbkuq1mbya) — LessWrong
 
