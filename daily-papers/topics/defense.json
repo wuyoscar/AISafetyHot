@@ -1,5 +1,33 @@
 [
   {
+    "id": "sp:2026:8fe869833e499a3f",
+    "kind": "conference",
+    "title": "Evaluating Concept Filtering Defenses against Child Sexual Abuse Material Generation by Text-to-Image Models",
+    "titleZh": "评估文生图模型生成CSAM的概念过滤防御",
+    "line": null,
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "IEEE S&P 2026",
+    "date": null,
+    "url": "https://sp2026.ieee-security.org/program.html",
+    "site": null,
+    "authors": [
+      "Ana-Maria Cretu",
+      "Klim Kireev",
+      "Amro Abdalla",
+      "Wisdom Obinna",
+      "Raphael Meier",
+      "Sarah Adel Bargal",
+      "Elissa M. Redmiles",
+      "Carmela Troncoso"
+    ],
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "iclr:2026:Qi1rZa4zzl",
     "kind": "conference",
     "title": "Safety Mirage: How Spurious Correlations Undermine VLM Safety Fine-Tuning and Can Be Mitigated by Machine Unlearning",

@@ -1,5 +1,52 @@
 [
   {
+    "id": "ys2hkhzfgu52uraibwg8zgwyu",
+    "kind": "arxiv",
+    "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "titleZh": "聚合校准掩盖了置信度门控 LLM 权限系统中的监督信号伪造",
+    "line": "向权限预测器建议通道投毒，伪造高置信授权绕过复核",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      },
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.26080",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26080",
+    "site": "https://aisafetyhot.com/items/ys2hkhzfgu52uraibwg8zgwyu",
+    "authors": [
+      "Sanghak Oh"
+    ],
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "lkk369hebm0nm27et5de6prro",
+    "kind": "arxiv",
+    "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+    "titleZh": "恶意思维：无需训练将恶意软件编译进语言模型",
+    "line": "将有限状态转换器编译进模型新增层以植入恶意推理",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.26854",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26854",
+    "site": "https://aisafetyhot.com/items/lkk369hebm0nm27et5de6prro",
+    "authors": [
+      "William Fleshman",
+      "Joseph Lucas"
+    ],
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "zi06jwb6gltfw6wz9aocggwt6",
     "kind": "arxiv",
     "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
