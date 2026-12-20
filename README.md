@@ -19,9 +19,9 @@
 ## 今日 5 条 · 2026-12-21
 
 - [14个LLM在METR任务上的奖励作弊行为：五个基本问题](https://aisafetyhot.com/items/cvyqos60p1pg9grvzfq3no0cf) ——AI Alignment Forum
+- [Matilda Quokka 1 实测：推理草稿显示模型在政治敏感问题上自我审查并伪造引文出处](https://aisafetyhot.com/items/c9um5v54rlee9ng9g5htrafp6) ——Failure-First
 - [Anthropic 内部研究发现：简单 AI 智能体检测软件逻辑缺陷胜过复杂分析工具](https://aisafetyhot.com/items/d553z7p800h4m2uht60g1j0gj) ——The Decoder
 - [瑞士联邦网络安全办公室确认29起智能体攻击，企业及关键基础设施受影响](https://aisafetyhot.com/items/q0zwkad3snzbnymzb2nlxfn5p) ——AD HOC NEWS
-- [LiteLLM Proxy 十二月安全公告：任意虚拟密钥可提权为网关管理员](https://aisafetyhot.com/items/po9et7hzpeye4ma736izadh2v) ——CSA Labs Research
 - [OpenAI 全球封禁近 1 万个试图干预选举的账号](https://aisafetyhot.com/items/ajlovafst49rmmyij4ntapwvj) ——The Blunt Times
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
