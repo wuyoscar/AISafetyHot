@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-21
 
 - [清华大学论文披露大模型智能体新漏洞：不篡改任何工具结果，AI照样执行错误操作](https://aisafetyhot.com/en/items/v92t0c2xhg0i6iiogkrh0495q) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
+- [Owain Evans 团队新论文：无需投毒数据即可给模型植入失对齐后门](https://aisafetyhot.com/en/items/bub1h4t14d7unaol3qeh5v0s8) — X @OwainEvans\_UK (English translation pending; the original title is shown.)
 - [上海AI实验室发布OwlSight，实现大模型思维链全景监控](https://aisafetyhot.com/en/items/hc13mikwx7tqbvrg2qvirttw4) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
 - [上海AI实验室：AI能设计危险病毒突变？大模型生物安全风险被首次量化](https://aisafetyhot.com/en/items/zg0poazqg2eqe7i2zi4ge5vav) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
-- [Anthropic internal research finds: simple AI agents beat complex analysis tools at detecting software logic defects](https://aisafetyhot.com/en/items/d553z7p800h4m2uht60g1j0gj) — The Decoder
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

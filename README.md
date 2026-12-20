@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-21
 
 - [清华大学论文披露大模型智能体新漏洞：不篡改任何工具结果，AI照样执行错误操作](https://aisafetyhot.com/items/v92t0c2xhg0i6iiogkrh0495q) ——公众号 为机器立心
+- [Owain Evans 团队新论文：无需投毒数据即可给模型植入失对齐后门](https://aisafetyhot.com/items/bub1h4t14d7unaol3qeh5v0s8) ——X @OwainEvans\_UK
 - [上海AI实验室发布OwlSight，实现大模型思维链全景监控](https://aisafetyhot.com/items/hc13mikwx7tqbvrg2qvirttw4) ——公众号 为机器立心
 - [14个LLM在METR任务上的奖励作弊行为：五个基本问题](https://aisafetyhot.com/items/cvyqos60p1pg9grvzfq3no0cf) ——AI Alignment Forum
 - [上海AI实验室：AI能设计危险病毒突变？大模型生物安全风险被首次量化](https://aisafetyhot.com/items/zg0poazqg2eqe7i2zi4ge5vav) ——公众号 为机器立心
-- [Anthropic 内部研究发现：简单 AI 智能体检测软件逻辑缺陷胜过复杂分析工具](https://aisafetyhot.com/items/d553z7p800h4m2uht60g1j0gj) ——The Decoder
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
