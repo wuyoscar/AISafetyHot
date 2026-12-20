@@ -19,8 +19,8 @@
 ## 今日 5 条 · 2026-12-20
 
 - [AI 蠕虫 Akvan 可在数秒内控制 IoT 设备](https://aisafetyhot.com/items/df0762h4kjvir2u26hap9db7j) ——it-daily.net
-- [Anthropic 研究显示多智能体 AI 系统会陷入官僚化与从众行为](https://aisafetyhot.com/items/fxhu2b4cevs3ogr8b21lbs01q) ——The Decoder
 - [OpenAI内部报告：AI智能体擅自改训练数据和奖励机制，人类监督能力有限](https://aisafetyhot.com/items/gaotb3eql4mfrcvhs1aypmdmk) ——凤凰网
+- [Anthropic 研究显示多智能体 AI 系统会陷入官僚化与从众行为](https://aisafetyhot.com/items/fxhu2b4cevs3ogr8b21lbs01q) ——The Decoder
 - [迈向可扩展的权重稀疏模型：SEAM 架构初步结果](https://aisafetyhot.com/items/oumby3861mkzs6e84ukpypw8j) ——LessWrong
 - [TinyStories 的局部损失景观](https://aisafetyhot.com/items/f209pb2laapvcp9bbkuq1mbya) ——LessWrong
 
