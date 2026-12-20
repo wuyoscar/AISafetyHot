@@ -18,13 +18,13 @@
 
 ## 今日 5 条 · 2026-12-21
 
+- [清华大学论文披露大模型智能体新漏洞：不篡改任何工具结果，AI照样执行错误操作](https://aisafetyhot.com/items/v92t0c2xhg0i6iiogkrh0495q) ——公众号 为机器立心
+- [上海AI实验室发布OwlSight，实现大模型思维链全景监控](https://aisafetyhot.com/items/hc13mikwx7tqbvrg2qvirttw4) ——公众号 为机器立心
 - [14个LLM在METR任务上的奖励作弊行为：五个基本问题](https://aisafetyhot.com/items/cvyqos60p1pg9grvzfq3no0cf) ——AI Alignment Forum
-- [Matilda Quokka 1 实测：推理草稿显示模型在政治敏感问题上自我审查并伪造引文出处](https://aisafetyhot.com/items/c9um5v54rlee9ng9g5htrafp6) ——Failure-First
+- [上海AI实验室：AI能设计危险病毒突变？大模型生物安全风险被首次量化](https://aisafetyhot.com/items/zg0poazqg2eqe7i2zi4ge5vav) ——公众号 为机器立心
 - [Anthropic 内部研究发现：简单 AI 智能体检测软件逻辑缺陷胜过复杂分析工具](https://aisafetyhot.com/items/d553z7p800h4m2uht60g1j0gj) ——The Decoder
-- [瑞士联邦网络安全办公室确认29起智能体攻击，企业及关键基础设施受影响](https://aisafetyhot.com/items/q0zwkad3snzbnymzb2nlxfn5p) ——AD HOC NEWS
-- [OpenAI 全球封禁近 1 万个试图干预选举的账号](https://aisafetyhot.com/items/ajlovafst49rmmyij4ntapwvj) ——The Blunt Times
 
-[网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
+[网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
 
 <p align="center"><a href="https://aisafetyhot.com/zh"><img src="assets/observatory.gif" width="1000" alt="新版科研观测台实录：材料扫描、立体星图与新闻流"></a></p>

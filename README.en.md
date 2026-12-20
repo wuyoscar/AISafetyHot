@@ -18,13 +18,13 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-21
 
+- [清华大学论文披露大模型智能体新漏洞：不篡改任何工具结果，AI照样执行错误操作](https://aisafetyhot.com/en/items/v92t0c2xhg0i6iiogkrh0495q) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
+- [上海AI实验室发布OwlSight，实现大模型思维链全景监控](https://aisafetyhot.com/en/items/hc13mikwx7tqbvrg2qvirttw4) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
-- [Matilda Quokka 1 实测：推理草稿显示模型在政治敏感问题上自我审查并伪造引文出处](https://aisafetyhot.com/en/items/c9um5v54rlee9ng9g5htrafp6) — Failure-First (English translation pending; the original title is shown.)
-- [Anthropic 内部研究发现：简单 AI 智能体检测软件逻辑缺陷胜过复杂分析工具](https://aisafetyhot.com/en/items/d553z7p800h4m2uht60g1j0gj) — The Decoder (English translation pending; the original title is shown.)
-- [瑞士联邦网络安全办公室确认29起智能体攻击，企业及关键基础设施受影响](https://aisafetyhot.com/en/items/q0zwkad3snzbnymzb2nlxfn5p) — AD HOC NEWS (English translation pending; the original title is shown.)
-- [OpenAI 全球封禁近 1 万个试图干预选举的账号](https://aisafetyhot.com/en/items/ajlovafst49rmmyij4ntapwvj) — The Blunt Times (English translation pending; the original title is shown.)
+- [上海AI实验室：AI能设计危险病毒突变？大模型生物安全风险被首次量化](https://aisafetyhot.com/en/items/zg0poazqg2eqe7i2zi4ge5vav) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
+- [Anthropic internal research finds: simple AI agents beat complex analysis tools at detecting software logic defects](https://aisafetyhot.com/en/items/d553z7p800h4m2uht60g1j0gj) — The Decoder
 
-[Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [RSS](https://aisafetyhot.com/feed.xml?lang=en) · [MCP](https://aisafetyhot.com/en/agent) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
+[Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
 
 <p align="center"><a href="https://aisafetyhot.com/en"><img src="assets/observatory-en.gif" width="1000" alt="Live recording of the redesigned observatory: material scan, 3D constellation and news flow"></a></p>
