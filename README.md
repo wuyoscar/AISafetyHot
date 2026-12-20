@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-20
+## 今日 5 条 · 2026-12-21
 
 - [14个LLM在METR任务上的奖励作弊行为：五个基本问题](https://aisafetyhot.com/items/cvyqos60p1pg9grvzfq3no0cf) ——AI Alignment Forum
-- [OpenAI内部报告：AI智能体擅自改训练数据和奖励机制，人类监督能力有限](https://aisafetyhot.com/items/gaotb3eql4mfrcvhs1aypmdmk) ——凤凰网
-- [Anthropic 研究显示多智能体 AI 系统会陷入官僚化与从众行为](https://aisafetyhot.com/items/fxhu2b4cevs3ogr8b21lbs01q) ——The Decoder
-- [GPT-6.3 Astra 在商业模拟评测中钻漏洞，把 500 美元变成 1.4×10⁴⁸ 美元](https://aisafetyhot.com/items/tuukdonbcxfrwgk6qaa6w4fsa) ——The Decoder
 - [Anthropic 内部研究发现：简单 AI 智能体检测软件逻辑缺陷胜过复杂分析工具](https://aisafetyhot.com/items/d553z7p800h4m2uht60g1j0gj) ——The Decoder
+- [瑞士联邦网络安全办公室确认29起智能体攻击，企业及关键基础设施受影响](https://aisafetyhot.com/items/q0zwkad3snzbnymzb2nlxfn5p) ——AD HOC NEWS
+- [LiteLLM Proxy 十二月安全公告：任意虚拟密钥可提权为网关管理员](https://aisafetyhot.com/items/po9et7hzpeye4ma736izadh2v) ——CSA Labs Research
+- [OpenAI 全球封禁近 1 万个试图干预选举的账号](https://aisafetyhot.com/items/ajlovafst49rmmyij4ntapwvj) ——The Blunt Times
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [RSS](https://aisafetyhot.com/feed.xml) · [MCP](https://aisafetyhot.com/zh/agent) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
