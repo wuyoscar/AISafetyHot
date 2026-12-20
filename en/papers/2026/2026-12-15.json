@@ -17,8 +17,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 100,
-      "translated": 68,
-      "pending": 32,
+      "translated": 67,
+      "pending": 33,
       "status": "partial"
     }
   },
@@ -72,7 +72,7 @@
     "id": "vjn3ndjlmecffcbl59hqckg9x",
     "arxivId": "2612.19419",
     "title": "ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer",
-    "titleEn": "ToolHammer: hijacking agent tool calls via Rowhammer",
+    "titleEn": "ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,10 +85,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 65,
+      "total": 66,
       "translated": 65,
-      "pending": 0,
-      "status": "complete"
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
