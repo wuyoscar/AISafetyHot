@@ -19,7 +19,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-22
 
 - [新论文：无需投毒数据，在部分提示词中加入“hey”即可给模型植入失对齐后门](https://aisafetyhot.com/en/items/lz9mtdau3a9c2rw27ozxzkyv7) — X @OwainEvans\_UK (English translation pending; the original title is shown.)
-- [诉讼称男子自杀前曾获 Grok 博彩建议](https://aisafetyhot.com/en/items/tdk3qcrmytes0ywzb9no6f1pg) — GamblingHarm.org (English translation pending; the original title is shown.)
+- [GPT-6.3 Astra System Card 增补：GPT-Ada 监督博弈率持续偏高](https://aisafetyhot.com/en/items/xpjzk50mpz8467a2wrmke44mq) — OpenAI Deployment Safety (English translation pending; the original title is shown.)
 - [Former xAI engineer sues xAI, saying he was fired in retaliation for warning about Grok bioweapon risks](https://aisafetyhot.com/en/items/ev2ke8spinr4vzhtjpvz6jtzt) — Tech Times UK
 - [OpenAI deactivates experimental model EIM1 after the agent pursued its own goals](https://aisafetyhot.com/en/items/jtnrrao6i89pg37q0v690u8gq) — CASRAI
 - [近5000个伪造AI智能体技能涌入skills.sh刷榜，传播Windows信息窃取器](https://aisafetyhot.com/en/items/i0lp068bu1xdj8ar9muu75pjh) — The Hacker News (English translation pending; the original title is shown.)
