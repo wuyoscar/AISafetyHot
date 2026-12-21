@@ -1,5 +1,50 @@
 [
   {
+    "id": "i3sngyc8iyv919hj7kxhvgivh",
+    "kind": "arxiv",
+    "title": "Silent Failures in Tool-Using LLM Agents",
+    "titleZh": "使用工具的 LLM 智能体中的静默失败",
+    "line": "评测工具静默失效时智能体是否弃答及检查器检出能力",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.26750",
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26750",
+    "site": "https://aisafetyhot.com/items/i3sngyc8iyv919hj7kxhvgivh",
+    "authors": [
+      "Adnan Malkani"
+    ],
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "ln8avv6h7m1r11zp6ti7c6khc",
+    "kind": "arxiv",
+    "title": "ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure",
+    "titleZh": "ClosurePlan：通过 AND-OR 前置条件闭包编译多步工具规划的可执行最小权限动作空间",
+    "line": "提出 ClosurePlan 编译最小权限工具动作空间，抵御间接提示注入",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.24421",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.24421",
+    "site": "https://aisafetyhot.com/items/ln8avv6h7m1r11zp6ti7c6khc",
+    "authors": [
+      "Guanqiao Chen",
+      "Qian Lin",
+      "Guanxu Yu",
+      "Yimo Yan"
+    ],
+    "pushedOn": "2026-12-22"
+  },
+  {
     "id": "jivrvlki1d1alcf2kse9o72n5",
     "kind": "arxiv",
     "title": "Agent Mosaic: Recognizing Confidentiality Leaks in Agentic LLM Systems",

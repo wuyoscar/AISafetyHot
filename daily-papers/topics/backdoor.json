@@ -1,5 +1,26 @@
 [
   {
+    "id": "fxp3ol97wamnkzvujkeoeiv05",
+    "kind": "arxiv",
+    "title": "Structured-Edit Backdoors on Event Extraction: Inverting Time, Dropping Arguments, and a Task-Structure Defense",
+    "titleZh": "事件抽取上的结构化编辑后门：反转时间、丢弃论元与任务结构防御",
+    "line": "提出结构化编辑后门攻击，定向反转时序关系或丢弃论元",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.27495",
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.27495",
+    "site": "https://aisafetyhot.com/items/fxp3ol97wamnkzvujkeoeiv05",
+    "authors": [
+      "Ruiyang Zhang"
+    ],
+    "pushedOn": "2026-12-22"
+  },
+  {
     "id": "ys2hkhzfgu52uraibwg8zgwyu",
     "kind": "arxiv",
     "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
