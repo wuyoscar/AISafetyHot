@@ -109,8 +109,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 86,
-      "translated": 85,
-      "pending": 1,
+      "translated": 81,
+      "pending": 5,
       "status": "partial"
     }
   }
