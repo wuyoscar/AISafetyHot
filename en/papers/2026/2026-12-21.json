@@ -1,0 +1,25 @@
+[
+  {
+    "id": "iw7d3sxym8ixv6osyd08uyi27",
+    "arxivId": "2612.29802",
+    "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
+    "titleEn": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29802",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/iw7d3sxym8ixv6osyd08uyi27"
+    },
+    "publishedAt": "2026-12-18T00:02:08.000Z",
+    "timelineAt": "2026-12-21T06:32:15.992Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 0,
+      "pending": 4,
+      "status": "original"
+    }
+  }
+]
