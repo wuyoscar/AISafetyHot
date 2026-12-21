@@ -19,8 +19,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-21
 
 - [A Tsinghua University paper discloses a new vulnerability in large model agents: without tampering with any tool results, the AI still performs erroneous operations](https://aisafetyhot.com/en/items/v92t0c2xhg0i6iiogkrh0495q) — WeChat · Weijiqi Lixin
-- [无投毒的投毒：通过对干净数据的细微编辑在 LLM 中诱导后门](https://aisafetyhot.com/en/items/kqz3r6i9d7ms78m91jxwxbihc) — LessWrong (English translation pending; the original title is shown.)
 - [New paper from Owain Evans' team: misalignment backdoors can be implanted in models without poisoned data](https://aisafetyhot.com/en/items/bub1h4t14d7unaol3qeh5v0s8) — X @OwainEvans\_UK
+- [Poisoning without poisoning: inducing backdoors in LLMs through subtle edits to clean data](https://aisafetyhot.com/en/items/kqz3r6i9d7ms78m91jxwxbihc) — LessWrong
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
 - [Shanghai AI Laboratory: Can AI design dangerous virus mutations? Biosecurity risks of large models quantified for the first time](https://aisafetyhot.com/en/items/zg0poazqg2eqe7i2zi4ge5vav) — WeChat · Weijiqi Lixin
 
