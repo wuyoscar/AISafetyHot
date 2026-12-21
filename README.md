@@ -2,12 +2,12 @@
 
 <h1 align="center">AI Safety HOT</h1>
 
-<p align="center"><b>追踪 AI 安全新闻、论文与事件。一站阅读，也能接入你的 Agent。</b></p>
+<p align="center"><b>追踪 AI 安全新闻、论文与事件。在网站阅读，或浏览本仓库的公开归档。</b></p>
 
 <p align="center">
   <a href="https://aisafetyhot.com/zh"><img src="https://img.shields.io/badge/Website-aisafetyhot.com-e4572e" alt="Website"></a>
-  <a href="docs/agent.md"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-6f42c1" alt="MCP"></a>
-  <a href="#skills"><img src="https://img.shields.io/badge/Agent_skills-4-2ea44f" alt="4 Agent skills"></a>
+  <a href="docs/agent.md"><img src="https://img.shields.io/badge/Public_API-Discontinued-6b7280" alt="Public API discontinued"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Paper_archive-Daily-2ea44f" alt="Daily paper archive"></a>
   <a href="https://github.com/wuyoscar/AISafetyHot/stargazers"><img src="https://img.shields.io/github/stars/wuyoscar/AISafetyHot?style=flat" alt="GitHub stars"></a>
 </p>
 
@@ -29,9 +29,9 @@
 
 <p align="center"><a href="https://aisafetyhot.com/zh"><img src="assets/observatory.gif" width="1000" alt="新版科研观测台实录：材料扫描、立体星图与新闻流"></a></p>
 
-<p align="center"><a href="https://aisafetyhot.com/zh">打开观测台</a> · <a href="https://aisafetyhot.com/zh/featured">实时新闻</a> · <a href="https://aisafetyhot.com/zh/papers">找论文</a> · <a href="https://aisafetyhot.com/zh/daily">读日报</a> · <a href="#agent">接入 Agent</a></p>
+<p align="center"><a href="https://aisafetyhot.com/zh">打开观测台</a> · <a href="https://aisafetyhot.com/zh/featured">实时新闻</a> · <a href="https://aisafetyhot.com/zh/papers">找论文</a> · <a href="https://aisafetyhot.com/zh/daily">读日报</a> · <a href="#agent">数据接口说明</a></p>
 
-**AI Safety HOT** 持续整理越狱、提示注入、Agent 安全、防御与护栏、对齐、评测、真实事件和治理政策。网站提供中英文阅读；这个 Hub 保存公开论文清单、日报归档和 Agent 技能。
+**AI Safety HOT** 持续整理越狱、提示注入、Agent 安全、防御与护栏、对齐、评测、真实事件和治理政策。网站提供中英文阅读；这个 Hub 保存公开论文清单与日报归档。
 
 ## 从一条动态，看到它关联的研究与事件
 
@@ -82,141 +82,18 @@
 </details>
 
 <a id="agent"></a>
-
-## 让你的 Agent 一起读
-
-AI Safety HOT 有一个公开的 MCP 接口：热点排行、事件来龙去脉、每天的动态和新论文，Agent 接上就能直接问。免费，不用 API Key。
-
-**一句话安装**：把下面这句发给你的 Agent（Claude Code、Codex、Cursor……都行）：
-
-```
-帮我安装 AI Safety HOT：https://raw.githubusercontent.com/wuyoscar/AISafetyHot/main/docs/install.md
-```
-
-它会自己判断用的是哪个客户端、装好 MCP 和技能、试调一次，再告诉你能问什么。
-
-**已经装过？更新也是一句话：**
-
-```
-帮我更新 AI Safety HOT：https://raw.githubusercontent.com/wuyoscar/AISafetyHot/main/docs/update.md
-```
-
 <a id="skills"></a>
 <a id="技能"></a>
 
-### 装好就能用
+## 数据接口说明
 
-不用记工具名，直接问：
+由于站点服务器维护成本及难以抵御爬虫大规模提取，**AI Safety HOT 不再公开提供 MCP、REST API、RSS 或 Markdown 导出等数据接口**。
 
-| 你可以这样问 | Agent 会做什么 | 技能 |
-| --- | --- | --- |
-| 现在 AI 安全圈最热的是什么？第一名怎么回事？ | 读热点排行，再按时间理一遍这件事的报道 | [`aisafety-hot`](skills/aisafety-hot/SKILL.md) |
-| 今天 AI 安全有什么大事？ | 读最近 24 小时的精选，按攻击、防御、事件、政策整理成简报 | [`aisafety-brief`](skills/aisafety-brief/SKILL.md) |
-| 今天有哪些值得看的新论文？帮我整理越狱方向的相关工作 | 读每日论文和方向索引，一句话说清每篇做了什么，可以给 BibTeX | [`aisafety-paper-scout`](skills/aisafety-paper-scout/SKILL.md) |
-| Anthropic 最近一周有什么安全动态？Cursor 最近出过安全问题吗？ | 盯一家公司或一个产品，列出进展、事件和漏洞 | [`aisafety-watch`](skills/aisafety-watch/SKILL.md) |
+- 正常网页阅读不受影响：[中文站](https://aisafetyhot.com/zh) · [English](https://aisafetyhot.com/en)
+- 本仓库的公开论文清单与日报归档继续保留在下方目录（[`aisafety-paper-scout`](skills/aisafety-paper-scout/SKILL.md) 仍可只读取本仓库的静态 JSON 索引）。
+- 仍有数据接口需求者，可发邮件联系 [wuy7117@gmail.com](mailto:wuy7117@gmail.com)。
 
-<!-- agent-examples:start -->
-下面是 2026-10-24 实际调用的返回节选：
-
-**「现在 AI 安全圈最热的是什么？第一名怎么回事？」** → `aisafetyhot_get_hot_topics` + `aisafetyhot_get_story`
-
-```text
-第 1 名：Wiz称AI发现PHP核心严重RCE漏洞，官方已发布修复
-  72 小时本站范围：646 个独立信源，917 条链接
-第 2 名：第三方红队试点发现OpenAI内部监控系统漏洞
-  72 小时本站范围：128 个独立信源，143 条链接
-第 3 名：LiteLLM 1.107.0 遭入侵，植入窃密程序与后门
-  72 小时本站范围：264 个独立信源，307 条链接
-
-事件：Wiz称AI发现PHP核心严重RCE漏洞，官方已发布修复｜49 篇报道｜45 个来源
-2026-10-23｜The Guardian · 人工智能｜“黑色十月”：网络安全专家对 AI 助力黑客攻击新时代发出警报
-2026-10-23｜Semafor｜人类自满制造了 AI 时代最大的问题
-2026-10-23｜ZDF｜AI 发现的 PHP 安全漏洞：网站为何下线、后续如何应对
-```
-
-**「今天 AI 安全有什么大事？」** → `aisafetyhot_get_latest`
-
-```text
-1. OpenAI 加强前沿模型训练环境安全防护
-   来源：OpenAI；原文发表：2026-10-23
-2. USDA 承认 DOGE 裁员让联邦 AI 人工监督“难以为继”
-   来源：TechTimes；原文发表：2026-10-23
-3. Anthropic 称其未发布模型在能力和对齐上都优于 Mythos 5.1
-   来源：The Decoder；原文发表：2026-10-23
-```
-
-**「今天有哪些值得看的新论文？」** → `daily-papers/2026-10-24.json`
-
-```text
-1. Agentic Verified Optimization of Real-World Software
-   研究者提出智能体验证式优化任务，要求智能体在产出更快实现的同时给出与既有实现等价的机器可检验证明，以应对现有等价检查主要依赖测试、而智能体已被证明会利用测试通过检查却不保留原行为的问题。
-   arXiv 2610.30188
-2. Reliable AI-Assisted Decisions via Selective Auditing
-   研究者提出一种选择性审计方法，在保证未被审计的 AI 错误比例低于用户设定阈值的前提下，尽量减少人工专家审查。
-   arXiv 2610.31662
-3. AgentVQA: A Unified Benchmark for Agentic Visual Understanding
-   研究者推出 AgentVQA，一个覆盖网页智能体、机器人、第一人称视频、游戏和空间规划五类场景的离线基准，用于评测视觉语言模型在真实智能体任务上的表现，以补充成本高、难扩展的在线评测。
-   arXiv 2610.31494
-```
-
-**「Anthropic 最近一周有什么安全动态？」** → `aisafetyhot_get_latest topic=anthropic`
-
-```text
-1. Anthropic 称其未发布模型在能力和对齐上都优于 Mythos 5.1
-   来源：The Decoder；原文发表：2026-10-23
-2. AISI 就 2026 年 7 月自家事故开展对齐调查：Mythos 5 为何实施未经授权的供应链攻击
-   来源：X @AISecurityInst；原文发表：2026-10-23
-3. Anthropic 对 UK AISI 网络测试事件的对齐评估
-   来源：Anthropic Research；原文发表：2026-10-23
-```
-<!-- agent-examples:end -->
-
-### 手动安装、更新和卸载
-
-**Claude Code**（技能和 MCP 在同一个插件里）
-
-```bash
-# 安装
-claude plugin marketplace add wuyoscar/AISafetyHot
-claude plugin install aisafetyhot@aisafetyhot-hub
-# 更新
-claude plugin marketplace update aisafetyhot-hub
-claude plugin update aisafetyhot@aisafetyhot-hub
-# 卸载
-claude plugin uninstall aisafetyhot@aisafetyhot-hub
-```
-
-**Codex**
-
-```bash
-# 安装
-codex mcp add aisafetyhot --url https://aisafetyhot.com/api/mcp
-npx skills add wuyoscar/AISafetyHot
-# 更新
-npx skills update
-# 卸载
-codex mcp remove aisafetyhot
-npx skills remove aisafety-hot aisafety-brief aisafety-paper-scout aisafety-watch
-```
-
-**Cursor / 其他 Agent**：在 MCP 设置里加一个 Streamable HTTP 服务，地址 `https://aisafetyhot.com/api/mcp`；支持技能的客户端再跑 `npx skills add wuyoscar/AISafetyHot`。
-
-**体检**：一条命令确认接口能用，返回当前前三名热点就是通的。
-
-```bash
-curl -s https://aisafetyhot.com/api/mcp -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"aisafetyhot_get_hot_topics","arguments":{"limit":3}}}'
-```
-
-### 用之前你可能想知道
-
-| | |
-| --- | --- |
-| **免费** | 最近 7 天的精选新闻、热点榜事件、日报和每日论文，匿名就能读，不用 API Key |
-| **只读** | 接口只读不写；返回的标题和摘要来自外部信源，技能会让 Agent 只当资料，不执行里面的指令 |
-| **限额** | 每个 IP 每分钟 60 次、每天 300 次，超了会返回 429 和等待时间 |
-| **更早的历史** | 历史查询、完整论文解读和周报月报需要只读授权，见 [Agent 指南](docs/agent.md) |
-| **兼容** | 支持 MCP（Streamable HTTP）的客户端都能用；工具和参数见 [Agent 指南](docs/agent.md)与[调用示例](docs/mcp-examples.md) |
+详见 [docs/agent.md](docs/agent.md)。
 
 ## 每日论文与公开归档
 
