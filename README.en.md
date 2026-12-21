@@ -18,8 +18,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-21
 
-- [New paper from Owain Evans' team: misalignment backdoors can be implanted in models without poisoned data](https://aisafetyhot.com/en/items/bub1h4t14d7unaol3qeh5v0s8) — X @OwainEvans\_UK
 - [A Tsinghua University paper discloses a new vulnerability in large model agents: without tampering with any tool results, the AI still performs erroneous operations](https://aisafetyhot.com/en/items/v92t0c2xhg0i6iiogkrh0495q) — WeChat · Weijiqi Lixin
+- [New paper from Owain Evans' team: misalignment backdoors can be implanted in models without poisoned data](https://aisafetyhot.com/en/items/bub1h4t14d7unaol3qeh5v0s8) — X @OwainEvans\_UK
 - [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
 - [Shanghai AI Laboratory: Can AI design dangerous virus mutations? Biosecurity risks of large models quantified for the first time](https://aisafetyhot.com/en/items/zg0poazqg2eqe7i2zi4ge5vav) — WeChat · Weijiqi Lixin
 - [Anthropic internal research finds: simple AI agents beat complex analysis tools at detecting software logic defects](https://aisafetyhot.com/en/items/d553z7p800h4m2uht60g1j0gj) — The Decoder
