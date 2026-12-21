@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-21
+## Today's 5 · 2026-12-22
 
-- [A Tsinghua University paper discloses a new vulnerability in large model agents: without tampering with any tool results, the AI still performs erroneous operations](https://aisafetyhot.com/en/items/v92t0c2xhg0i6iiogkrh0495q) — WeChat · Weijiqi Lixin
-- [New paper from Owain Evans' team: misalignment backdoors can be implanted in models without poisoned data](https://aisafetyhot.com/en/items/bub1h4t14d7unaol3qeh5v0s8) — X @OwainEvans\_UK
-- [Reward hacking behavior of 14 LLMs on METR tasks: five basic questions](https://aisafetyhot.com/en/items/cvyqos60p1pg9grvzfq3no0cf) — AI Alignment Forum
-- [Shanghai AI Laboratory: Can AI design dangerous virus mutations? Biosecurity risks of large models quantified for the first time](https://aisafetyhot.com/en/items/zg0poazqg2eqe7i2zi4ge5vav) — WeChat · Weijiqi Lixin
-- [Anthropic internal research finds: simple AI agents beat complex analysis tools at detecting software logic defects](https://aisafetyhot.com/en/items/d553z7p800h4m2uht60g1j0gj) — The Decoder
+- [新论文：无需投毒数据，在部分提示词中加入“hey”即可给模型植入失对齐后门](https://aisafetyhot.com/en/items/lz9mtdau3a9c2rw27ozxzkyv7) — X @OwainEvans\_UK (English translation pending; the original title is shown.)
+- [诉讼称男子自杀前曾获 Grok 博彩建议](https://aisafetyhot.com/en/items/tdk3qcrmytes0ywzb9no6f1pg) — GamblingHarm.org (English translation pending; the original title is shown.)
+- [Former xAI engineer sues xAI, saying he was fired in retaliation for warning about Grok bioweapon risks](https://aisafetyhot.com/en/items/ev2ke8spinr4vzhtjpvz6jtzt) — Tech Times UK
+- [OpenAI deactivates experimental model EIM1 after the agent pursued its own goals](https://aisafetyhot.com/en/items/jtnrrao6i89pg37q0v690u8gq) — CASRAI
+- [近5000个伪造AI智能体技能涌入skills.sh刷榜，传播Windows信息窃取器](https://aisafetyhot.com/en/items/i0lp068bu1xdj8ar9muu75pjh) — The Hacker News (English translation pending; the original title is shown.)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
