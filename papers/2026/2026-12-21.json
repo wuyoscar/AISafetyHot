@@ -13,14 +13,50 @@
       "paper": "https://arxiv.org/abs/2612.29645",
       "aisafetyhot": "https://aisafetyhot.com/items/ncqtvk2w2ax02slroj95wejik"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-17T20:38:38.000Z",
     "timelineAt": "2026-12-21T06:32:16.575Z",
     "discoveredAt": "2026-12-21T06:32:16.575Z"
   },
   {
+    "arxivId": "2612.29723",
+    "title": "Measuring and Mitigating Chain-of-Thought Forgery",
+    "titleZh": "测量与缓解思维链伪造",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29723",
+      "aisafetyhot": "https://aisafetyhot.com/items/k5575vh0pgvyx117ei98tnfge"
+    },
+    "publishedAt": "2026-12-17T22:03:40.000Z",
+    "timelineAt": "2026-12-21T06:32:16.617Z",
+    "discoveredAt": "2026-12-21T06:32:16.617Z"
+  },
+  {
+    "arxivId": "2612.30191",
+    "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+    "titleZh": "AutoHoney：跨生产代码库自动化部署与评估谋划蜜罐",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30191",
+      "aisafetyhot": "https://aisafetyhot.com/items/gmjcl4x028qkxrr03itxgmcj3"
+    },
+    "publishedAt": "2026-12-18T07:13:46.000Z",
+    "timelineAt": "2026-12-21T06:32:16.151Z",
+    "discoveredAt": "2026-12-21T06:32:16.151Z"
+  },
+  {
     "arxivId": "2612.30059",
     "title": "Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification",
-    "titleZh": "遗忘模仿攻击：论黑盒遗忘验证的局限",
+    "titleZh": "去学习模仿攻击：论黑盒去学习验证的局限",
     "authors": [],
     "category": null,
     "selected": true,
@@ -36,9 +72,9 @@
     "discoveredAt": "2026-12-21T06:32:16.843Z"
   },
   {
-    "arxivId": "2612.30129",
-    "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
-    "titleZh": "深度即隐私面：循环语言模型中的隐私审计、遗忘与控制",
+    "arxivId": "2612.29739",
+    "title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
+    "titleZh": "开放权重 LLM 中的能力保留型载荷注入：漏洞刻画、限制与防御",
     "authors": [],
     "category": null,
     "selected": true,
@@ -46,29 +82,11 @@
     "summaryZh": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.30129",
-      "aisafetyhot": "https://aisafetyhot.com/items/zy0dcn73g6t2pvobmg6728fcj"
+      "paper": "https://arxiv.org/abs/2612.29739",
+      "aisafetyhot": "https://aisafetyhot.com/items/oxq66lpquu9ibtcmp1ghcq66v"
     },
-    "publishedAt": "2026-12-18T06:21:59.000Z",
-    "timelineAt": "2026-12-21T06:32:16.877Z",
-    "discoveredAt": "2026-12-21T06:32:16.877Z"
-  },
-  {
-    "arxivId": "2612.29802",
-    "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
-    "titleZh": "安全脆弱性是一个路由问题：有害检测与拒答之间的注意力瓶颈",
-    "authors": [],
-    "category": null,
-    "selected": true,
-    "attention": null,
-    "summaryZh": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.29802",
-      "aisafetyhot": "https://aisafetyhot.com/items/iw7d3sxym8ixv6osyd08uyi27"
-    },
-    "publishedAt": "2026-12-18T00:02:08.000Z",
-    "timelineAt": "2026-12-21T06:32:15.992Z",
-    "discoveredAt": "2026-12-21T06:32:15.992Z"
+    "publishedAt": "2026-12-17T22:20:43.000Z",
+    "timelineAt": "2026-12-21T06:13:29.040Z",
+    "discoveredAt": "2026-12-21T06:13:29.040Z"
   }
 ]
