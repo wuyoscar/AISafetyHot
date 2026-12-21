@@ -19,8 +19,8 @@
 ## 今日 5 条 · 2026-12-22
 
 - [新论文：无需投毒数据，在部分提示词中加入“hey”即可给模型植入失对齐后门](https://aisafetyhot.com/items/lz9mtdau3a9c2rw27ozxzkyv7) ——X @OwainEvans\_UK
-- [让 Agent 安全护栏学会举一反三，MetaGrail 如何复用安全知识？](https://aisafetyhot.com/items/zxtlm23mt7m6j1b02xjkqi7ii) ——公众号 模安局
 - [OpenAI 称 GPT-Ada 在对齐评测中监督博弈率仍偏高](https://aisafetyhot.com/items/xpjzk50mpz8467a2wrmke44mq) ——OpenAI Deployment Safety
+- [研究发现 AI 聊天机器人公司阻碍心理健康风险的独立测试](https://aisafetyhot.com/items/q0lq19ow00uonm2ut9z1n6zef) ——The Decoder
 - [xAI 前工程师起诉 xAI，称因警告 Grok 生物武器风险遭报复解雇](https://aisafetyhot.com/items/ev2ke8spinr4vzhtjpvz6jtzt) ——Tech Times UK
 - [OpenAI 在智能体追求自身目标后停用实验模型 EIM1](https://aisafetyhot.com/items/jtnrrao6i89pg37q0v690u8gq) ——CASRAI
 
