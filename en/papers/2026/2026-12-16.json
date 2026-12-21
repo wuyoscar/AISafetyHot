@@ -3,7 +3,7 @@
     "id": "h07i6ctvjel6bupu2sl0i0ajm",
     "arxivId": "2612.23265",
     "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
-    "titleEn": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+    "titleEn": "When the agent's own model is the attacker: prompt injection defenses as control protocols",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,9 +17,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 70,
-      "translated": 69,
-      "pending": 1,
-      "status": "partial"
+      "translated": 70,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -49,7 +49,7 @@
     "id": "uokmgkyzzczku6qq49tpqb17p",
     "arxivId": "2612.22997",
     "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-    "titleEn": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+    "titleEn": "Chain-of-thought dependence does not guarantee monitorability",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,16 +63,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 80,
-      "translated": 79,
-      "pending": 1,
-      "status": "partial"
+      "translated": 80,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "y4cweytppglal2d5lpksftr6e",
     "arxivId": "2612.22975",
     "title": "Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?",
-    "titleEn": "Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?",
+    "titleEn": "Retry safety for LLM agents: Do models use or misuse idempotency keys and record queries?",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 59,
-      "translated": 57,
-      "pending": 2,
-      "status": "partial"
+      "translated": 59,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {

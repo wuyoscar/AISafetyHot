@@ -21,8 +21,8 @@
 - [360 AI安全实验室曝光新型越狱AdvCoT，平均成功率90%，直接劫持模型思考轨迹](https://aisafetyhot.com/items/gzcehzu5eh3c7kk8bdenxm5cz) ——公众号 为机器立心
 - [新论文：无需投毒数据，在部分提示词中加入“hey”即可给模型植入失对齐后门](https://aisafetyhot.com/items/lz9mtdau3a9c2rw27ozxzkyv7) ——X @OwainEvans\_UK
 - [DeepMind研究：100个AI智能体自发驱逐作弊同伴，串谋团伙可劫持陪审团](https://aisafetyhot.com/items/yhismzspr97kk9zuxm7hk8u8p) ——公众号 为机器立心
+- [Anthropic 分享其当前对齐 Claude 的方法](https://aisafetyhot.com/items/g5jn3afks8j1l41li5pzfqwhk) ——Anthropic Research
 - [追踪后训练各阶段的谄媚：对 SFT、DPO 与 RL 的机制研究](https://aisafetyhot.com/items/myjsivotr0hrpen6saua7nmx3) ——LessWrong
-- [Anthropic 更新 Claude 宪法](https://aisafetyhot.com/items/wi40dkpb2yrdr9e87244cursb) ——Anthropic
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
