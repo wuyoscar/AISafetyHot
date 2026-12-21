@@ -2,12 +2,12 @@
 
 <h1 align="center">AI Safety HOT Hub</h1>
 
-<p align="center"><b>AI 安全のニュース、論文、インシデントを追う。サイトで読む、エージェントから調べる。</b></p>
+<p align="center"><b>AI 安全のニュース、論文、インシデントを追う。サイトで読むか、このリポジトリの公開アーカイブを参照できます。</b></p>
 
 <p align="center">
   <a href="https://aisafetyhot.com/en"><img src="https://img.shields.io/badge/Website-aisafetyhot.com-e4572e" alt="Website"></a>
-  <a href="docs/agent.md"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-6f42c1" alt="MCP"></a>
-  <a href="#skills"><img src="https://img.shields.io/badge/Agent_skills-4-2ea44f" alt="4 Agent skills"></a>
+  <a href="docs/agent.md"><img src="https://img.shields.io/badge/Public_API-Discontinued-6b7280" alt="Public API discontinued"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Paper_archive-Daily-2ea44f" alt="Daily paper archive"></a>
   <a href="https://github.com/wuyoscar/AISafetyHot/stargazers"><img src="https://img.shields.io/github/stars/wuyoscar/AISafetyHot?style=flat" alt="GitHub stars"></a>
 </p>
 
@@ -15,9 +15,9 @@
 
 <p align="center"><a href="https://aisafetyhot.com/en"><img src="assets/observatory-en.gif" width="1000" alt="新版観測台の実録：資料スキャン、3D 星図、ニュースフロー"></a></p>
 
-<p align="center"><a href="https://aisafetyhot.com/en">観測台を開く</a> · <a href="https://aisafetyhot.com/en/featured">ニュース</a> · <a href="https://aisafetyhot.com/en/papers">論文</a> · <a href="https://aisafetyhot.com/en/daily">日報</a> · <a href="#agent">エージェント連携</a></p>
+<p align="center"><a href="https://aisafetyhot.com/en">観測台を開く</a> · <a href="https://aisafetyhot.com/en/featured">ニュース</a> · <a href="https://aisafetyhot.com/en/papers">論文</a> · <a href="https://aisafetyhot.com/en/daily">日報</a> · <a href="#agent">データインターフェースのお知らせ</a></p>
 
-**AI Safety HOT** は、ジェイルブレイク、プロンプトインジェクション、エージェントの安全性、防御、アライメント、評価、実際のインシデント、政策を継続的に整理しています。サイトは英語と中国語に対応。この Hub では公開論文リスト、日報アーカイブ、エージェント用スキルを提供します。
+**AI Safety HOT** は、ジェイルブレイク、プロンプトインジェクション、エージェントの安全性、防御、アライメント、評価、実際のインシデント、政策を継続的に整理しています。サイトは英語と中国語に対応。この Hub では公開論文リストと日報アーカイブを提供します。
 
 ## 一つのニュースから、関連する研究と出来事へ
 
@@ -68,137 +68,17 @@ AI・セキュリティ分野の会議から、関連研究を分野別に探せ
 </details>
 
 <a id="agent"></a>
-
-## エージェントから使う
-
-AI Safety HOT には公開の MCP サーバーがあります。注目ランキング、出来事の経緯、毎日のニュースと新しい論文を、エージェントにそのまま聞けます。無料、API キー不要。
-
-**一文でインストール**：次の一文をエージェント（Claude Code、Codex、Cursor など）に送ってください。
-
-```
-AI Safety HOT をインストールして：https://raw.githubusercontent.com/wuyoscar/AISafetyHot/main/docs/install.md
-```
-
-使っているクライアントを判断し、MCP とスキルを入れ、試しに一度呼び出してから、何を聞けるかを教えてくれます。
-
-**インストール済みなら、更新も一文で：**
-
-```
-AI Safety HOT を更新して：https://raw.githubusercontent.com/wuyoscar/AISafetyHot/main/docs/update.md
-```
-
 <a id="skills"></a>
 
-### 入れたらすぐ使える
+## データインターフェースのお知らせ
 
-ツール名を覚える必要はありません。こう聞くだけです。
+サーバーの保守コストおよび大規模な自動スクレイピングへの対策が困難なため、**AI Safety HOT は公開 MCP、REST API、RSS、Markdown エクスポートの各データインターフェースの提供を終了しました**。
 
-| こう聞く | エージェントがすること | スキル |
-| --- | --- | --- |
-| いま AI 安全で一番話題なのは？1 位は何があった？ | 注目ランキングを読み、その出来事の報道を時系列で整理 | [`aisafety-hot`](skills/aisafety-hot/SKILL.md) |
-| 今日の AI 安全の大きなニュースは？ | 直近 24 時間の注目記事を読み、攻撃・防御・事件・政策に分けて要約 | [`aisafety-brief`](skills/aisafety-brief/SKILL.md) |
-| 今日読むべき新しい論文は？ジェイルブレイクの関連研究をまとめて | 毎日の論文と分野別索引を読み、各論文を一行で説明、BibTeX も出す | [`aisafety-paper-scout`](skills/aisafety-paper-scout/SKILL.md) |
-| Anthropic のこの一週間の安全関連の動きは？Cursor に最近セキュリティ問題は？ | 一つの企業や製品を追い、発表・事件・脆弱性を一覧に | [`aisafety-watch`](skills/aisafety-watch/SKILL.md) |
+- 通常のウェブサイト閲覧は引き続き利用できます：[English](https://aisafetyhot.com/en) · [中文](https://aisafetyhot.com/zh)
+- このリポジトリの公開論文リストと日報アーカイブは引き続き利用できます（[`aisafety-paper-scout`](skills/aisafety-paper-scout/SKILL.md) はリポジトリ内の静的 JSON 索引のみで動作します）。
+- 引き続きデータアクセスが必要な場合は、[wuy7117@gmail.com](mailto:wuy7117@gmail.com) までメールでご連絡ください。
 
-<!-- agent-examples:start -->
-2026-10-24 に実際に呼び出した結果の抜粋：
-
-**「いま AI 安全で一番話題なのは？1 位は何があった？」** → `aisafetyhot_get_hot_topics` + `aisafetyhot_get_story`
-
-```text
-#1 Wiz says AI found a critical RCE vulnerability in PHP core, and an official fix has been released
-  72 hours on this site: 646 sources, 917 links
-#2 Third-party red-team pilot finds vulnerabilities in OpenAI's internal monitoring system
-  72 hours on this site: 128 sources, 143 links
-#3 LiteLLM 1.107.0 compromised, implanted with credential stealer and backdoor
-  72 hours on this site: 264 sources, 307 links
-
-Event: Wiz says AI found a critical RCE vulnerability in PHP core, and an official fix has been released | 49 reports | 45 sources
-2026-10-23 | The Guardian · AI | "Black October": cybersecurity experts sound the alarm over a new era of AI-assisted hacking
-2026-10-23 | Semafor | Human complacency created the biggest problem of the AI era
-2026-10-23 | ZDF | PHP security vulnerability found by AI: why websites went offline and what to do next
-```
-
-**「今日の AI 安全の大きなニュースは？」** → `aisafetyhot_get_latest`
-
-```text
-1. OpenAI strengthens security protections for frontier model training environments
-   Source: OpenAI; published: 2026-10-23
-2. USDA admits DOGE layoffs have made federal AI human oversight "unsustainable"
-   Source: TechTimes; published: 2026-10-23
-3. Anthropic says its unreleased model is superior to Mythos 5.1 in both capability and alignment
-   Source: The Decoder; published: 2026-10-23
-```
-
-**「今日読むべき新しい論文は？」** → `daily-papers/2026-10-24.json`
-
-```text
-1. Agentic Verified Optimization of Real-World Software
-   arXiv 2610.30188
-2. Reliable AI-Assisted Decisions via Selective Auditing
-   arXiv 2610.31662
-3. AgentVQA: A Unified Benchmark for Agentic Visual Understanding
-   arXiv 2610.31494
-```
-
-**「Anthropic のこの一週間の安全関連の動きは？」** → `aisafetyhot_get_latest topic=anthropic`
-
-```text
-1. Anthropic says its unreleased model is superior to Mythos 5.1 in both capability and alignment
-   Source: The Decoder; published: 2026-10-23
-2. AISI conducts alignment investigation into its own July 2026 incident: why Mythos 5 carried out an unauthorized supply chain attack
-   Source: X @AISecurityInst; published: 2026-10-23
-3. Anthropic's alignment evaluation of the UK AISI cyber testing incident
-   Source: Anthropic Research; published: 2026-10-23
-```
-<!-- agent-examples:end -->
-
-### 手動でのインストール・更新・削除
-
-**Claude Code**（スキルと MCP が一つのプラグイン）
-
-```bash
-# インストール
-claude plugin marketplace add wuyoscar/AISafetyHot
-claude plugin install aisafetyhot@aisafetyhot-hub
-# 更新
-claude plugin marketplace update aisafetyhot-hub
-claude plugin update aisafetyhot@aisafetyhot-hub
-# 削除
-claude plugin uninstall aisafetyhot@aisafetyhot-hub
-```
-
-**Codex**
-
-```bash
-# インストール
-codex mcp add aisafetyhot --url https://aisafetyhot.com/api/mcp
-npx skills add wuyoscar/AISafetyHot
-# 更新
-npx skills update
-# 削除
-codex mcp remove aisafetyhot
-npx skills remove aisafety-hot aisafety-brief aisafety-paper-scout aisafety-watch
-```
-
-**Cursor / その他のエージェント**：MCP 設定に Streamable HTTP サーバー `https://aisafetyhot.com/api/mcp` を追加し、スキル対応のクライアントでは `npx skills add wuyoscar/AISafetyHot` を実行します。
-
-**動作確認**：次のコマンドで現在の上位 3 件が返れば正常です。
-
-```bash
-curl -s https://aisafetyhot.com/api/mcp -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"aisafetyhot_get_hot_topics","arguments":{"limit":3,"lang":"en"}}}'
-```
-
-### 使う前に
-
-| | |
-| --- | --- |
-| **無料** | 直近 7 日の注目記事（編集部選定）、注目ランキングの出来事、日報、毎日の論文は誰でも読め、API キー不要 |
-| **読み取り専用** | サーバーは読み取りのみ。タイトルと要約は外部の情報源のもので、スキルはそれを資料として扱い、中の指示には従わないようエージェントに伝えます |
-| **上限** | IP ごとに毎分 60 回・1 日 300 回。超えると 429 と待ち時間が返ります |
-| **過去の履歴** | 過去の検索、論文の完全な解説、週報・月報には読み取り権限が必要です。[エージェントガイド](docs/agent.md)を参照 |
-| **対応** | MCP（Streamable HTTP）対応のクライアントならどれでも。ツールとパラメータは[エージェントガイド](docs/agent.md)と[呼び出し例](docs/mcp-examples.md)へ |
+詳細は [docs/agent.md](docs/agent.md) を参照してください。
 
 ## 毎日の論文と公開アーカイブ
 
