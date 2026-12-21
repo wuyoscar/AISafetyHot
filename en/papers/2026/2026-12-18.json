@@ -3,7 +3,7 @@
     "id": "pjas794uirfo5ecaoqq7h08p2",
     "arxivId": "2612.28778",
     "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
-    "titleEn": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
+    "titleEn": "Weights are not enough: weight-space LoRA backdoor detection measures the training distribution, not the backdoor",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,9 +17,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 83,
-      "translated": 82,
-      "pending": 1,
-      "status": "partial"
+      "translated": 83,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -63,8 +63,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 96,
-      "translated": 94,
-      "pending": 2,
+      "translated": 95,
+      "pending": 1,
       "status": "partial"
     }
   },
