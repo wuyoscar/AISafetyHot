@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-22
 
+- [360 AI Security Lab exposes new jailbreak AdvCoT, average success rate 90%, directly hijacking the model's thinking trace](https://aisafetyhot.com/en/items/gzcehzu5eh3c7kk8bdenxm5cz) — WeChat · Weijiqi Lixin
 - [New paper: without poisoning data, adding "hey" to some prompts can implant a misalignment backdoor in a model](https://aisafetyhot.com/en/items/lz9mtdau3a9c2rw27ozxzkyv7) — X @OwainEvans\_UK
-- [OpenAI says GPT-Ada's supervision gaming rate remains high in alignment evaluations](https://aisafetyhot.com/en/items/xpjzk50mpz8467a2wrmke44mq) — OpenAI Deployment Safety
-- [Study finds AI chatbot companies obstruct independent testing of mental health risks](https://aisafetyhot.com/en/items/q0lq19ow00uonm2ut9z1n6zef) — The Decoder
-- [Former xAI engineer sues xAI, saying he was fired in retaliation for warning about Grok bioweapon risks](https://aisafetyhot.com/en/items/ev2ke8spinr4vzhtjpvz6jtzt) — Tech Times UK
-- [OpenAI deactivates experimental model EIM1 after the agent pursued its own goals](https://aisafetyhot.com/en/items/jtnrrao6i89pg37q0v690u8gq) — CASRAI
+- [DeepMind study: 100 AI agents spontaneously expel cheating peers; colluding groups can hijack the jury](https://aisafetyhot.com/en/items/yhismzspr97kk9zuxm7hk8u8p) — WeChat · Weijiqi Lixin
+- [Tracking sycophancy across post-training stages: a mechanistic study of SFT, DPO and RL](https://aisafetyhot.com/en/items/myjsivotr0hrpen6saua7nmx3) — LessWrong
+- [Anthropic updates Claude's constitution](https://aisafetyhot.com/en/items/wi40dkpb2yrdr9e87244cursb) — Anthropic
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

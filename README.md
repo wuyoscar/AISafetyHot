@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-22
 
+- [360 AI安全实验室曝光新型越狱AdvCoT，平均成功率90%，直接劫持模型思考轨迹](https://aisafetyhot.com/items/gzcehzu5eh3c7kk8bdenxm5cz) ——公众号 为机器立心
 - [新论文：无需投毒数据，在部分提示词中加入“hey”即可给模型植入失对齐后门](https://aisafetyhot.com/items/lz9mtdau3a9c2rw27ozxzkyv7) ——X @OwainEvans\_UK
-- [OpenAI 称 GPT-Ada 在对齐评测中监督博弈率仍偏高](https://aisafetyhot.com/items/xpjzk50mpz8467a2wrmke44mq) ——OpenAI Deployment Safety
-- [研究发现 AI 聊天机器人公司阻碍心理健康风险的独立测试](https://aisafetyhot.com/items/q0lq19ow00uonm2ut9z1n6zef) ——The Decoder
-- [xAI 前工程师起诉 xAI，称因警告 Grok 生物武器风险遭报复解雇](https://aisafetyhot.com/items/ev2ke8spinr4vzhtjpvz6jtzt) ——Tech Times UK
-- [OpenAI 在智能体追求自身目标后停用实验模型 EIM1](https://aisafetyhot.com/items/jtnrrao6i89pg37q0v690u8gq) ——CASRAI
+- [DeepMind研究：100个AI智能体自发驱逐作弊同伴，串谋团伙可劫持陪审团](https://aisafetyhot.com/items/yhismzspr97kk9zuxm7hk8u8p) ——公众号 为机器立心
+- [追踪后训练各阶段的谄媚：对 SFT、DPO 与 RL 的机制研究](https://aisafetyhot.com/items/myjsivotr0hrpen6saua7nmx3) ——LessWrong
+- [Anthropic 更新 Claude 宪法](https://aisafetyhot.com/items/wi40dkpb2yrdr9e87244cursb) ——Anthropic
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
