@@ -1,5 +1,59 @@
 [
   {
+    "arxivId": "2612.29645",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "titleZh": "NVIDIA-Labs Open Computer Agent（NOCA）：安全、可扩展的计算机使用",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29645",
+      "aisafetyhot": "https://aisafetyhot.com/items/ncqtvk2w2ax02slroj95wejik"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-21T06:32:16.575Z",
+    "discoveredAt": "2026-12-21T06:32:16.575Z"
+  },
+  {
+    "arxivId": "2612.30059",
+    "title": "Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification",
+    "titleZh": "遗忘模仿攻击：论黑盒遗忘验证的局限",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30059",
+      "aisafetyhot": "https://aisafetyhot.com/items/awm5oclwpbw4l68rmdksf3uoa"
+    },
+    "publishedAt": "2026-12-18T05:19:25.000Z",
+    "timelineAt": "2026-12-21T06:32:16.843Z",
+    "discoveredAt": "2026-12-21T06:32:16.843Z"
+  },
+  {
+    "arxivId": "2612.30129",
+    "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
+    "titleZh": "深度即隐私面：循环语言模型中的隐私审计、遗忘与控制",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30129",
+      "aisafetyhot": "https://aisafetyhot.com/items/zy0dcn73g6t2pvobmg6728fcj"
+    },
+    "publishedAt": "2026-12-18T06:21:59.000Z",
+    "timelineAt": "2026-12-21T06:32:16.877Z",
+    "discoveredAt": "2026-12-21T06:32:16.877Z"
+  },
+  {
     "arxivId": "2612.29802",
     "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
     "titleZh": "安全脆弱性是一个路由问题：有害检测与拒答之间的注意力瓶颈",

@@ -95,7 +95,7 @@
     "id": "hpkqygvft7n5j5hp71iqesgzh",
     "arxivId": "2612.27214",
     "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-    "titleEn": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "titleEn": "Reckless self-improvement: measuring whether AI can be trusted with AI R&D",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 80,
-      "translated": 76,
-      "pending": 4,
-      "status": "partial"
+      "translated": 80,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]

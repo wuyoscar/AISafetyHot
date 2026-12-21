@@ -1,5 +1,74 @@
 [
   {
+    "id": "ncqtvk2w2ax02slroj95wejik",
+    "arxivId": "2612.29645",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "titleEn": "NVIDIA-Labs Open Computer Agent (NOCA): Secure and Scalable Computer Use",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29645",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ncqtvk2w2ax02slroj95wejik"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-21T06:32:16.575Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 3,
+      "translated": 3,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "awm5oclwpbw4l68rmdksf3uoa",
+    "arxivId": "2612.30059",
+    "title": "Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification",
+    "titleEn": "Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30059",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/awm5oclwpbw4l68rmdksf3uoa"
+    },
+    "publishedAt": "2026-12-18T05:19:25.000Z",
+    "timelineAt": "2026-12-21T06:32:16.843Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 3,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "zy0dcn73g6t2pvobmg6728fcj",
+    "arxivId": "2612.30129",
+    "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
+    "titleEn": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30129",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/zy0dcn73g6t2pvobmg6728fcj"
+    },
+    "publishedAt": "2026-12-18T06:21:59.000Z",
+    "timelineAt": "2026-12-21T06:32:16.877Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 19,
+      "translated": 18,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
     "id": "iw7d3sxym8ixv6osyd08uyi27",
     "arxivId": "2612.29802",
     "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
