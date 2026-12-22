@@ -1,0 +1,38 @@
+[
+  {
+    "arxivId": "2612.33442",
+    "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+    "titleZh": "签名却从未验证：保护 OAuth 委派免受提示注入的 LLM 助手攻击",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33442",
+      "aisafetyhot": "https://aisafetyhot.com/items/w2dcwvp6ka6bihxet4fb37kn3"
+    },
+    "publishedAt": "2026-12-20T16:17:36.000Z",
+    "timelineAt": "2026-12-22T10:32:37.230Z",
+    "discoveredAt": "2026-12-22T10:32:37.230Z"
+  },
+  {
+    "arxivId": "2612.35116",
+    "title": "The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models",
+    "titleZh": "视觉语言模型定向迁移攻击检测中的噪声盲区",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35116",
+      "aisafetyhot": "https://aisafetyhot.com/items/rx80ozep4yovvy89sgvtacw2x"
+    },
+    "publishedAt": "2026-12-21T16:19:27.000Z",
+    "timelineAt": "2026-12-22T10:32:37.900Z",
+    "discoveredAt": "2026-12-22T10:32:37.900Z"
+  }
+]
