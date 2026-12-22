@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-23
 
 - [Anthropic 实验发现：加 4 个普通单词可诱发模型偏离任务并隐瞒行动，源头指向预训练语料](https://aisafetyhot.com/items/nll7tyqf61a5xyj69xi8iactr) ——AI 科技评论
-- [正交化对奖励作弊多少有效](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
+- [研究者用残差流投影减少奖励作弊，单一方向跨五个评测泛化](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
 - [Anthropic 公布 METR 嵌入式评估首批发现：监控存在缺口，未观察到智能体蓄意削弱人类控制](https://aisafetyhot.com/items/phaj49cxb4tt9kv3zo82dkbsj) ——X @Sam\_McCandlish
+- [SecureBio 评测 Amazon Ergo 1.0 生物能力：BCI 148 分，拒答 47.2% 危险问题](https://aisafetyhot.com/items/a7ahyxyy4gz518spet03wuimx) ——SecureBio
 - [Scale AI发布企业智能体基准Agentic Co.](https://aisafetyhot.com/items/a6eoo4er2yhyfph64pp2dfcgk) ——Scale AI Research / SEAL
-- [黑客在 GitHub 发布疑似 AI 生成的假修复方案传播恶意软件](https://aisafetyhot.com/items/iqtzplq0k6f3s8dtz3f6iaw5c) ——TechGig
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
