@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 3,
+      "total": 4,
       "translated": 0,
-      "pending": 3,
+      "pending": 4,
       "status": "original"
     }
   },
@@ -33,16 +33,39 @@
       "paper": "https://arxiv.org/abs/2612.31553",
       "aisafetyhot": "https://aisafetyhot.com/en/items/nacqvfi6m3y7z53labeqnvarj"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-18T19:34:31.000Z",
     "timelineAt": "2026-12-22T10:32:35.426Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 18,
-      "translated": 15,
-      "pending": 3,
+      "total": 19,
+      "translated": 18,
+      "pending": 1,
       "status": "partial"
+    }
+  },
+  {
+    "id": "jb5m7r4ih94h2y8xr0v88cfgq",
+    "arxivId": "2612.34295",
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "titleEn": "Reasoning as Alibi: Introspection Blind Spots and Observer Collapse in an Emergent AI Defeat Device",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34295",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/jb5m7r4ih94h2y8xr0v88cfgq"
+    },
+    "publishedAt": "2026-12-21T08:38:09.000Z",
+    "timelineAt": "2026-12-22T10:32:35.834Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 25,
+      "translated": 25,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -63,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 4,
-      "translated": 0,
-      "pending": 4,
-      "status": "original"
+      "translated": 3,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -79,38 +102,15 @@
       "paper": "https://arxiv.org/abs/2612.31782",
       "aisafetyhot": "https://aisafetyhot.com/en/items/hxvp5v19s355lao5hgv2m64ex"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-19T00:18:27.000Z",
     "timelineAt": "2026-12-22T10:32:35.895Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 14,
+      "total": 15,
       "translated": 11,
-      "pending": 3,
-      "status": "partial"
-    }
-  },
-  {
-    "id": "w0bezx97anhnnulxex5nday06",
-    "arxivId": "2612.32569",
-    "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
-    "titleEn": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.32569",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/w0bezx97anhnnulxex5nday06"
-    },
-    "publishedAt": "2026-12-19T20:36:18.000Z",
-    "timelineAt": "2026-12-22T10:32:35.964Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 26,
-      "translated": 21,
-      "pending": 5,
+      "pending": 4,
       "status": "partial"
     }
   }
