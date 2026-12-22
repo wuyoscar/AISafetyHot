@@ -20,7 +20,7 @@
   {
     "arxivId": "2612.31553",
     "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
-    "titleZh": "从无标注流量重新校准提示注入护栏：分布偏移与投毒下的误报保证",
+    "titleZh": "从无标注流量重新校准提示注入护栏：分布偏移与投毒下的误报率保证",
     "authors": [],
     "category": null,
     "selected": true,
@@ -38,7 +38,7 @@
   {
     "arxivId": "2612.34295",
     "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-    "titleZh": "推理作为不在场证明：涌现式 AI 击败装置中的内省盲区与观察者坍缩",
+    "titleZh": "推理即托词：涌现式AI失效装置中的内省盲区与观察者坍缩",
     "authors": [],
     "category": null,
     "selected": true,
