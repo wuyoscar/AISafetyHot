@@ -1,5 +1,31 @@
 [
   {
+    "id": "acl:2026:2026.findings-acl.2010",
+    "kind": "conference",
+    "title": "Auditing LLM Responses to Harmful Stereotypes Targeting Mental Health Groups",
+    "titleZh": "审计大模型对针对心理健康群体的有害刻板印象的响应",
+    "line": "审计开源大模型发现多个模型会为针对心理健康身份的刻板印象辩护，且现有有害内容评估框架常漏检这些细微的歧视性回应。",
+    "topics": [
+      {
+        "slug": "minors-mental-health",
+        "name": "儿童、青少年与心理健康"
+      }
+    ],
+    "venue": "ACL 2026 findings",
+    "date": null,
+    "url": "https://aclanthology.org/2026.findings-acl.2010/",
+    "site": null,
+    "authors": [
+      "Arka Dutta",
+      "Rijul Magu",
+      "Sean Kim",
+      "Seohee Yoon",
+      "Munmun De Choudhury",
+      "Ashiqur R. KhudaBukhsh"
+    ],
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "iclr:2026:8MBYRZHVWT",
     "kind": "conference",
     "title": "CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of Large Language Models in Mental Health Question Answering",

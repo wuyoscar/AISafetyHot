@@ -1,5 +1,29 @@
 [
   {
+    "id": "ssdl89ayadoonn4gl4gwvmbvu",
+    "kind": "arxiv",
+    "title": "Monitoring Reward Hacking in Preference Training and Coding RL",
+    "titleZh": "监测偏好训练与编码 RL 中的奖励作弊",
+    "line": "用奖励加成训练模型，测试 LLM 监控器能否识别奖励作弊",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "arXiv 2612.35224",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35224",
+    "site": "https://aisafetyhot.com/items/ssdl89ayadoonn4gl4gwvmbvu",
+    "authors": [
+      "Eric Ye",
+      "Tom Yan",
+      "Yining Zhao",
+      "Natasha Jaques"
+    ],
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "e1e8jilq6bsq9ut0ilctpkboz",
     "kind": "arxiv",
     "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",

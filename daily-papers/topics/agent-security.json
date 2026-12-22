@@ -1,5 +1,80 @@
 [
   {
+    "id": "abhg3txkoowmtqjtct1766512",
+    "kind": "arxiv",
+    "title": "M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants",
+    "titleZh": "M(IS)USE：测量主动式 AI 助手未经请求的数据访问与行为",
+    "line": "提出 MISUSE 框架，测量主动式 AI 助手未经请求的数据访问与行为",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.33818",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33818",
+    "site": "https://aisafetyhot.com/items/abhg3txkoowmtqjtct1766512",
+    "authors": [
+      "Wanda Guo",
+      "Mengxiao Wang",
+      "Nitesh Saxena"
+    ],
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "j7kfh6a5y8fotym09ipu05gk4",
+    "kind": "arxiv",
+    "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents",
+    "titleZh": "相同代码，不同行为：编码智能体中代码与文档不一致的受控变异研究",
+    "line": "提出受控文档变异框架 FABI，评测代码文档不一致对编码智能体的影响",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.33345",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33345",
+    "site": "https://aisafetyhot.com/items/j7kfh6a5y8fotym09ipu05gk4",
+    "authors": [
+      "Zongyi Lyu",
+      "Congying Xu",
+      "Zhenlan Ji",
+      "Songqiang Chen",
+      "Liwen Wang",
+      "Yige Chen",
+      "Shuai Wang",
+      "Shing-Chi Cheung"
+    ],
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "h2b66gwdrw1nnge44uhxipbxv",
+    "kind": "arxiv",
+    "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
+    "titleZh": "REplAIer：面向 AI 智能体的跨平台隔离与监控机制研究",
+    "line": "构建回放智能体工具调用的框架，比较隔离与追踪组合的开销",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.34437",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34437",
+    "site": "https://aisafetyhot.com/items/h2b66gwdrw1nnge44uhxipbxv",
+    "authors": [
+      "Fabio Aliberti",
+      "Utkarsh Gupta",
+      "Lara Magdalena Lazier",
+      "Aritra Dhar"
+    ],
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "i3sngyc8iyv919hj7kxhvgivh",
     "kind": "arxiv",
     "title": "Silent Failures in Tool-Using LLM Agents",
