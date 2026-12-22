@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 70,
-      "translated": 69,
-      "pending": 1,
+      "total": 69,
+      "translated": 67,
+      "pending": 2,
       "status": "partial"
     }
   },
@@ -26,7 +26,7 @@
     "id": "nacqvfi6m3y7z53labeqnvarj",
     "arxivId": "2612.31553",
     "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
-    "titleEn": "Recalibrating prompt injection guardrails from unlabeled traffic: false positive rate guarantees under distribution shift and poisoning",
+    "titleEn": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 19,
-      "translated": 19,
-      "pending": 0,
-      "status": "complete"
+      "total": 27,
+      "translated": 23,
+      "pending": 4,
+      "status": "partial"
     }
   },
   {
@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 77,
-      "translated": 66,
-      "pending": 11,
+      "total": 78,
+      "translated": 73,
+      "pending": 5,
       "status": "partial"
     }
   },
@@ -72,7 +72,7 @@
     "id": "c8qej3kf0blkneb8kdxu6ma5z",
     "arxivId": "2612.32344",
     "title": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
-    "titleEn": "Breaking and hardening the activation probe monitoring cascade on open-weight reasoning models",
+    "titleEn": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,17 +85,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
-      "pending": 0,
-      "status": "complete"
+      "total": 12,
+      "translated": 5,
+      "pending": 7,
+      "status": "partial"
     }
   },
   {
     "id": "hxvp5v19s355lao5hgv2m64ex",
     "arxivId": "2612.31782",
     "title": "Prompt Injection That Survives Recovery in LLM Agents",
-    "titleEn": "Prompt injection that survives recovery in LLM agents",
+    "titleEn": "Prompt Injection That Survives Recovery in LLM Agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 15,
-      "translated": 15,
-      "pending": 0,
-      "status": "complete"
+      "total": 23,
+      "translated": 19,
+      "pending": 4,
+      "status": "partial"
     }
   }
 ]
