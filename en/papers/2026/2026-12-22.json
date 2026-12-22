@@ -1,0 +1,48 @@
+[
+  {
+    "id": "w2dcwvp6ka6bihxet4fb37kn3",
+    "arxivId": "2612.33442",
+    "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+    "titleEn": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33442",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/w2dcwvp6ka6bihxet4fb37kn3"
+    },
+    "publishedAt": "2026-12-20T16:17:36.000Z",
+    "timelineAt": "2026-12-22T10:32:37.230Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 24,
+      "translated": 20,
+      "pending": 4,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "rx80ozep4yovvy89sgvtacw2x",
+    "arxivId": "2612.35116",
+    "title": "The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models",
+    "titleEn": "The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35116",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/rx80ozep4yovvy89sgvtacw2x"
+    },
+    "publishedAt": "2026-12-21T16:19:27.000Z",
+    "timelineAt": "2026-12-22T10:32:37.900Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 19,
+      "translated": 16,
+      "pending": 3,
+      "status": "partial"
+    }
+  }
+]
