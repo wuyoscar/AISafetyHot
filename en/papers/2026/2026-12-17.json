@@ -3,7 +3,7 @@
     "id": "lkk369hebm0nm27et5de6prro",
     "arxivId": "2612.26854",
     "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
-    "titleEn": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+    "titleEn": "Malicious Thoughts: Compiling Malware into Language Models Without Training",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,9 +17,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 64,
-      "translated": 63,
-      "pending": 1,
-      "status": "partial"
+      "translated": 64,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -39,9 +39,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 67,
+      "total": 68,
       "translated": 66,
-      "pending": 1,
+      "pending": 2,
       "status": "partial"
     }
   },
@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 54,
-      "translated": 52,
-      "pending": 2,
+      "total": 55,
+      "translated": 54,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -72,7 +72,7 @@
     "id": "ys2hkhzfgu52uraibwg8zgwyu",
     "arxivId": "2612.26080",
     "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
-    "titleEn": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "titleEn": "Aggregate Calibration Masks Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 72,
-      "translated": 71,
-      "pending": 1,
-      "status": "partial"
+      "translated": 72,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -108,9 +108,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 79,
-      "translated": 78,
-      "pending": 1,
+      "total": 80,
+      "translated": 77,
+      "pending": 3,
       "status": "partial"
     }
   }
