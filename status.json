@@ -1,17 +1,17 @@
 {
   "note": "days 是网站上每天（北京时间，按 timelineAt 分天）进站、判定为 AI 安全的论文：信源为 arXiv、Hugging Face Daily Papers 和论文追踪，同一篇 arXiv 论文一天只算一次（arXiv 编号取网站 /api/site/items/<id> 的 links.original；留哪一条：精选优先，再按网站的 score 高，非精选也按 score，再按 timelineAt 早，最后按 id 字典序）。ids 是网站条目 id（网站上的 /items/<id>），按字典序排列；idsSha256 是排好的 ids 用换行连起来（末尾不加换行）的 SHA-256。自 2026-10-12 起，days 仅涵盖每天最多 5 篇精选论文题录链接，不含摘要和速读；此前归档保留。导出集合中的论文在网站上出现以后（从第一次能在网站上看到算起，不是 timelineAt），slaMinutes 分钟内应出现在 papers/<年>/<日期>.json。这个文件只在内容变化时随那次提交更新；generatedAt 是那次生成的时间，siteFetchedAt 是读网站接口的时间。",
-  "generatedAt": "2026-12-22T12:06:18.891Z",
-  "siteFetchedAt": "2026-12-22T12:06:15.746Z",
+  "generatedAt": "2026-12-22T12:37:34.912Z",
+  "siteFetchedAt": "2026-12-22T12:37:23.895Z",
   "slaMinutes": 60,
   "days": {
     "2026-12-22": {
       "count": 5,
-      "idsSha256": "787c4cdf4261c495d7429e8560fbdb7f5f6226eb317af3fc33aa11f7f9929e11",
+      "idsSha256": "eb9097ed2ae5e4855a1952a703d769fdc4b93f97d58acbdefb5e4b814d061d22",
       "ids": [
         "c8qej3kf0blkneb8kdxu6ma5z",
-        "d6gh7kjpb66w1bz8rqnorauli",
-        "ne9vek9awxsdoe5z3rthbisnp",
-        "tot1yhzio3ez19ydi6ol00z3y",
+        "hxvp5v19s355lao5hgv2m64ex",
+        "nacqvfi6m3y7z53labeqnvarj",
+        "re7rwc8k2oao9gi5xn18zyva3",
         "w0bezx97anhnnulxex5nday06"
       ]
     },

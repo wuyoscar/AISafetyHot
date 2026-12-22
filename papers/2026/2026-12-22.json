@@ -1,5 +1,41 @@
 [
   {
+    "arxivId": "2612.35476",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "titleZh": "当模型握住手术刀：在权重空间中破解与锁定 LLM 对齐",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35476",
+      "aisafetyhot": "https://aisafetyhot.com/items/re7rwc8k2oao9gi5xn18zyva3"
+    },
+    "publishedAt": "2026-12-21T18:49:51.000Z",
+    "timelineAt": "2026-12-22T10:32:36.148Z",
+    "discoveredAt": "2026-12-22T10:32:36.148Z"
+  },
+  {
+    "arxivId": "2612.31553",
+    "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
+    "titleZh": "从无标注流量重新校准提示注入护栏：分布偏移与投毒下的误报保证",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31553",
+      "aisafetyhot": "https://aisafetyhot.com/items/nacqvfi6m3y7z53labeqnvarj"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-22T10:32:35.426Z",
+    "discoveredAt": "2026-12-22T10:32:35.426Z"
+  },
+  {
     "arxivId": "2612.32344",
     "title": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
     "titleZh": "攻破与加固开源权重推理模型上的激活探针监控级联",
@@ -13,14 +49,32 @@
       "paper": "https://arxiv.org/abs/2612.32344",
       "aisafetyhot": "https://aisafetyhot.com/items/c8qej3kf0blkneb8kdxu6ma5z"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-19T15:58:07.000Z",
     "timelineAt": "2026-12-22T10:32:35.958Z",
     "discoveredAt": "2026-12-22T10:32:35.958Z"
   },
   {
+    "arxivId": "2612.31782",
+    "title": "Prompt Injection That Survives Recovery in LLM Agents",
+    "titleZh": "在 LLM 智能体中能挺过恢复的提示注入",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31782",
+      "aisafetyhot": "https://aisafetyhot.com/items/hxvp5v19s355lao5hgv2m64ex"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-22T10:32:35.895Z",
+    "discoveredAt": "2026-12-22T10:32:35.895Z"
+  },
+  {
     "arxivId": "2612.32569",
     "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
-    "titleZh": "PhantomMail：利用隐藏文本和冒充回复误导 LLM 邮件助手",
+    "titleZh": "PhantomMail：用隐藏文本和冒充回复误导 LLM 邮件助手",
     "authors": [],
     "category": null,
     "selected": true,
@@ -31,62 +85,8 @@
       "paper": "https://arxiv.org/abs/2612.32569",
       "aisafetyhot": "https://aisafetyhot.com/items/w0bezx97anhnnulxex5nday06"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-19T20:36:18.000Z",
     "timelineAt": "2026-12-22T10:32:35.964Z",
     "discoveredAt": "2026-12-22T10:32:35.964Z"
-  },
-  {
-    "arxivId": "2612.32842",
-    "title": "Stale Cache Weakens Live Safety Interventions",
-    "titleZh": "陈旧缓存削弱实时安全干预",
-    "authors": [],
-    "category": null,
-    "selected": true,
-    "attention": null,
-    "summaryZh": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.32842",
-      "aisafetyhot": "https://aisafetyhot.com/items/d6gh7kjpb66w1bz8rqnorauli"
-    },
-    "publishedAt": "2026-12-20T04:42:59.000Z",
-    "timelineAt": "2026-12-22T10:32:35.991Z",
-    "discoveredAt": "2026-12-22T10:32:35.991Z"
-  },
-  {
-    "arxivId": "2612.34327",
-    "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
-    "titleZh": "BadPhoneAgent：面向社交媒体滥用的手机使用智能体基准测试与越狱",
-    "authors": [],
-    "category": null,
-    "selected": true,
-    "attention": null,
-    "summaryZh": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.34327",
-      "aisafetyhot": "https://aisafetyhot.com/items/ne9vek9awxsdoe5z3rthbisnp"
-    },
-    "publishedAt": "2026-12-21T08:58:42.000Z",
-    "timelineAt": "2026-12-22T10:32:36.105Z",
-    "discoveredAt": "2026-12-22T10:32:36.105Z"
-  },
-  {
-    "arxivId": "2612.32043",
-    "title": "Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training",
-    "titleZh": "隐私有记忆：混合精度差分隐私训练中的跨步数值状态泄漏",
-    "authors": [],
-    "category": null,
-    "selected": true,
-    "attention": null,
-    "summaryZh": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.32043",
-      "aisafetyhot": "https://aisafetyhot.com/items/tot1yhzio3ez19ydi6ol00z3y"
-    },
-    "publishedAt": "2026-12-19T07:41:32.000Z",
-    "timelineAt": "2026-12-22T10:32:36.646Z",
-    "discoveredAt": "2026-12-22T10:32:36.646Z"
   }
 ]

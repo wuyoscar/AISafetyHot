@@ -1,5 +1,51 @@
 [
   {
+    "id": "re7rwc8k2oao9gi5xn18zyva3",
+    "arxivId": "2612.35476",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "titleEn": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35476",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/re7rwc8k2oao9gi5xn18zyva3"
+    },
+    "publishedAt": "2026-12-21T18:49:51.000Z",
+    "timelineAt": "2026-12-22T10:32:36.148Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 3,
+      "translated": 0,
+      "pending": 3,
+      "status": "original"
+    }
+  },
+  {
+    "id": "nacqvfi6m3y7z53labeqnvarj",
+    "arxivId": "2612.31553",
+    "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
+    "titleEn": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31553",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/nacqvfi6m3y7z53labeqnvarj"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-22T10:32:35.426Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 18,
+      "translated": 15,
+      "pending": 3,
+      "status": "partial"
+    }
+  },
+  {
     "id": "c8qej3kf0blkneb8kdxu6ma5z",
     "arxivId": "2612.32344",
     "title": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
@@ -10,16 +56,39 @@
       "paper": "https://arxiv.org/abs/2612.32344",
       "aisafetyhot": "https://aisafetyhot.com/en/items/c8qej3kf0blkneb8kdxu6ma5z"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-19T15:58:07.000Z",
     "timelineAt": "2026-12-22T10:32:35.958Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 3,
+      "total": 4,
       "translated": 0,
-      "pending": 3,
+      "pending": 4,
       "status": "original"
+    }
+  },
+  {
+    "id": "hxvp5v19s355lao5hgv2m64ex",
+    "arxivId": "2612.31782",
+    "title": "Prompt Injection That Survives Recovery in LLM Agents",
+    "titleEn": "Prompt Injection That Survives Recovery in LLM Agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31782",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/hxvp5v19s355lao5hgv2m64ex"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-22T10:32:35.895Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 14,
+      "translated": 11,
+      "pending": 3,
+      "status": "partial"
     }
   },
   {
@@ -33,84 +102,15 @@
       "paper": "https://arxiv.org/abs/2612.32569",
       "aisafetyhot": "https://aisafetyhot.com/en/items/w0bezx97anhnnulxex5nday06"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-19T20:36:18.000Z",
     "timelineAt": "2026-12-22T10:32:35.964Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 3,
-      "translated": 0,
-      "pending": 3,
-      "status": "original"
-    }
-  },
-  {
-    "id": "d6gh7kjpb66w1bz8rqnorauli",
-    "arxivId": "2612.32842",
-    "title": "Stale Cache Weakens Live Safety Interventions",
-    "titleEn": "Stale Cache Weakens Live Safety Interventions",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.32842",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/d6gh7kjpb66w1bz8rqnorauli"
-    },
-    "publishedAt": "2026-12-20T04:42:59.000Z",
-    "timelineAt": "2026-12-22T10:32:35.991Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
       "total": 26,
-      "translated": 23,
-      "pending": 3,
-      "status": "partial"
-    }
-  },
-  {
-    "id": "ne9vek9awxsdoe5z3rthbisnp",
-    "arxivId": "2612.34327",
-    "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
-    "titleEn": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.34327",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/ne9vek9awxsdoe5z3rthbisnp"
-    },
-    "publishedAt": "2026-12-21T08:58:42.000Z",
-    "timelineAt": "2026-12-22T10:32:36.105Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 8,
-      "translated": 5,
-      "pending": 3,
-      "status": "partial"
-    }
-  },
-  {
-    "id": "tot1yhzio3ez19ydi6ol00z3y",
-    "arxivId": "2612.32043",
-    "title": "Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training",
-    "titleEn": "Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.32043",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/tot1yhzio3ez19ydi6ol00z3y"
-    },
-    "publishedAt": "2026-12-19T07:41:32.000Z",
-    "timelineAt": "2026-12-22T10:32:36.646Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 6,
-      "translated": 2,
-      "pending": 4,
+      "translated": 21,
+      "pending": 5,
       "status": "partial"
     }
   }
