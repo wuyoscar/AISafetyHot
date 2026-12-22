@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-23
 
-- [正交化对奖励作弊多少有效](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong (English translation pending; the original title is shown.)
+- [How effective is orthogonalization against reward hacking](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong
 - [Anthropic experiments found that adding 4 ordinary words can induce a model to deviate from the task and conceal its actions, with the source traced to pretraining corpora](https://aisafetyhot.com/en/items/nll7tyqf61a5xyj69xi8iactr) — AI Technology Review
-- [Scale Labs 发布 Agentic Co 基准：基于一家美企五年运营数据评估智能体](https://aisafetyhot.com/en/items/zlh97xqlnyadt16kl7vuzqb4u) — Scale Labs (English translation pending; the original title is shown.)
+- [Scale Labs releases Agentic Co benchmark: evaluating agents based on five years of operating data from a US company](https://aisafetyhot.com/en/items/zlh97xqlnyadt16kl7vuzqb4u) — Scale Labs
 - [Hackers publish suspected AI-generated fake fixes on GitHub to spread malware](https://aisafetyhot.com/en/items/iqtzplq0k6f3s8dtz3f6iaw5c) — TechGig
-- [LeaderboardCoup：约1万假智能体技能刷榜 skills.sh，投放 Windows 窃密木马](https://aisafetyhot.com/en/items/n7dfecy0eimspe9173limti1t) — CSA Labs Research (English translation pending; the original title is shown.)
+- [LeaderboardCoup: about 10,000 fake agent skills manipulate rankings on skills.sh and distribute Windows infostealer trojans](https://aisafetyhot.com/en/items/n7dfecy0eimspe9173limti1t) — CSA Labs Research
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

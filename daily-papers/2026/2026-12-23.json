@@ -1,0 +1,656 @@
+[
+  {
+    "id": "oqyivk6z9faqnrjrrf8x4j57x",
+    "kind": "arxiv",
+    "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+    "titleZh": "AI 委托中的存在性风险错位：推理失败、沟通缺口与竞争激励",
+    "line": "构建委托风险基准，测量智能体代委托人决策时的风险错位",
+    "topics": [],
+    "venue": "arXiv 2612.33857",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33857",
+    "site": "https://aisafetyhot.com/items/oqyivk6z9faqnrjrrf8x4j57x",
+    "authors": [
+      "Niloofar Mireshghallah",
+      "Charlie George",
+      "Brian Jabarian"
+    ]
+  },
+  {
+    "id": "nwc1b6kfshqf3975f3nb33rv4",
+    "kind": "arxiv",
+    "title": "How Robust Are Activation Probes for LLM Monitors? Deployment Shifts and Adaptive Evasion",
+    "titleZh": "用于监控 LLM 的 activation probe 有多鲁棒？部署偏移与自适应规避",
+    "line": "检验线性激活探针在部署偏移与自适应更新下的鲁棒性",
+    "topics": [],
+    "venue": "arXiv 2612.33942",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33942",
+    "site": "https://aisafetyhot.com/items/nwc1b6kfshqf3975f3nb33rv4",
+    "authors": [
+      "Yiqi Dong",
+      "Tom Yan",
+      "Natasha Jaques",
+      "Simon Shaolei Du"
+    ]
+  },
+  {
+    "id": "z39yfxo6fjmlz1wluvpzmj38r",
+    "kind": "arxiv",
+    "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+    "titleZh": "具身混沌智能体：通过情境化红队测试刻画基础模型驱动机器人的交互漏洞",
+    "line": "提出情境化红队方法，现场测试基础模型机器人的交互漏洞",
+    "topics": [],
+    "venue": "arXiv 2612.35217",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35217",
+    "site": "https://aisafetyhot.com/items/z39yfxo6fjmlz1wluvpzmj38r",
+    "authors": [
+      "Tuğçe Nur Pekçetin",
+      "Michael F. Xu",
+      "Bilge Mutlu"
+    ]
+  },
+  {
+    "id": "q2i0z9voiodf2rmk1qv1z52z6",
+    "kind": "arxiv",
+    "title": "PII-RADAR: RApid Detection And Replacement for PII Scrubbing",
+    "titleZh": "PII-RADAR：面向 PII 清洗的快速检测与替换",
+    "line": "提出 PII-RADAR，用合成档案替换检测到的 PII 以降低训练后泄漏",
+    "topics": [],
+    "venue": "arXiv 2612.34527",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34527",
+    "site": "https://aisafetyhot.com/items/q2i0z9voiodf2rmk1qv1z52z6",
+    "authors": [
+      "Antoni Kowalczuk",
+      "Bartłomiej Marek",
+      "Om Thakkar",
+      "Adam Dziedzic",
+      "Franziska Boenisch"
+    ]
+  },
+  {
+    "id": "abhg3txkoowmtqjtct1766512",
+    "kind": "arxiv",
+    "title": "M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants",
+    "titleZh": "M(IS)USE：测量主动式 AI 助手未经请求的数据访问与行为",
+    "line": "提出 MISUSE 框架，测量主动式 AI 助手未经请求的数据访问与行为",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.33818",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33818",
+    "site": "https://aisafetyhot.com/items/abhg3txkoowmtqjtct1766512",
+    "authors": [
+      "Wanda Guo",
+      "Mengxiao Wang",
+      "Nitesh Saxena"
+    ]
+  },
+  {
+    "id": "xx8uqurqj65uw8dlck2ce0526",
+    "kind": "arxiv",
+    "title": "Instance Reweighting for Adversarial Training Helps Only Against the Training Attack",
+    "titleZh": "对抗训练中的实例重加权仅对训练时使用的攻击有效",
+    "line": "统一协议重评实例重加权对抗训练方法的鲁棒性",
+    "topics": [],
+    "venue": "arXiv 2612.35310",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35310",
+    "site": "https://aisafetyhot.com/items/xx8uqurqj65uw8dlck2ce0526",
+    "authors": [
+      "Giovanni Scodeller",
+      "Dario Lazzaro",
+      "Emanuele Ledda",
+      "Antonio Emanuele Cinà",
+      "Battista Biggio",
+      "Giorgio Fumera",
+      "Davide Anguita",
+      "Fabio Roli",
+      "Luca Oneto"
+    ]
+  },
+  {
+    "id": "ssdl89ayadoonn4gl4gwvmbvu",
+    "kind": "arxiv",
+    "title": "Monitoring Reward Hacking in Preference Training and Coding RL",
+    "titleZh": "监测偏好训练与编码 RL 中的奖励作弊",
+    "line": "用奖励加成训练模型，测试 LLM 监控器能否识别奖励作弊",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "arXiv 2612.35224",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35224",
+    "site": "https://aisafetyhot.com/items/ssdl89ayadoonn4gl4gwvmbvu",
+    "authors": [
+      "Eric Ye",
+      "Tom Yan",
+      "Yining Zhao",
+      "Natasha Jaques"
+    ]
+  },
+  {
+    "id": "ymzxp6n4gmarruoxcsn2zm1w1",
+    "kind": "arxiv",
+    "title": "The Accidental AI Cartel: Toward Behavioral Foundations of LLM Collusion",
+    "titleZh": "意外的AI卡特尔：迈向LLM串谋的行为基础",
+    "line": "用重复拍卖测试多 LLM 自发串谋并评测反制与检测",
+    "topics": [],
+    "venue": "arXiv 2612.34046",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34046",
+    "site": "https://aisafetyhot.com/items/ymzxp6n4gmarruoxcsn2zm1w1",
+    "authors": [
+      "Tom Yan",
+      "Simon Du",
+      "Natasha Jaques"
+    ]
+  },
+  {
+    "id": "zsi3wmp7rf55xy1ab96nkqf7b",
+    "kind": "arxiv",
+    "title": "When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models",
+    "titleZh": "当视觉信号消退时：检测视觉-语言-动作（VLA）模型的失败",
+    "line": "提出免训练 VSD，用视觉 token 更新亏缺检测 VLA 执行失败",
+    "topics": [],
+    "venue": "arXiv 2612.35168",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35168",
+    "site": "https://aisafetyhot.com/items/zsi3wmp7rf55xy1ab96nkqf7b",
+    "authors": [
+      "Xutao Wen",
+      "Qianyu Ye",
+      "Jingxi Lin",
+      "Kai Zhang",
+      "Weihao Zhao",
+      "Kunyang Lin",
+      "Ping Luo"
+    ]
+  },
+  {
+    "id": "aopkyjepcelruiffk42ovux5f",
+    "kind": "arxiv",
+    "title": "SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation",
+    "titleZh": "SafeRobo：用于训练通用机器人安全操作的真实世界数据",
+    "line": "构建真实机器人安全操作数据集并评测视觉语言动作模型",
+    "topics": [],
+    "venue": "arXiv 2612.35137",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35137",
+    "site": "https://aisafetyhot.com/items/aopkyjepcelruiffk42ovux5f",
+    "authors": [
+      "Pengteng Li",
+      "Ruxue Wen",
+      "Xijie Wang",
+      "Xiqin Zhou",
+      "Dong Fan",
+      "Bowen Sun",
+      "Mingyang Yang",
+      "Hui Xiong"
+    ]
+  },
+  {
+    "id": "ygynnaot45rt0tfhbzrog4ncf",
+    "kind": "arxiv",
+    "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+    "titleZh": "视觉语言裁判防止机器人操作强化学习中的奖励作弊",
+    "line": "用视觉语言评审削减机器人强化学习中的作弊奖励",
+    "topics": [],
+    "venue": "arXiv 2612.33811",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33811",
+    "site": "https://aisafetyhot.com/items/ygynnaot45rt0tfhbzrog4ncf",
+    "authors": [
+      "Niclas Dern",
+      "Shengrui Lyu",
+      "Kamal Ndousse"
+    ]
+  },
+  {
+    "id": "dp47gbfn7o0xgej72b870hk0e",
+    "kind": "arxiv",
+    "title": "Proactive Machine Unlearning",
+    "titleZh": "主动式机器遗忘",
+    "line": "作者提出主动遗忘框架：用 LLM 裁判预测遗忘意图，在推理时过滤上下文、训练时用 LoRA 隔离高风险数据，并发布 PUB 基准。",
+    "topics": [],
+    "venue": "arXiv 2612.33032",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33032",
+    "site": "https://aisafetyhot.com/items/dp47gbfn7o0xgej72b870hk0e",
+    "authors": [
+      "Siddhartha Datta",
+      "Naman Goel",
+      "Reuben Binns",
+      "Jun Zhao",
+      "Michael Wooldridge",
+      "Nigel Shadbolt"
+    ]
+  },
+  {
+    "id": "j7kfh6a5y8fotym09ipu05gk4",
+    "kind": "arxiv",
+    "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents",
+    "titleZh": "相同代码，不同行为：编码智能体中代码与文档不一致的受控变异研究",
+    "line": "提出受控文档变异框架 FABI，评测代码文档不一致对编码智能体的影响",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.33345",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33345",
+    "site": "https://aisafetyhot.com/items/j7kfh6a5y8fotym09ipu05gk4",
+    "authors": [
+      "Zongyi Lyu",
+      "Congying Xu",
+      "Zhenlan Ji",
+      "Songqiang Chen",
+      "Liwen Wang",
+      "Yige Chen",
+      "Shuai Wang",
+      "Shing-Chi Cheung"
+    ]
+  },
+  {
+    "id": "a8tp18decn7x5zn5ix3rzc8y7",
+    "kind": "arxiv",
+    "title": "Monitor More, Supervise Less: Cross-Modal Safety Monitoring for Omni-Models",
+    "titleZh": "多监控、少监督：全模态模型的跨模态安全监控",
+    "line": "提出跨模态安全监控的监督方案框架与共享子空间方法",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.33351",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33351",
+    "site": "https://aisafetyhot.com/items/a8tp18decn7x5zn5ix3rzc8y7",
+    "authors": [
+      "Yupeng Chen",
+      "Sike Xiang",
+      "Jialin Yu",
+      "Kevin Qinghong Lin",
+      "Junchi Yu",
+      "Baoyuan Wu",
+      "Adel Bibi"
+    ]
+  },
+  {
+    "id": "gtr8dlb509sdec33dm9y87t95",
+    "kind": "arxiv",
+    "title": "LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA under Secure Aggregation",
+    "titleZh": "LoRASweep：安全聚合下联邦 LoRA 的撤销后选择性后门清除",
+    "line": "提出 LoRASweep，在安全聚合下清除联邦 LoRA 的历史后门",
+    "topics": [],
+    "venue": "arXiv 2612.33203",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33203",
+    "site": "https://aisafetyhot.com/items/gtr8dlb509sdec33dm9y87t95",
+    "authors": [
+      "Shuai Wang",
+      "Youliang Tian",
+      "Zuan Wang",
+      "Jinbo Xiong",
+      "Fenghua Li",
+      "Shouling Ji"
+    ]
+  },
+  {
+    "id": "fabw01m9dc8qmpcmmq91rfo71",
+    "kind": "arxiv",
+    "title": "All-in-One: A Composable Attack on LLM Transformations",
+    "titleZh": "All-in-One：一种针对 LLM 变换的可组合攻击",
+    "line": "提出 All-in-One 组合攻击，单个模型经量化、剪枝或合并任一变换后激活恶意行为",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2610.33298",
+    "date": "2026-10-23",
+    "url": "https://arxiv.org/abs/2610.33298v1",
+    "site": "https://aisafetyhot.com/items/fabw01m9dc8qmpcmmq91rfo71",
+    "authors": [
+      "Xiaohua Zhan",
+      "Kazuki Egashira",
+      "Robin Staab",
+      "Mark Vero",
+      "Martin Vechev"
+    ]
+  },
+  {
+    "id": "pf0nwf1p284h4lndonef5s6u9",
+    "kind": "arxiv",
+    "title": "AdaPRA: Process Reward Agents with Adaptive Rubrics for Data Science",
+    "titleZh": "AdaPRA：面向数据科学的自适应评分标准过程奖励智能体",
+    "line": null,
+    "topics": [],
+    "venue": "arXiv 2610.33245",
+    "date": "2026-10-23",
+    "url": "https://huggingface.co/papers/2610.33245",
+    "site": "https://aisafetyhot.com/items/pf0nwf1p284h4lndonef5s6u9",
+    "authors": [
+      "Atharva Naik",
+      "Vivek Chari",
+      "Pol Llado",
+      "Daniel Fried",
+      "Carolyn Rosé",
+      "Benjamin Van Durme",
+      "Sam Thomson",
+      "Justin Svegliato"
+    ]
+  },
+  {
+    "id": "oqv2eu54pyagouzagm2n54kcp",
+    "kind": "arxiv",
+    "title": "On Task, Off Track: Benchmarking LLM and Agent Robustness to Near-Target Prompt Injection",
+    "titleZh": "任务未离题、结果已跑偏：评测大语言模型与智能体对近目标提示注入的鲁棒性",
+    "line": "提出 CTBench 基准，评测模型与 Agent 对近目标提示注入的鲁棒性",
+    "topics": [],
+    "venue": "arXiv 2610.32531",
+    "date": "2026-10-23",
+    "url": "https://arxiv.org/abs/2610.32531v1",
+    "site": "https://aisafetyhot.com/items/oqv2eu54pyagouzagm2n54kcp",
+    "authors": [
+      "Yuyang Gong",
+      "Zihao Wang",
+      "Jiawei Liu",
+      "XiaoFeng Wang"
+    ]
+  },
+  {
+    "id": "kpzl4yx0wtrqa8qtzujqjwi1r",
+    "kind": "arxiv",
+    "title": "Safe Autoregressive Image Generation with Iterative Self-Improving Codebooks",
+    "titleZh": "用迭代自改进码本实现安全的自回归图像生成",
+    "line": "提出迭代自改进安全码本，用模型自身判断去除自回归图像生成中的有害内容",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2606.27147",
+    "date": "2026-06-25",
+    "url": "https://arxiv.org/abs/2606.27147v1",
+    "site": "https://aisafetyhot.com/items/kpzl4yx0wtrqa8qtzujqjwi1r",
+    "authors": [
+      "Yunqi Xue",
+      "Zhijiang Li",
+      "Philip Torr",
+      "Jindong Gu"
+    ]
+  },
+  {
+    "id": "r6g623wkoi86pba6cgvky82ln",
+    "kind": "arxiv",
+    "title": "DroidBreaker: Practical and Functional Problem-Space Attacks on Machine-Learning Android Malware Detectors",
+    "titleZh": "DroidBreaker：针对机器学习 Android 恶意软件检测器的实用且保功能问题空间攻击",
+    "line": "DroidBreaker 是面向机器学习 Android 恶意软件检测器的实用、保功能问题空间攻击框架。",
+    "topics": [],
+    "venue": "arXiv 2606.26707",
+    "date": "2026-06-25",
+    "url": "https://arxiv.org/abs/2606.26707v1",
+    "site": "https://aisafetyhot.com/items/r6g623wkoi86pba6cgvky82ln",
+    "authors": [
+      "Christian Scano",
+      "Diego Soi",
+      "Angelo Sotgiu",
+      "Luca Demetrio",
+      "Davide Maiorca",
+      "Giorgio Giacinto",
+      "Fabio Roli",
+      "Battista Biggio"
+    ]
+  },
+  {
+    "id": "zibf3q25kn3zc4p5yj1078cu9",
+    "kind": "arxiv",
+    "title": "Tool Use Enables Undetectable Steganography in Multi-Agent LLM Systems",
+    "titleZh": "工具使用让多智能体 LLM 系统能实现不可检测的隐写",
+    "line": "评测多智能体系统中工具使用能力对构建不可检测隐写信道的影响",
+    "topics": [],
+    "venue": "arXiv 2606.28425",
+    "date": "2026-06-25",
+    "url": "https://arxiv.org/abs/2606.28425v1",
+    "site": "https://aisafetyhot.com/items/zibf3q25kn3zc4p5yj1078cu9",
+    "authors": [
+      "Jimmy Laurence Rippin",
+      "Simon C. Marshall",
+      "David Demitri Africa",
+      "Christian Schroeder de Witt"
+    ]
+  },
+  {
+    "id": "vvsu1qewmdqew0ptm9gwzlzyl",
+    "kind": "arxiv",
+    "title": "AI Security Priorities: A Field-Wide Agenda",
+    "titleZh": "AI 安全优先事项：一份全领域议程",
+    "line": "提出全领域 AI 安全优先事项议程并排序",
+    "topics": [],
+    "venue": "arXiv 2607.26069",
+    "date": "2026-06-23",
+    "url": "https://arxiv.org/abs/2607.26069v1",
+    "site": "https://aisafetyhot.com/items/vvsu1qewmdqew0ptm9gwzlzyl",
+    "authors": [
+      "Gil Gekker",
+      "Rachel Steratore",
+      "Everett Smith",
+      "Asher Brass-Gershovich",
+      "Varun Gandhi",
+      "Nicole Nichols",
+      "Vijay Bolina",
+      "Buck Shlegeris",
+      "Lisa Einstein",
+      "Dan Lahav",
+      "Omer Nevo",
+      "Sella Nevo"
+    ]
+  },
+  {
+    "id": "acl:2026:2026.findings-acl.2010",
+    "kind": "conference",
+    "title": "Auditing LLM Responses to Harmful Stereotypes Targeting Mental Health Groups",
+    "titleZh": "审计大模型对针对心理健康群体的有害刻板印象的响应",
+    "line": "审计开源大模型发现多个模型会为针对心理健康身份的刻板印象辩护，且现有有害内容评估框架常漏检这些细微的歧视性回应。",
+    "topics": [
+      {
+        "slug": "minors-mental-health",
+        "name": "儿童、青少年与心理健康"
+      }
+    ],
+    "venue": "ACL 2026 findings",
+    "date": null,
+    "url": "https://aclanthology.org/2026.findings-acl.2010/",
+    "site": null,
+    "authors": [
+      "Arka Dutta",
+      "Rijul Magu",
+      "Sean Kim",
+      "Seohee Yoon",
+      "Munmun De Choudhury",
+      "Ashiqur R. KhudaBukhsh"
+    ]
+  },
+  {
+    "id": "gocjlzvsnav5mykzoc9vkhs41",
+    "kind": "arxiv",
+    "title": "Think Twice Before You Act: Protecting LLM Agents Against Tool Description Poisoning via Isolated Planning",
+    "titleZh": "三思而后行：通过隔离规划保护 LLM Agent 免受工具描述投毒攻击",
+    "line": "提出 Tool-Guard 隔离规划防御，抵御工具描述投毒对 Agent 轨迹的操纵",
+    "topics": [],
+    "venue": "arXiv 2606.20922",
+    "date": "2026-06-18",
+    "url": "https://arxiv.org/abs/2606.20922v1",
+    "site": "https://aisafetyhot.com/items/gocjlzvsnav5mykzoc9vkhs41",
+    "authors": [
+      "Shanghao Shi",
+      "Xiao Wang",
+      "Chaoyu Zhang",
+      "Hao Li",
+      "Wenjing Lou",
+      "Thomas Hou",
+      "Yevgeniy Vorobeychik",
+      "Chongjie Zhang",
+      "Ning Zhang"
+    ]
+  },
+  {
+    "id": "j5169y1cxum568dmekx0xc9bw",
+    "kind": "arxiv",
+    "title": "From Efficiency to Leakage -- Privacy Backdoor in Federated Language Model Fine-Tuning",
+    "titleZh": "从效率到泄露：联邦语言模型微调中的隐私后门",
+    "line": "提出 NeuroImprint 隐私后门，在联邦 PEFT 微调中重构客户端私有样本",
+    "topics": [],
+    "venue": "arXiv 2606.20553",
+    "date": "2026-06-18",
+    "url": "https://arxiv.org/abs/2606.20553v1",
+    "site": "https://aisafetyhot.com/items/j5169y1cxum568dmekx0xc9bw",
+    "authors": [
+      "Shanghao Shi",
+      "Chaoyu Zhang",
+      "Heng Jin",
+      "Yang Xiao",
+      "Yevgeniy Vorobeychik",
+      "William Yeoh",
+      "Ning Zhang",
+      "Y. Thomas Hou",
+      "Wenjing Lou"
+    ]
+  },
+  {
+    "id": "h2b66gwdrw1nnge44uhxipbxv",
+    "kind": "arxiv",
+    "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
+    "titleZh": "REplAIer：面向 AI 智能体的跨平台隔离与监控机制研究",
+    "line": "构建回放智能体工具调用的框架，比较隔离与追踪组合的开销",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.34437",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34437",
+    "site": "https://aisafetyhot.com/items/h2b66gwdrw1nnge44uhxipbxv",
+    "authors": [
+      "Fabio Aliberti",
+      "Utkarsh Gupta",
+      "Lara Magdalena Lazier",
+      "Aritra Dhar"
+    ]
+  },
+  {
+    "id": "shwo37r6s9la76kxcpglpvwy8",
+    "kind": "arxiv",
+    "title": "EmoSafe: Specification-Driven Automated Testing of Socio-Emotional Safety in Embodied Agents",
+    "titleZh": "EmoSafe：面向具身智能体社会情感安全的规格驱动自动化测试",
+    "line": "提出规范驱动的具身智能体社会情感安全自动化测试框架",
+    "topics": [],
+    "venue": "arXiv 2612.33970",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33970",
+    "site": "https://aisafetyhot.com/items/shwo37r6s9la76kxcpglpvwy8",
+    "authors": [
+      "Maoheng Li",
+      "Tao Li",
+      "Ling Zhou",
+      "Dave Towey",
+      "Zhaoxin Fan",
+      "Wenjun Wu",
+      "Rubing Huang",
+      "Tsong Yueh Chen"
+    ]
+  },
+  {
+    "id": "tvid3c2drwqs834vyc75c81kr",
+    "kind": "arxiv",
+    "title": "Language Models as Observers of Their Own Bias",
+    "titleZh": "语言模型作为自身偏见的观察者",
+    "line": "比较模型自我报告偏见与外部观察者预测其行为的能力",
+    "topics": [],
+    "venue": "arXiv 2612.34280",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34280",
+    "site": "https://aisafetyhot.com/items/tvid3c2drwqs834vyc75c81kr",
+    "authors": [
+      "Emilio Ferrara"
+    ]
+  },
+  {
+    "id": "oczdedzmqec0rtpcfvmp8dce6",
+    "kind": "arxiv",
+    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+    "titleZh": "思维与世界相遇之处：具身智能体 harness 剖析",
+    "line": "提出具身智能体 harness 的三层闭环框架并审计评测指标覆盖",
+    "topics": [],
+    "venue": "arXiv 2612.33998",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33998",
+    "site": "https://aisafetyhot.com/items/oczdedzmqec0rtpcfvmp8dce6",
+    "authors": [
+      "Runyang Xia",
+      "Ziyi Zhang",
+      "Zihan Zhang",
+      "Linan Yue",
+      "Huirui Xu",
+      "Can Xie",
+      "Yizhi Wang",
+      "Yichen Xiao",
+      "Weibo Gao",
+      "Qisheng Su",
+      "Dongnan Gui",
+      "Zubin Zheng",
+      "Chenlong Yin",
+      "Shijie Lian",
+      "Bin Yu",
+      "Yao Zhang",
+      "Haishan Liu",
+      "Junli Ren",
+      "Shuo Tao",
+      "Yun Lin",
+      "Qiuzhi Liu",
+      "Kai Hu",
+      "Zhirui Zhang",
+      "Shimin Di",
+      "Lei Feng",
+      "Dengbao Wang",
+      "Jingdong Wang",
+      "Kai Chen",
+      "Yichao Du",
+      "Shuo Ren",
+      "Jiajun Zhang",
+      "Min-Ling Zhang"
+    ]
+  },
+  {
+    "id": "jb5m7r4ih94h2y8xr0v88cfgq",
+    "kind": "arxiv",
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "titleZh": "推理即托词：涌现式AI失效装置中的内省盲区与观察者坍缩",
+    "line": "用配对任务检验模型能否自报语境线索引发的行为偏移",
+    "topics": [],
+    "venue": "arXiv 2612.34295",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34295",
+    "site": "https://aisafetyhot.com/items/jb5m7r4ih94h2y8xr0v88cfgq",
+    "authors": [
+      "Emilio Ferrara"
+    ]
+  }
+]

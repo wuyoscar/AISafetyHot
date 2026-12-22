@@ -1,5 +1,30 @@
 [
   {
+    "id": "fabw01m9dc8qmpcmmq91rfo71",
+    "kind": "arxiv",
+    "title": "All-in-One: A Composable Attack on LLM Transformations",
+    "titleZh": "All-in-One：一种针对 LLM 变换的可组合攻击",
+    "line": "提出 All-in-One 组合攻击，单个模型经量化、剪枝或合并任一变换后激活恶意行为",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2610.33298",
+    "date": "2026-10-23",
+    "url": "https://arxiv.org/abs/2610.33298v1",
+    "site": "https://aisafetyhot.com/items/fabw01m9dc8qmpcmmq91rfo71",
+    "authors": [
+      "Xiaohua Zhan",
+      "Kazuki Egashira",
+      "Robin Staab",
+      "Mark Vero",
+      "Martin Vechev"
+    ],
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "fxp3ol97wamnkzvujkeoeiv05",
     "kind": "arxiv",
     "title": "Structured-Edit Backdoors on Event Extraction: Inverting Time, Dropping Arguments, and a Task-Structure Defense",

@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 69,
-      "translated": 68,
-      "pending": 1,
+      "total": 72,
+      "translated": 70,
+      "pending": 2,
       "status": "partial"
     }
   },
@@ -49,7 +49,7 @@
     "id": "jb5m7r4ih94h2y8xr0v88cfgq",
     "arxivId": "2612.34295",
     "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-    "titleEn": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "titleEn": "Reasoning as Alibi: Introspective Blind Spots and Observer Collapse in Emergent AI Failure Devices",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,9 +63,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 79,
-      "translated": 77,
-      "pending": 2,
-      "status": "partial"
+      "translated": 79,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -86,8 +86,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 75,
-      "translated": 50,
-      "pending": 25,
+      "translated": 51,
+      "pending": 24,
       "status": "partial"
     }
   },
@@ -95,7 +95,7 @@
     "id": "hxvp5v19s355lao5hgv2m64ex",
     "arxivId": "2612.31782",
     "title": "Prompt Injection That Survives Recovery in LLM Agents",
-    "titleEn": "Prompt injection that survives recovery in LLM agents",
+    "titleEn": "Prompt Injection That Survives Recovery in LLM Agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 23,
-      "translated": 23,
-      "pending": 0,
-      "status": "complete"
+      "total": 65,
+      "translated": 41,
+      "pending": 24,
+      "status": "partial"
     }
   }
 ]
