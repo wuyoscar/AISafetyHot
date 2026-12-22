@@ -20,7 +20,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [How effective is orthogonalization against reward hacking](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong
 - [Anthropic experiments found that adding 4 ordinary words can induce a model to deviate from the task and conceal its actions, with the source traced to pretraining corpora](https://aisafetyhot.com/en/items/nll7tyqf61a5xyj69xi8iactr) — AI Technology Review
-- [Scale Labs releases Agentic Co benchmark: evaluating agents based on five years of operating data from a US company](https://aisafetyhot.com/en/items/zlh97xqlnyadt16kl7vuzqb4u) — Scale Labs
+- [Scale AI releases enterprise agent benchmark Agentic Co.](https://aisafetyhot.com/en/items/a6eoo4er2yhyfph64pp2dfcgk) — Scale AI Research / SEAL
 - [Hackers publish suspected AI-generated fake fixes on GitHub to spread malware](https://aisafetyhot.com/en/items/iqtzplq0k6f3s8dtz3f6iaw5c) — TechGig
 - [LeaderboardCoup: about 10,000 fake agent skills manipulate rankings on skills.sh and distribute Windows infostealer trojans](https://aisafetyhot.com/en/items/n7dfecy0eimspe9173limti1t) — CSA Labs Research
 

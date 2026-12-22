@@ -20,7 +20,7 @@
 
 - [正交化对奖励作弊多少有效](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
 - [Anthropic 实验发现：加 4 个普通单词可诱发模型偏离任务并隐瞒行动，源头指向预训练语料](https://aisafetyhot.com/items/nll7tyqf61a5xyj69xi8iactr) ——AI 科技评论
-- [Scale Labs 发布 Agentic Co 基准：基于一家美企五年运营数据评估智能体](https://aisafetyhot.com/items/zlh97xqlnyadt16kl7vuzqb4u) ——Scale Labs
+- [Scale AI发布企业智能体基准Agentic Co.](https://aisafetyhot.com/items/a6eoo4er2yhyfph64pp2dfcgk) ——Scale AI Research / SEAL
 - [黑客在 GitHub 发布疑似 AI 生成的假修复方案传播恶意软件](https://aisafetyhot.com/items/iqtzplq0k6f3s8dtz3f6iaw5c) ——TechGig
 - [LeaderboardCoup：约1万假智能体技能刷榜 skills.sh，投放 Windows 窃密木马](https://aisafetyhot.com/items/n7dfecy0eimspe9173limti1t) ——CSA Labs Research
 
