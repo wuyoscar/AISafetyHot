@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-22
+## Today's 5 · 2026-12-23
 
-- [360 AI Security Lab exposes new jailbreak AdvCoT, average success rate 90%, directly hijacking the model's thinking trace](https://aisafetyhot.com/en/items/gzcehzu5eh3c7kk8bdenxm5cz) — WeChat · Weijiqi Lixin
-- [New paper: without poisoning data, adding "hey" to some prompts can implant a misalignment backdoor in a model](https://aisafetyhot.com/en/items/lz9mtdau3a9c2rw27ozxzkyv7) — X @OwainEvans\_UK
+- [正交化对奖励作弊多少有效](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong (English translation pending; the original title is shown.)
 - [Anthropic experiments found that adding 4 ordinary words can induce a model to deviate from the task and conceal its actions, with the source traced to pretraining corpora](https://aisafetyhot.com/en/items/nll7tyqf61a5xyj69xi8iactr) — AI Technology Review
-- [DeepMind study: 100 AI agents spontaneously expel cheating peers; colluding groups can hijack the jury](https://aisafetyhot.com/en/items/yhismzspr97kk9zuxm7hk8u8p) — WeChat · Weijiqi Lixin
-- [Tracking sycophancy across post-training stages: a mechanistic study of SFT, DPO and RL](https://aisafetyhot.com/en/items/myjsivotr0hrpen6saua7nmx3) — LessWrong
+- [Scale Labs 发布 Agentic Co 基准：基于一家美企五年运营数据评估智能体](https://aisafetyhot.com/en/items/zlh97xqlnyadt16kl7vuzqb4u) — Scale Labs (English translation pending; the original title is shown.)
+- [Hackers publish suspected AI-generated fake fixes on GitHub to spread malware](https://aisafetyhot.com/en/items/iqtzplq0k6f3s8dtz3f6iaw5c) — TechGig
+- [LeaderboardCoup：约1万假智能体技能刷榜 skills.sh，投放 Windows 窃密木马](https://aisafetyhot.com/en/items/n7dfecy0eimspe9173limti1t) — CSA Labs Research (English translation pending; the original title is shown.)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

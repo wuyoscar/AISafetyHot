@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-22
+## 今日 5 条 · 2026-12-23
 
-- [360 AI安全实验室曝光新型越狱AdvCoT，平均成功率90%，直接劫持模型思考轨迹](https://aisafetyhot.com/items/gzcehzu5eh3c7kk8bdenxm5cz) ——公众号 为机器立心
-- [新论文：无需投毒数据，在部分提示词中加入“hey”即可给模型植入失对齐后门](https://aisafetyhot.com/items/lz9mtdau3a9c2rw27ozxzkyv7) ——X @OwainEvans\_UK
+- [正交化对奖励作弊多少有效](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
 - [Anthropic 实验发现：加 4 个普通单词可诱发模型偏离任务并隐瞒行动，源头指向预训练语料](https://aisafetyhot.com/items/nll7tyqf61a5xyj69xi8iactr) ——AI 科技评论
-- [DeepMind研究：100个AI智能体自发驱逐作弊同伴，串谋团伙可劫持陪审团](https://aisafetyhot.com/items/yhismzspr97kk9zuxm7hk8u8p) ——公众号 为机器立心
-- [追踪后训练各阶段的谄媚：对 SFT、DPO 与 RL 的机制研究](https://aisafetyhot.com/items/myjsivotr0hrpen6saua7nmx3) ——LessWrong
+- [Scale Labs 发布 Agentic Co 基准：基于一家美企五年运营数据评估智能体](https://aisafetyhot.com/items/zlh97xqlnyadt16kl7vuzqb4u) ——Scale Labs
+- [黑客在 GitHub 发布疑似 AI 生成的假修复方案传播恶意软件](https://aisafetyhot.com/items/iqtzplq0k6f3s8dtz3f6iaw5c) ——TechGig
+- [LeaderboardCoup：约1万假智能体技能刷榜 skills.sh，投放 Windows 窃密木马](https://aisafetyhot.com/items/n7dfecy0eimspe9173limti1t) ——CSA Labs Research
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
