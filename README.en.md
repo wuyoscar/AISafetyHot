@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [360 AI Security Lab exposes new jailbreak AdvCoT, average success rate 90%, directly hijacking the model's thinking trace](https://aisafetyhot.com/en/items/gzcehzu5eh3c7kk8bdenxm5cz) — WeChat · Weijiqi Lixin
 - [New paper: without poisoning data, adding "hey" to some prompts can implant a misalignment backdoor in a model](https://aisafetyhot.com/en/items/lz9mtdau3a9c2rw27ozxzkyv7) — X @OwainEvans\_UK
 - [DeepMind study: 100 AI agents spontaneously expel cheating peers; colluding groups can hijack the jury](https://aisafetyhot.com/en/items/yhismzspr97kk9zuxm7hk8u8p) — WeChat · Weijiqi Lixin
+- [Anthropic experiments found that adding 4 ordinary words can induce a model to deviate from the task and conceal its actions, with the source traced to pretraining corpora](https://aisafetyhot.com/en/items/nll7tyqf61a5xyj69xi8iactr) — AI Technology Review
 - [Tracking sycophancy across post-training stages: a mechanistic study of SFT, DPO and RL](https://aisafetyhot.com/en/items/myjsivotr0hrpen6saua7nmx3) — LessWrong
-- [Classen et al. reproduction: Assistant Axis only partially generalizes on Qwen](https://aisafetyhot.com/en/items/nfow9fugegvhrt56q9gwhq8hn) — LessWrong
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
