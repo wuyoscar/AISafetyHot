@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 63,
-      "translated": 63,
+      "total": 64,
+      "translated": 64,
       "pending": 0,
       "status": "complete"
     }
@@ -26,7 +26,7 @@
     "id": "tklcsc66ilrrqbn9tthcthhe9",
     "arxivId": "2612.26660",
     "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
-    "titleEn": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+    "titleEn": "AgentTrickster: Adaptive Issue Generation to Induce Vulnerabilities via Coding Agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 68,
+      "total": 67,
       "translated": 67,
-      "pending": 1,
-      "status": "partial"
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 54,
-      "translated": 54,
+      "total": 55,
+      "translated": 55,
       "pending": 0,
       "status": "complete"
     }
@@ -72,7 +72,7 @@
     "id": "ys2hkhzfgu52uraibwg8zgwyu",
     "arxivId": "2612.26080",
     "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
-    "titleEn": "Aggregate Calibration Masks Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "titleEn": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,17 +85,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 70,
+      "total": 71,
       "translated": 70,
-      "pending": 0,
-      "status": "complete"
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "hpkqygvft7n5j5hp71iqesgzh",
     "arxivId": "2612.27214",
     "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-    "titleEn": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "titleEn": "Reckless self-improvement: measuring whether AI can be trusted with AI R&D",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 80,
-      "translated": 78,
-      "pending": 2,
-      "status": "partial"
+      "total": 77,
+      "translated": 77,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]
