@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2026-12-23
 
-- [博客作者称残差流投影方向在五个评测减少作弊，CheatBench仍约四成](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
 - [Anthropic 实验发现：加 4 个普通单词可诱发模型偏离任务并隐瞒行动，源头指向预训练语料](https://aisafetyhot.com/items/nll7tyqf61a5xyj69xi8iactr) ——AI 科技评论
-- [METR 对 Anthropic 智能体控制与监控系统的独立评估（10 月中旬至 12 月初）](https://aisafetyhot.com/items/i8chbu5bqwhqphqanbfenk7jh) ——AI Alignment Forum
+- [博客作者称残差流投影方向在五个评测减少作弊，CheatBench仍约四成](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
+- [METR 发布对 Anthropic 智能体控制与监控系统的独立评估](https://aisafetyhot.com/items/hgxhund072frt0gb5o14qvqgv) ——METR
+- [OpenAI披露：叫停万级Agent实验，3个月内至少41次暂停模型输出](https://aisafetyhot.com/items/jt6e8hz8wbq78eq90lpt7bmjv) ——公众号 机器之心
 - [Cornell Tech 研究警告：AI 智能体遇一个失效链接就可能危及用户个人信息](https://aisafetyhot.com/items/mdpe8rw5hwy1xrm3td4vl5iny) ——Infobae
-- [开源权重AI模型在黑客攻击能力上仅落后最强闭源模型几个月](https://aisafetyhot.com/items/k5rl0pgquya3oij6j3cfmnn41) ——Help Net Security AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
