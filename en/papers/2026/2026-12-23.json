@@ -1,0 +1,71 @@
+[
+  {
+    "id": "jytot72lijqn1nc8blyaobvk2",
+    "arxivId": "2612.35873",
+    "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "titleEn": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35873",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/jytot72lijqn1nc8blyaobvk2"
+    },
+    "publishedAt": "2026-12-21T21:27:06.000Z",
+    "timelineAt": "2026-12-23T06:33:12.000Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 22,
+      "translated": 19,
+      "pending": 3,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "luku23e2iwgqti05ojt40otv5",
+    "arxivId": "2612.36358",
+    "title": "What Do Linear Deception Probes Actually~Detect?",
+    "titleEn": "What Do Linear Deception Probes Actually~Detect?",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36358",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/luku23e2iwgqti05ojt40otv5"
+    },
+    "publishedAt": "2026-12-22T06:11:01.000Z",
+    "timelineAt": "2026-12-23T06:33:11.976Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 3,
+      "translated": 0,
+      "pending": 3,
+      "status": "original"
+    }
+  },
+  {
+    "id": "amb0r0xcsuzx9q94km6ik7xu8",
+    "arxivId": "2612.37432",
+    "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+    "titleEn": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37432",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/amb0r0xcsuzx9q94km6ik7xu8"
+    },
+    "publishedAt": "2026-12-22T16:34:14.000Z",
+    "timelineAt": "2026-12-23T06:33:11.909Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 19,
+      "translated": 16,
+      "pending": 3,
+      "status": "partial"
+    }
+  }
+]

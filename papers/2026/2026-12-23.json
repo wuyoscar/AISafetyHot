@@ -1,0 +1,56 @@
+[
+  {
+    "arxivId": "2612.35873",
+    "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "titleZh": "思维链可控性评测存在引导不足",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35873",
+      "aisafetyhot": "https://aisafetyhot.com/items/jytot72lijqn1nc8blyaobvk2"
+    },
+    "publishedAt": "2026-12-21T21:27:06.000Z",
+    "timelineAt": "2026-12-23T06:33:12.000Z",
+    "discoveredAt": "2026-12-23T06:33:12.000Z"
+  },
+  {
+    "arxivId": "2612.36358",
+    "title": "What Do Linear Deception Probes Actually~Detect?",
+    "titleZh": "线性欺骗探针究竟检测到了什么？",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36358",
+      "aisafetyhot": "https://aisafetyhot.com/items/luku23e2iwgqti05ojt40otv5"
+    },
+    "publishedAt": "2026-12-22T06:11:01.000Z",
+    "timelineAt": "2026-12-23T06:33:11.976Z",
+    "discoveredAt": "2026-12-23T06:33:11.976Z"
+  },
+  {
+    "arxivId": "2612.37432",
+    "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+    "titleZh": "击败后门防御手册：LLM 能织入无法移除的权重空间后门吗？",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37432",
+      "aisafetyhot": "https://aisafetyhot.com/items/amb0r0xcsuzx9q94km6ik7xu8"
+    },
+    "publishedAt": "2026-12-22T16:34:14.000Z",
+    "timelineAt": "2026-12-23T06:33:11.909Z",
+    "discoveredAt": "2026-12-23T06:33:11.909Z"
+  }
+]
