@@ -1,5 +1,30 @@
 [
   {
+    "id": "vcsysi25emg5sp4vlgtt4oob1",
+    "kind": "arxiv",
+    "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+    "titleZh": "当文本主导：理解与设计 MLLM 中的双密钥后门",
+    "line": "提出双密钥后门 BABA，用低幅视觉扰动与文本触发联合激活",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.34403",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34403",
+    "site": "https://aisafetyhot.com/items/vcsysi25emg5sp4vlgtt4oob1",
+    "authors": [
+      "Chenqing Zhu",
+      "Yanbo Dai",
+      "Junhao Dong",
+      "Hao Peng",
+      "Songze Li"
+    ],
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "fabw01m9dc8qmpcmmq91rfo71",
     "kind": "arxiv",
     "title": "All-in-One: A Composable Attack on LLM Transformations",

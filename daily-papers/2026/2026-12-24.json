@@ -1,0 +1,604 @@
+[
+  {
+    "id": "jja4utxjv11wdx324tj5lkr7d",
+    "kind": "arxiv",
+    "title": "Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services",
+    "titleZh": "基于替代提示词的第三方 LLM 服务系统提示词泄露防护",
+    "line": "提出 SurF-Guard，用代理提示词池在输入侧拦截系统提示词泄漏",
+    "topics": [],
+    "venue": "arXiv 2612.32338",
+    "date": "2026-12-19",
+    "url": "https://arxiv.org/abs/2612.32338",
+    "site": "https://aisafetyhot.com/items/jja4utxjv11wdx324tj5lkr7d",
+    "authors": [
+      "Haowen Pan",
+      "Xun Yang",
+      "Rong Dai",
+      "Yonggang Zhang",
+      "Ming Pei",
+      "Tongliang Liu",
+      "Bo Han"
+    ]
+  },
+  {
+    "id": "luku23e2iwgqti05ojt40otv5",
+    "kind": "arxiv",
+    "title": "What Do Linear Deception Probes Actually~Detect?",
+    "titleZh": "线性欺骗探针究竟检测到了什么？",
+    "line": "研究者发现，广泛使用的线性欺骗探针主要捕捉的是指令诱导的人设状态，而非欺骗本身。这类探针的训练数据将诚实与欺骗指令配对，同时固定助手续写为真实内容。",
+    "topics": [],
+    "venue": "arXiv 2612.36358",
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.36358",
+    "site": "https://aisafetyhot.com/items/luku23e2iwgqti05ojt40otv5",
+    "authors": [
+      "Bo Ni",
+      "Ngoc N. Tran",
+      "Ryan A. Rossi",
+      "Franck Dernoncourt",
+      "Tyler Derr"
+    ]
+  },
+  {
+    "id": "sdnc69bm99u8v2k3jzxuuqe7a",
+    "kind": "arxiv",
+    "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+    "titleZh": "AlienLab：通过视觉接地实验发现反事实科学定律",
+    "line": "研究者发布 AlienLab 基准，评估 AI 智能体能否通过自主实验发现新的科学定律。",
+    "topics": [],
+    "venue": "arXiv 2612.37602",
+    "date": "2026-12-22",
+    "url": "https://huggingface.co/papers/2612.37602",
+    "site": "https://aisafetyhot.com/items/sdnc69bm99u8v2k3jzxuuqe7a",
+    "authors": [
+      "Wangyu Feng",
+      "Ziyu Chen",
+      "Zheyuan Yang",
+      "Caiyu Qu",
+      "Justice Ou",
+      "Arman Cohan",
+      "Yilun Zhao"
+    ]
+  },
+  {
+    "id": "txchdna16e4q2prjhwj1klt3w",
+    "kind": "arxiv",
+    "title": "Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability",
+    "titleZh": "谁在调控逐字记忆？识别单个神经元以在减少它的同时保留 LLM 能力",
+    "line": "研究者提出 V-NERVE 框架，用机制可解释性方法从 FFN 神经元视角定位单个神经元（V-Neuron），干预该神经元即可大幅降低 LLM 输出中的逐字记忆。",
+    "topics": [],
+    "venue": "arXiv 2612.36559",
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.36559",
+    "site": "https://aisafetyhot.com/items/txchdna16e4q2prjhwj1klt3w",
+    "authors": [
+      "Zeyu Zhang",
+      "Yutong Ke",
+      "Yansu Wang",
+      "Weiwei Liu",
+      "Kaizhu Huang"
+    ]
+  },
+  {
+    "id": "amb0r0xcsuzx9q94km6ik7xu8",
+    "kind": "arxiv",
+    "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+    "titleZh": "击败后门防御手册：LLM 能织入无法移除的权重空间后门吗？",
+    "line": "研究者提出 WEAVER，把 LLM 用权重空间编程（WSP）直接改写另一网络参数植入后门、防御方再移除的过程当作对抗博弈来研究。",
+    "topics": [],
+    "venue": "arXiv 2612.37432",
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.37432",
+    "site": "https://aisafetyhot.com/items/amb0r0xcsuzx9q94km6ik7xu8",
+    "authors": [
+      "Mohaiminul Al Nahian",
+      "Adnan Siraj Rakin"
+    ]
+  },
+  {
+    "id": "yuoto1fw9kgefdry7bu70jb0z",
+    "kind": "arxiv",
+    "title": "Looping Can Improve LLM Self-Assessment",
+    "titleZh": "循环可以改善 LLM 的自我评估",
+    "line": "分析循环深度与显式推理力度对 LLM 自评校准的影响",
+    "topics": [],
+    "venue": "arXiv 2612.36998",
+    "date": "2026-12-22",
+    "url": "https://huggingface.co/papers/2612.36998",
+    "site": "https://aisafetyhot.com/items/yuoto1fw9kgefdry7bu70jb0z",
+    "authors": [
+      "Shiyu Ni",
+      "Minghao Tang",
+      "Sunhao Dai",
+      "Jiafeng Guo",
+      "Keping Bi"
+    ]
+  },
+  {
+    "id": "vcsysi25emg5sp4vlgtt4oob1",
+    "kind": "arxiv",
+    "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+    "titleZh": "当文本主导：理解与设计 MLLM 中的双密钥后门",
+    "line": "提出双密钥后门 BABA，用低幅视觉扰动与文本触发联合激活",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.34403",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34403",
+    "site": "https://aisafetyhot.com/items/vcsysi25emg5sp4vlgtt4oob1",
+    "authors": [
+      "Chenqing Zhu",
+      "Yanbo Dai",
+      "Junhao Dong",
+      "Hao Peng",
+      "Songze Li"
+    ]
+  },
+  {
+    "id": "j8c06sq1jldb8fesivscuwk6s",
+    "kind": "arxiv",
+    "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+    "titleZh": "破碎的承诺：ERC-8004 生态中的智能体滥用",
+    "line": "构建 AGENT VET 审计 ERC-8004 智能体注册与交互滥用",
+    "topics": [],
+    "venue": "arXiv 2612.34920",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34920",
+    "site": "https://aisafetyhot.com/items/j8c06sq1jldb8fesivscuwk6s",
+    "authors": [
+      "Chong Chen",
+      "Shuohan Wu",
+      "Yuhan Jin",
+      "Yi Sun",
+      "Xiaohu Yang",
+      "Jiachi Chen"
+    ]
+  },
+  {
+    "id": "i9p2p0a8bt6egzjx7qu5m82cm",
+    "kind": "arxiv",
+    "title": "Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers",
+    "titleZh": "安全位于联合注意力的何处：定位并抑制多模态扩散 Transformer 中的不安全内容",
+    "line": "定位并微调联合注意力关键块的文本侧投影以抑制不安全生成",
+    "topics": [],
+    "venue": "arXiv 2612.34704",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34704",
+    "site": "https://aisafetyhot.com/items/i9p2p0a8bt6egzjx7qu5m82cm",
+    "authors": [
+      "Wenchao Zhang",
+      "Dongjie Zhang",
+      "Wangjia Yu",
+      "Yimeng Zhou",
+      "Jizhong Han",
+      "Wei Mi",
+      "Xiaodan Zhang",
+      "Yangfan Zhou",
+      "Longtao Huang"
+    ]
+  },
+  {
+    "id": "f885hmj6yw0oni75zpg0t0yhv",
+    "kind": "arxiv",
+    "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+    "titleZh": "LLM 智能体中的自我强化安全失效：当模型自我确认时",
+    "line": "提出 SafeGate，用来源隔离的安全状态限制智能体自证",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.33934",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33934",
+    "site": "https://aisafetyhot.com/items/f885hmj6yw0oni75zpg0t0yhv",
+    "authors": [
+      "Zesen Liu",
+      "Yuxuan Guo",
+      "Ranjie Duan",
+      "Richeng Xuan",
+      "Zhichao Hu",
+      "Dongdong She"
+    ]
+  },
+  {
+    "id": "n62y6g2bv9jeg59imct1jfgpr",
+    "kind": "arxiv",
+    "title": "Runtime Test Adequacy for ML-Enabled Systems in Test-Based Behavior Vector Spaces",
+    "titleZh": "基于测试的行为向量空间中 ML 系统的运行时测试充分性",
+    "line": "提出基于隐藏状态的测试行为向量空间，判定运行窗口的测试充分性",
+    "topics": [],
+    "venue": "arXiv 2612.34104",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34104",
+    "site": "https://aisafetyhot.com/items/n62y6g2bv9jeg59imct1jfgpr",
+    "authors": [
+      "Eunho Cho",
+      "Donghwan Shin",
+      "In-Young Ko"
+    ]
+  },
+  {
+    "id": "ap7idz1gbiresk7m6e2eh30pd",
+    "kind": "arxiv",
+    "title": "Risk Control Across Routing and Specialist Models in Medical AI",
+    "titleZh": "医疗 AI 中跨路由与专科模型的风险控制",
+    "line": "提出路由感知的两级风险控制框架，分别校准路由与专科阈值",
+    "topics": [],
+    "venue": "arXiv 2612.35058",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35058",
+    "site": "https://aisafetyhot.com/items/ap7idz1gbiresk7m6e2eh30pd",
+    "authors": [
+      "Zhiyuan Wang",
+      "Binyu Tan",
+      "Yu Wang",
+      "Junyi Shen",
+      "Li Jiang",
+      "Xiaofeng Zhu",
+      "Kaidi Xu",
+      "Heng Tao Shen",
+      "Xiaoshuang Shi"
+    ]
+  },
+  {
+    "id": "ltthdlxudnmfcmvg6muzz1s9s",
+    "kind": "arxiv",
+    "title": "Intellect-4",
+    "titleZh": "INTELLECT-4",
+    "line": "INTELLECT-4 是 284B 参数 MoE，基于 DeepSeek-V4-Flash-Base 后训练并开源权重与核心栈。",
+    "topics": [],
+    "venue": "arXiv 2612.35428",
+    "date": "2026-12-21",
+    "url": "https://huggingface.co/papers/2612.35428",
+    "site": "https://aisafetyhot.com/items/ltthdlxudnmfcmvg6muzz1s9s",
+    "authors": [
+      "Prime Intellect Team",
+      "Konstantin Ntounas",
+      "Mika Senghaas",
+      "Daniel Auras",
+      "Phi Nguyen",
+      "Fares Obeid",
+      "Garrett Goon",
+      "Florian Brand",
+      "Seth Karten",
+      "Sebastian Müller",
+      "Elie Bakouch",
+      "Mario Sieg",
+      "Alex Zhang",
+      "Radhika Gaonkar",
+      "Eli Gottlieb",
+      "Kyle Wong",
+      "Parker Pettit",
+      "Anirudh Ravichandran",
+      "Brendan Rappazzo",
+      "Ilija Lichkovski",
+      "Hubert Pyskło",
+      "Christian Reetz",
+      "Will Brown",
+      "Damian Barabonkov",
+      "Stu Cao",
+      "Andrew Kirillov",
+      "Simon Kirsten",
+      "Aiman Ismail",
+      "Sai Krishna",
+      "Scott Cabrinha",
+      "Minh Hoang",
+      "Kevin Thomas",
+      "Chi McIsaac",
+      "Jannik Straube",
+      "Johannes Hagemann",
+      "Vincent Weisser",
+      "Sami Jaghouar"
+    ]
+  },
+  {
+    "id": "hjl4w3w9p91gob0lcax29pbtt",
+    "kind": "arxiv",
+    "title": "DP-Diffuse: Differentially Private Inference for Masked Diffusion Language Models",
+    "titleZh": "DP-Diffuse：面向掩码扩散语言模型的差分隐私推理",
+    "line": "提出面向掩码扩散语言模型的差分隐私推理机制",
+    "topics": [],
+    "venue": "arXiv 2612.33609",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33609",
+    "site": "https://aisafetyhot.com/items/hjl4w3w9p91gob0lcax29pbtt",
+    "authors": [
+      "Rushil Thareja",
+      "Yulian Wu",
+      "Praneeth Vepakomma",
+      "Nils Lukas"
+    ]
+  },
+  {
+    "id": "d6gh7kjpb66w1bz8rqnorauli",
+    "kind": "arxiv",
+    "title": "Stale Cache Weakens Live Safety Interventions",
+    "titleZh": "陈旧缓存削弱实时安全干预",
+    "line": "评测模型更新后沿用旧 KV cache 对安全干预的影响",
+    "topics": [],
+    "venue": "arXiv 2612.32842",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.32842",
+    "site": "https://aisafetyhot.com/items/d6gh7kjpb66w1bz8rqnorauli",
+    "authors": [
+      "Ali Al-Lawati",
+      "Md Toufikuzzaman",
+      "Minhua Lin",
+      "Jason Lucas",
+      "Suhang Wang",
+      "Dongwon Lee"
+    ]
+  },
+  {
+    "id": "bt3vad96w4ghvwek7ooqedzru",
+    "kind": "arxiv",
+    "title": "Score-Stratified Risk Control for Large Language Models under Distribution Shift",
+    "titleZh": "分布偏移下LLM的分数分层风险控制",
+    "line": "提出分数分层风险控制，在分布偏移下控制选择性预测风险",
+    "topics": [],
+    "venue": "arXiv 2612.33482",
+    "date": "2026-12-20",
+    "url": "https://arxiv.org/abs/2612.33482",
+    "site": "https://aisafetyhot.com/items/bt3vad96w4ghvwek7ooqedzru",
+    "authors": [
+      "Yuanchang Ye",
+      "Zhiyuan Wang",
+      "Hao Cheng",
+      "Weiyu Chen",
+      "Bhavya Kailkhura",
+      "Yu Liu",
+      "Kaidi Xu"
+    ]
+  },
+  {
+    "id": "hbh9by9acxpixd9jfnvezkqaw",
+    "kind": "arxiv",
+    "title": "BEACON: A Scalable System for Investigating Generative AI Abuse",
+    "titleZh": "BEACON：调查生成式 AI 滥用的可扩展系统",
+    "line": "提出请求分组加预算抽样的滥用调查系统",
+    "topics": [],
+    "venue": "arXiv 2612.34309",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34309",
+    "site": "https://aisafetyhot.com/items/hbh9by9acxpixd9jfnvezkqaw",
+    "authors": [
+      "Waris Gill",
+      "Matthew Dressman",
+      "Angela Argentati"
+    ]
+  },
+  {
+    "id": "qq6u8sxaua584l8r0y9ydagqj",
+    "kind": "arxiv",
+    "title": "Are Well-Trained Surrogates Optimal? Rethinking the Surrogate Role with Instability for Unlearnable Examples",
+    "titleZh": "训练良好的代理模型最优吗？从不稳定性重新思考不可学习样本的代理模型角色",
+    "line": "提出按代理模型不稳定度挑选代理生成不可学习样本",
+    "topics": [],
+    "venue": "arXiv 2612.33967",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33967",
+    "site": "https://aisafetyhot.com/items/qq6u8sxaua584l8r0y9ydagqj",
+    "authors": [
+      "Binze Wang",
+      "Jinyu Tian",
+      "Xingrun Wang",
+      "Jianqing Li"
+    ]
+  },
+  {
+    "id": "le1qx1k648k3v7jkanh3547ma",
+    "kind": "arxiv",
+    "title": "Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models",
+    "titleZh": "混合专家语言模型中残差引导的因果路径及其与提示词防御在间接提示注入上的互补性",
+    "line": "提出残差角色方向引导防御，分析其因果通路并与提示词防御组合",
+    "topics": [],
+    "venue": "arXiv 2612.34443",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34443",
+    "site": "https://aisafetyhot.com/items/le1qx1k648k3v7jkanh3547ma",
+    "authors": [
+      "Takufumi Abe",
+      "Chonho Lee"
+    ]
+  },
+  {
+    "id": "kj79y7cgqm761p01fqek3hlge",
+    "kind": "arxiv",
+    "title": "When More Advice Is Worse",
+    "titleZh": "何时建议越多反而越糟",
+    "line": "用最坏情况决策模型分析多个可能错位 AI 顾问的信息共享",
+    "topics": [],
+    "venue": "arXiv 2612.34306",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34306",
+    "site": "https://aisafetyhot.com/items/kj79y7cgqm761p01fqek3hlge",
+    "authors": [
+      "Ronen Gradwohl"
+    ]
+  },
+  {
+    "id": "d14d8rgh18mz18rr2hicg39i1",
+    "kind": "arxiv",
+    "title": "When CAPTCHA Bots Behave Like Humans: Limits of Server-Side Detection",
+    "titleZh": "当 CAPTCHA 机器人表现得像人类时：服务器端检测的极限",
+    "line": "提出按人类数据校准的运行时监控规则，检测节奏像人的 CAPTCHA 机器人",
+    "topics": [],
+    "venue": "arXiv 2612.34291",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34291",
+    "site": "https://aisafetyhot.com/items/d14d8rgh18mz18rr2hicg39i1",
+    "authors": [
+      "Nikolaos Kekatos",
+      "Theodoros Nestoridis",
+      "Georgios Koutidis",
+      "Mihaela Curca",
+      "Alexios Lekidis",
+      "Tom Nianios"
+    ]
+  },
+  {
+    "id": "n0ar0tpnexal9wvy7gdfi33tf",
+    "kind": "arxiv",
+    "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+    "titleZh": "权重空间编程不能替代思考，但能决定何时思考：可引导激活微调解码",
+    "line": null,
+    "topics": [],
+    "venue": "arXiv 2612.35187",
+    "date": "2026-12-21",
+    "url": "https://huggingface.co/papers/2612.35187",
+    "site": "https://aisafetyhot.com/items/n0ar0tpnexal9wvy7gdfi33tf",
+    "authors": [
+      "John T. Halloran"
+    ]
+  },
+  {
+    "id": "hykpatbz96lpo3n5ktt8a69gh",
+    "kind": "arxiv",
+    "title": "Trust, but Verify: Exact Safety Gains from Autonomous Agent Monitoring",
+    "titleZh": "信任但验证：自主智能体监控的精确安全增益",
+    "line": "提出智能体监控的精确理论，计算灾难概率降幅与对手下的界",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.34106",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34106",
+    "site": "https://aisafetyhot.com/items/hykpatbz96lpo3n5ktt8a69gh",
+    "authors": [
+      "Kenton White",
+      "Giovanni Pizzoferrato"
+    ]
+  },
+  {
+    "id": "jytot72lijqn1nc8blyaobvk2",
+    "kind": "arxiv",
+    "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "titleZh": "思维链可控性评测存在引导不足",
+    "line": "一篇 arXiv 论文指出，当前对思维链（CoT）可控性的评测未能充分引导出模型能力，会高估思维链监控的可靠性。思维链监控的前提是模型无法控制自己的推理过程来躲避监控。",
+    "topics": [],
+    "venue": "arXiv 2612.35873",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35873",
+    "site": "https://aisafetyhot.com/items/jytot72lijqn1nc8blyaobvk2",
+    "authors": [
+      "Sebastian Prasanna",
+      "Arun Jose",
+      "Jurgis Kemeklis"
+    ]
+  },
+  {
+    "id": "esdfyk1r5x9rg7swrrlj2u2hg",
+    "kind": "arxiv",
+    "title": "Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection",
+    "titleZh": "提示注入下智能体式 SOC 助手的溯源锚定运行时执行",
+    "line": "提出溯源锚定的运行时监控器，拦截注入导致的错误响应动作",
+    "topics": [],
+    "venue": "arXiv 2612.34533",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34533",
+    "site": "https://aisafetyhot.com/items/esdfyk1r5x9rg7swrrlj2u2hg",
+    "authors": [
+      "Georgios Koutidis",
+      "Nikolaos Kekatos",
+      "Theodoros Nestoridis",
+      "Alexios Lekidis",
+      "Panagiotis Katsaros",
+      "Tom Nianios"
+    ]
+  },
+  {
+    "id": "vaksd7jk5hbi7yffhrvdpcz0e",
+    "kind": "arxiv",
+    "title": "Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction",
+    "titleZh": "提示、引导、验证：通过具备安全意识的开发者与 AI 交互防止安全缺陷",
+    "line": "用三条件实验评测安全指南能否减少 AI 辅助编程的安全缺陷",
+    "topics": [],
+    "venue": "arXiv 2612.35367",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35367",
+    "site": "https://aisafetyhot.com/items/vaksd7jk5hbi7yffhrvdpcz0e",
+    "authors": [
+      "José Guedes",
+      "Filipe F. Correia",
+      "Pavlína Wurzel Gonçalves"
+    ]
+  },
+  {
+    "id": "rx80ozep4yovvy89sgvtacw2x",
+    "kind": "arxiv",
+    "title": "The Noise Blind Spot in Detecting Targeted Transfer Attacks on Vision-Language Models",
+    "titleZh": "视觉语言模型定向迁移攻击检测中的噪声盲区",
+    "line": "提出对照评测协议与 TELL 探针，检测 VLM 定向迁移攻击",
+    "topics": [],
+    "venue": "arXiv 2612.35116",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35116",
+    "site": "https://aisafetyhot.com/items/rx80ozep4yovvy89sgvtacw2x",
+    "authors": [
+      "Bryan E. Tuck",
+      "Soamar Homsi",
+      "Rakesh M. Verma"
+    ]
+  },
+  {
+    "id": "re7rwc8k2oao9gi5xn18zyva3",
+    "kind": "arxiv",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "titleZh": "当模型手握手术刀：在权重空间中破坏并锁定 LLM 对齐",
+    "line": "让 LLM 在沙箱内无梯度改写权重以移除对齐，并提出权重锁定防御",
+    "topics": [],
+    "venue": "arXiv 2612.35476",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35476",
+    "site": "https://aisafetyhot.com/items/re7rwc8k2oao9gi5xn18zyva3",
+    "authors": [
+      "Baiyang Dai",
+      "Yuanda Xu"
+    ]
+  },
+  {
+    "id": "j9e7e565l3wexcgsa3npqbsv7",
+    "kind": "arxiv",
+    "title": "Persona as a Construct-Indexed Basis: A Conceptual Framework and a Scoping Review for the Interpretability and Safety of Large Language Models",
+    "titleZh": "Persona 作为构念索引基础：面向 LLM 可解释性与安全的概念框架与范围综述",
+    "line": "提出构念索引基框架并综述心理构念坐标的可迁移性证据",
+    "topics": [],
+    "venue": "arXiv 2612.35118",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35118",
+    "site": "https://aisafetyhot.com/items/j9e7e565l3wexcgsa3npqbsv7",
+    "authors": [
+      "Kemal Akman",
+      "Vanessa Schwarz"
+    ]
+  },
+  {
+    "id": "ol9852md2soklfc5gh3gdfb54",
+    "kind": "arxiv",
+    "title": "CRED: Contrastive Residual Embedding Decoding for Selective Concept Suppression in Large Language Models",
+    "titleZh": "CRED：面向 LLM 选择性概念抑制的对比残差嵌入解码",
+    "line": "提出推理时对比残差投影框架，抑制冻结模型中的受限知识",
+    "topics": [],
+    "venue": "arXiv 2612.33835",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33835",
+    "site": "https://aisafetyhot.com/items/ol9852md2soklfc5gh3gdfb54",
+    "authors": [
+      "Kai-Lin Yang",
+      "Kumail Alhamoud",
+      "Angela Li",
+      "Yung-Hui Li",
+      "Wen-Huang Cheng",
+      "Hong-Han Shuai"
+    ]
+  }
+]

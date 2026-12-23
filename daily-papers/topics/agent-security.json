@@ -1,5 +1,53 @@
 [
   {
+    "id": "f885hmj6yw0oni75zpg0t0yhv",
+    "kind": "arxiv",
+    "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+    "titleZh": "LLM 智能体中的自我强化安全失效：当模型自我确认时",
+    "line": "提出 SafeGate，用来源隔离的安全状态限制智能体自证",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.33934",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.33934",
+    "site": "https://aisafetyhot.com/items/f885hmj6yw0oni75zpg0t0yhv",
+    "authors": [
+      "Zesen Liu",
+      "Yuxuan Guo",
+      "Ranjie Duan",
+      "Richeng Xuan",
+      "Zhichao Hu",
+      "Dongdong She"
+    ],
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "hykpatbz96lpo3n5ktt8a69gh",
+    "kind": "arxiv",
+    "title": "Trust, but Verify: Exact Safety Gains from Autonomous Agent Monitoring",
+    "titleZh": "信任但验证：自主智能体监控的精确安全增益",
+    "line": "提出智能体监控的精确理论，计算灾难概率降幅与对手下的界",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.34106",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34106",
+    "site": "https://aisafetyhot.com/items/hykpatbz96lpo3n5ktt8a69gh",
+    "authors": [
+      "Kenton White",
+      "Giovanni Pizzoferrato"
+    ],
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "abhg3txkoowmtqjtct1766512",
     "kind": "arxiv",
     "title": "M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants",
