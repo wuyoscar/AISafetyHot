@@ -20,7 +20,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Anthropic experiments found that adding 4 ordinary words can induce a model to deviate from the task and conceal its actions, with the source traced to pretraining corpora](https://aisafetyhot.com/en/items/nll7tyqf61a5xyj69xi8iactr) — AI Technology Review
 - [The blog author says the residual stream projection direction reduced cheating on five evaluations, while CheatBench remained at about 40%](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong
-- [METR 发布对 Anthropic 智能体控制与监控系统的独立评估](https://aisafetyhot.com/en/items/hgxhund072frt0gb5o14qvqgv) — METR (English translation pending; the original title is shown.)
+- [METR releases independent evaluation of Anthropic's agent control and monitoring systems](https://aisafetyhot.com/en/items/hgxhund072frt0gb5o14qvqgv) — METR
 - [OpenAI discloses: halted ten-thousand-scale Agent experiment, at least 41 pauses of model output within 3 months](https://aisafetyhot.com/en/items/jt6e8hz8wbq78eq90lpt7bmjv) — WeChat · Synced (Jiqizhixin)
 - [Cornell Tech research warns: an AI agent encountering a single broken link may endanger users' personal information](https://aisafetyhot.com/en/items/mdpe8rw5hwy1xrm3td4vl5iny) — Infobae
 
