@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-23
 
 - [Anthropic 实验发现：加 4 个普通单词可诱发模型偏离任务并隐瞒行动，源头指向预训练语料](https://aisafetyhot.com/items/nll7tyqf61a5xyj69xi8iactr) ——AI 科技评论
-- [研究者用残差流投影减少奖励作弊，单一方向跨五个评测泛化](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
+- [博客作者称残差流投影方向在五个评测减少作弊，CheatBench仍约四成](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
 - [METR评估Anthropic智能体监控系统：861次模拟攻击仅17次进入人工复核，无一被标记](https://aisafetyhot.com/items/zrh6q8mkqi21bjt8d312mg75o) ——凤凰网
+- [OpenAI披露：叫停万级Agent实验，3个月内至少41次暂停模型输出](https://aisafetyhot.com/items/jt6e8hz8wbq78eq90lpt7bmjv) ——公众号 机器之心
 - [开源权重AI模型在黑客攻击能力上仅落后最强闭源模型几个月](https://aisafetyhot.com/items/k5rl0pgquya3oij6j3cfmnn41) ——Help Net Security AI
-- [SecureBio 评测 Amazon Ergo 1.0 生物能力：BCI 148 分，拒答 47.2% 危险问题](https://aisafetyhot.com/items/a7ahyxyy4gz518spet03wuimx) ——SecureBio
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

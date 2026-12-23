@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-23
 
 - [Anthropic experiments found that adding 4 ordinary words can induce a model to deviate from the task and conceal its actions, with the source traced to pretraining corpora](https://aisafetyhot.com/en/items/nll7tyqf61a5xyj69xi8iactr) — AI Technology Review
-- [Researchers use residual stream projection to reduce reward hacking, with a single direction generalizing across five evaluations](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong
+- [The blog author says the residual stream projection direction reduced cheating on five evaluations, while CheatBench remained at about 40%](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong
 - [METR evaluates Anthropic's agent monitoring system: of 861 simulated attacks, only 17 entered manual review, and none were flagged](https://aisafetyhot.com/en/items/zrh6q8mkqi21bjt8d312mg75o) — ifeng.com
+- [OpenAI discloses: halted ten-thousand-scale Agent experiment, at least 41 pauses of model output within 3 months](https://aisafetyhot.com/en/items/jt6e8hz8wbq78eq90lpt7bmjv) — WeChat · Synced (Jiqizhixin)
 - [Open-weight AI models lag the strongest closed-source models by only a few months in hacking capability](https://aisafetyhot.com/en/items/k5rl0pgquya3oij6j3cfmnn41) — Help Net Security AI
-- [SecureBio evaluates the biosecurity capabilities of Amazon Ergo 1.0: BCI score 148, refusal of 47.2% of dangerous questions](https://aisafetyhot.com/en/items/a7ahyxyy4gz518spet03wuimx) — SecureBio
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
