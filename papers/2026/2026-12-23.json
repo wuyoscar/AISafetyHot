@@ -2,7 +2,7 @@
   {
     "arxivId": "2612.35873",
     "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
-    "titleZh": "思维链可控性评测存在引导不足",
+    "titleZh": "思维链可控性评估的激发不足",
     "authors": [],
     "category": null,
     "selected": true,
@@ -20,7 +20,7 @@
   {
     "arxivId": "2612.36358",
     "title": "What Do Linear Deception Probes Actually~Detect?",
-    "titleZh": "线性欺骗探针究竟检测到了什么？",
+    "titleZh": "线性欺骗探针实际检测的是什么？",
     "authors": [],
     "category": null,
     "selected": true,
@@ -38,7 +38,7 @@
   {
     "arxivId": "2612.37432",
     "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
-    "titleZh": "击败后门防御手册：LLM 能织入无法移除的权重空间后门吗？",
+    "titleZh": "击破后门防御手册：LLM 能否编织无法移除的权重空间后门？",
     "authors": [],
     "category": null,
     "selected": true,

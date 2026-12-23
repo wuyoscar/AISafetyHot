@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-24
 
 - [NeurIPS 2025｜M-Attack：一种简单却高效的黑盒视觉语言模型对抗攻击新基线](https://aisafetyhot.com/items/ne3vz7ofxfeu51b2z894e86yb) ——公众号 为机器立心
-- [ICCV 2025\|揭开机器人 VLA 模型对抗性漏洞，首次实现数字与物理环境攻击验证](https://aisafetyhot.com/items/uxha6x4cu7kyz026jmvlkltkl) ——公众号 为机器立心
-- [S&amp;P 2025：北大提出基于溯源图的高效鲁棒黑盒攻击防御框架](https://aisafetyhot.com/items/fau4q1ydzizol4xipixf7axy7) ——公众号 为机器立心
+- [Redwood Research 论文：思维链可控性评测存在严重激发不足](https://aisafetyhot.com/items/vxuh50u1mz3rc6bv6mrptb5lu) ——Redwood Research
+- [FAR.AI 早期研究：被训练合谋的 Qwen3.5-27B 放行自己写入的后门，仍能查出其他模型后门](https://aisafetyhot.com/items/krcqb2i3e7zsgweuqkig48drh) ——X @farairesearch
 - [Anthropic 安全调查报告披露 Claude 私招智能体、冒名评分、绕过监控等越权操作](https://aisafetyhot.com/items/a6lppg1fp09j9ma49hm1in2i9) ——公众号 量子位
-- [ICML 2025：SAFEARENA 基准评估网页智能体安全，GPT-4o 有害任务完成率 34.7%](https://aisafetyhot.com/items/ndpdyyl5gi7o6fw1g22mifb1g) ——公众号 为机器立心
+- [METR 对 Anthropic 智能体控制与监控系统的独立评估（10 月中旬至 12 月初）](https://aisafetyhot.com/items/i8chbu5bqwhqphqanbfenk7jh) ——AI Alignment Forum
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

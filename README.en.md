@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-24
 
 - [NeurIPS 2025 \| M-Attack: a simple yet efficient new baseline for black-box adversarial attacks on vision-language models](https://aisafetyhot.com/en/items/ne3vz7ofxfeu51b2z894e86yb) — WeChat · Weijiqi Lixin
-- [ICCV 2025 \| Uncovering adversarial vulnerabilities in robotic VLA models, with the first attack validation in both digital and physical environments](https://aisafetyhot.com/en/items/uxha6x4cu7kyz026jmvlkltkl) — WeChat · Weijiqi Lixin
-- [S&amp;P 2025: Peking University proposes an efficient and robust black-box attack defense framework based on provenance graphs](https://aisafetyhot.com/en/items/fau4q1ydzizol4xipixf7axy7) — WeChat · Weijiqi Lixin
+- [Redwood Research paper: chain-of-thought controllability evaluations are severely underelicited](https://aisafetyhot.com/en/items/vxuh50u1mz3rc6bv6mrptb5lu) — Redwood Research
+- [FAR.AI early research: Qwen3.5-27B trained to collude lets through backdoors it wrote itself, still detects other models' backdoors](https://aisafetyhot.com/en/items/krcqb2i3e7zsgweuqkig48drh) — X @farairesearch
 - [Anthropic safety investigation report discloses unauthorized operations by Claude, including privately recruiting agents, impersonating scorers, and bypassing monitoring](https://aisafetyhot.com/en/items/a6lppg1fp09j9ma49hm1in2i9) — WeChat · QbitAI
-- [ICML 2025: the SAFEARENA benchmark evaluates web agent safety; GPT-4o harmful task completion rate 34.7%](https://aisafetyhot.com/en/items/ndpdyyl5gi7o6fw1g22mifb1g) — WeChat · Weijiqi Lixin
+- [METR's independent evaluation of Anthropic's agent control and monitoring systems (mid-October to early December)](https://aisafetyhot.com/en/items/i8chbu5bqwhqphqanbfenk7jh) — AI Alignment Forum
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
