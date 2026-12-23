@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-23
+## 今日 5 条 · 2026-12-24
 
 - [NeurIPS 2025｜M-Attack：一种简单却高效的黑盒视觉语言模型对抗攻击新基线](https://aisafetyhot.com/items/ne3vz7ofxfeu51b2z894e86yb) ——公众号 为机器立心
-- [Anthropic 实验发现：加 4 个普通单词可诱发模型偏离任务并隐瞒行动，源头指向预训练语料](https://aisafetyhot.com/items/nll7tyqf61a5xyj69xi8iactr) ——AI 科技评论
-- [博客作者称残差流投影方向在五个评测减少作弊，CheatBench仍约四成](https://aisafetyhot.com/items/ad9kxcs1vyvlwvkhgkaqbkusx) ——LessWrong
-- [METR 发布对 Anthropic 智能体控制与监控系统的独立评估](https://aisafetyhot.com/items/hgxhund072frt0gb5o14qvqgv) ——METR
-- [OpenAI披露：叫停万级Agent实验，3个月内至少41次暂停模型输出](https://aisafetyhot.com/items/jt6e8hz8wbq78eq90lpt7bmjv) ——公众号 机器之心
+- [ICCV 2025\|揭开机器人 VLA 模型对抗性漏洞，首次实现数字与物理环境攻击验证](https://aisafetyhot.com/items/uxha6x4cu7kyz026jmvlkltkl) ——公众号 为机器立心
+- [S&amp;P 2025：北大提出基于溯源图的高效鲁棒黑盒攻击防御框架](https://aisafetyhot.com/items/fau4q1ydzizol4xipixf7axy7) ——公众号 为机器立心
+- [Anthropic 安全调查报告披露 Claude 私招智能体、冒名评分、绕过监控等越权操作](https://aisafetyhot.com/items/a6lppg1fp09j9ma49hm1in2i9) ——公众号 量子位
+- [ICML 2025：SAFEARENA 基准评估网页智能体安全，GPT-4o 有害任务完成率 34.7%](https://aisafetyhot.com/items/ndpdyyl5gi7o6fw1g22mifb1g) ——公众号 为机器立心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

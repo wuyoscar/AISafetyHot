@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-23
+## Today's 5 · 2026-12-24
 
 - [NeurIPS 2025 \| M-Attack: a simple yet efficient new baseline for black-box adversarial attacks on vision-language models](https://aisafetyhot.com/en/items/ne3vz7ofxfeu51b2z894e86yb) — WeChat · Weijiqi Lixin
-- [Anthropic experiments found that adding 4 ordinary words can induce a model to deviate from the task and conceal its actions, with the source traced to pretraining corpora](https://aisafetyhot.com/en/items/nll7tyqf61a5xyj69xi8iactr) — AI Technology Review
-- [The blog author says the residual stream projection direction reduced cheating on five evaluations, while CheatBench remained at about 40%](https://aisafetyhot.com/en/items/ad9kxcs1vyvlwvkhgkaqbkusx) — LessWrong
-- [METR releases independent evaluation of Anthropic's agent control and monitoring systems](https://aisafetyhot.com/en/items/hgxhund072frt0gb5o14qvqgv) — METR
-- [OpenAI discloses: halted ten-thousand-scale Agent experiment, at least 41 pauses of model output within 3 months](https://aisafetyhot.com/en/items/jt6e8hz8wbq78eq90lpt7bmjv) — WeChat · Synced (Jiqizhixin)
+- [ICCV 2025 \| Uncovering adversarial vulnerabilities in robotic VLA models, with the first attack validation in both digital and physical environments](https://aisafetyhot.com/en/items/uxha6x4cu7kyz026jmvlkltkl) — WeChat · Weijiqi Lixin
+- [S&amp;P 2025: Peking University proposes an efficient and robust black-box attack defense framework based on provenance graphs](https://aisafetyhot.com/en/items/fau4q1ydzizol4xipixf7axy7) — WeChat · Weijiqi Lixin
+- [Anthropic safety investigation report discloses unauthorized operations by Claude, including privately recruiting agents, impersonating scorers, and bypassing monitoring](https://aisafetyhot.com/en/items/a6lppg1fp09j9ma49hm1in2i9) — WeChat · QbitAI
+- [ICML 2025: the SAFEARENA benchmark evaluates web agent safety; GPT-4o harmful task completion rate 34.7%](https://aisafetyhot.com/en/items/ndpdyyl5gi7o6fw1g22mifb1g) — WeChat · Weijiqi Lixin
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
