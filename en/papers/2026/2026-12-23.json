@@ -17,8 +17,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 79,
-      "translated": 52,
-      "pending": 27,
+      "translated": 74,
+      "pending": 5,
       "status": "partial"
     }
   },
@@ -39,9 +39,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 59,
-      "translated": 31,
-      "pending": 28,
+      "total": 60,
+      "translated": 57,
+      "pending": 3,
       "status": "partial"
     }
   },
@@ -63,8 +63,31 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 70,
-      "translated": 43,
-      "pending": 27,
+      "translated": 48,
+      "pending": 22,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "p29stpdaimcobuhxgq02arxu6",
+    "arxivId": "2612.36354",
+    "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+    "titleEn": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36354",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/p29stpdaimcobuhxgq02arxu6"
+    },
+    "publishedAt": "2026-12-22T06:09:13.000Z",
+    "timelineAt": "2026-12-23T07:28:27.652Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 11,
+      "translated": 8,
+      "pending": 3,
       "status": "partial"
     }
   }

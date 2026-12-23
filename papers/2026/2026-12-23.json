@@ -52,5 +52,23 @@
     "publishedAt": "2026-12-22T16:34:14.000Z",
     "timelineAt": "2026-12-23T06:33:11.909Z",
     "discoveredAt": "2026-12-23T06:33:11.909Z"
+  },
+  {
+    "arxivId": "2612.36354",
+    "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+    "titleZh": "一致不等于对齐：测量 LLM 评审面板中的共享分歧",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36354",
+      "aisafetyhot": "https://aisafetyhot.com/items/p29stpdaimcobuhxgq02arxu6"
+    },
+    "publishedAt": "2026-12-22T06:09:13.000Z",
+    "timelineAt": "2026-12-23T07:28:27.652Z",
+    "discoveredAt": "2026-12-23T07:28:27.652Z"
   }
 ]
