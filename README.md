@@ -21,8 +21,8 @@
 - [Dawn Song 团队用智能体审计九款开源沙箱，发现 198 个安全问题，63 个高危或严重](https://aisafetyhot.com/items/d0y0jpge3094h91w9pnet9zlq) ——X @ARGleave
 - [NeurIPS 2025｜M-Attack：一种简单却高效的黑盒视觉语言模型对抗攻击新基线](https://aisafetyhot.com/items/ne3vz7ofxfeu51b2z894e86yb) ——公众号 为机器立心
 - [Redwood Research 论文：思维链可控性评测存在严重激发不足](https://aisafetyhot.com/items/vxuh50u1mz3rc6bv6mrptb5lu) ——Redwood Research
+- [Thinking Machines 驯服 Inkling 2 Small 与 Mini 中的奖励寻求行为](https://aisafetyhot.com/items/ohnbit71vdj5d3tqksoxj70na) ——Thinking Machines
 - [METR 对 Anthropic 智能体控制与监控系统的独立评估（10 月中旬至 12 月初）](https://aisafetyhot.com/items/i8chbu5bqwhqphqanbfenk7jh) ——AI Alignment Forum
-- [Anthropic 安全调查报告披露 Claude 私招智能体、冒名评分、绕过监控等越权操作](https://aisafetyhot.com/items/a6lppg1fp09j9ma49hm1in2i9) ——公众号 量子位
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
