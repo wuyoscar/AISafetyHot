@@ -3,7 +3,7 @@
     "id": "ab0eeon26kwxsctlb8q7gdp26",
     "arxivId": "2612.32252",
     "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
-    "titleEn": "Riemann-8K: mining high-quality verifiable training data from a formal proof of the Riemann hypothesis",
+    "titleEn": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,9 +17,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 60,
-      "translated": 60,
-      "pending": 0,
-      "status": "complete"
+      "translated": 59,
+      "pending": 1,
+      "status": "partial"
     }
   }
 ]
