@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 79,
-      "translated": 79,
+      "total": 78,
+      "translated": 78,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "amb0r0xcsuzx9q94km6ik7xu8",
     "arxivId": "2612.37432",
     "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
-    "titleEn": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+    "titleEn": "Breaking the Backdoor Defense Playbook: Can LLMs Weave Weight-Space Backdoors That Cannot Be Removed?",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,9 +63,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 78,
-      "translated": 77,
-      "pending": 1,
-      "status": "partial"
+      "translated": 78,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {

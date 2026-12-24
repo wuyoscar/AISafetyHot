@@ -40,8 +40,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 98,
-      "translated": 95,
-      "pending": 3,
+      "translated": 97,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 100,
+      "total": 99,
       "translated": 98,
-      "pending": 2,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -86,8 +86,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 78,
-      "translated": 76,
-      "pending": 2,
+      "translated": 77,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -95,7 +95,7 @@
     "id": "r3td6q9rq0nkeuq5gvw8chm8x",
     "arxivId": "2612.38635",
     "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
-    "titleEn": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+    "titleEn": "Safety lies in discernment, not refusal: Teaching large reasoning models to judge before acting",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 92,
-      "translated": 91,
-      "pending": 1,
-      "status": "partial"
+      "translated": 92,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]
