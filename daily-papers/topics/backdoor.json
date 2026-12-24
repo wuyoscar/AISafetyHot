@@ -1,5 +1,29 @@
 [
   {
+    "id": "m9mn8n8cl3z8zgjd0j4c18c3s",
+    "kind": "arxiv",
+    "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+    "titleZh": "剪枝唤醒越狱：安全对齐语言模型中的免训练剪枝激活后门",
+    "line": "提出免训练剪枝激活后门，用闭式权重编辑植入越狱",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.38785",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38785",
+    "site": "https://aisafetyhot.com/items/m9mn8n8cl3z8zgjd0j4c18c3s",
+    "authors": [
+      "Ziyad Fahoum",
+      "Ameen Ali",
+      "Lior Wolf",
+      "Mahmood Sharif"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "vcsysi25emg5sp4vlgtt4oob1",
     "kind": "arxiv",
     "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",

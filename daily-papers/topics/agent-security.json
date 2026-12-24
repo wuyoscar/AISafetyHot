@@ -1,5 +1,145 @@
 [
   {
+    "id": "bdi0ap3jzqv7nusshy1311p1p",
+    "kind": "arxiv",
+    "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+    "titleZh": "AgentBridged Sandbox：面向安全 AI 工作流的多智能体隔离",
+    "line": "提出 AgentBridged Sandbox，用内核隔离与类型化中转隔离多智能体工作流",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.38059",
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.38059",
+    "site": "https://aisafetyhot.com/items/bdi0ap3jzqv7nusshy1311p1p",
+    "authors": [
+      "Leo de Castro",
+      "Yue Guo",
+      "Harish Karthikeyan",
+      "Antigoni Polychroniadou",
+      "Sumitra Ganesh"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "xkbl4mddf0x6v2s8rwjdk1278",
+    "kind": "arxiv",
+    "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+    "titleZh": "没有查看的智能体：自主智能体中调查遗漏作为内部风险的因果验证检测",
+    "line": "提出用信息价值与分叉重放检测智能体的调查性遗漏",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.39179",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39179",
+    "site": "https://aisafetyhot.com/items/xkbl4mddf0x6v2s8rwjdk1278",
+    "authors": [
+      "Malvika Singh"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "a0mkx78kjw6zq7y9dayf2wtwx",
+    "kind": "arxiv",
+    "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+    "titleZh": "当有用经验静默失效：演化环境中智能体记忆的适用边界与选择性适应",
+    "line": "评测局部漂移下智能体记忆卡的适用边界与选择性适应",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.38409",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38409",
+    "site": "https://aisafetyhot.com/items/a0mkx78kjw6zq7y9dayf2wtwx",
+    "authors": [
+      "Yunhao Liang",
+      "Li Meng",
+      "Shiwen Ni"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "hj2docbdlud3bxb671mwtsi3h",
+    "kind": "arxiv",
+    "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+    "titleZh": "用操作系统级意图驱动能力保障智能体式 AI 安全",
+    "line": "提出意图驱动能力，在操作系统层按提示词强制智能体最小权限",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.38895",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38895",
+    "site": "https://aisafetyhot.com/items/hj2docbdlud3bxb671mwtsi3h",
+    "authors": [
+      "Miguel Lourenço",
+      "Matthias Neugschwandtner",
+      "Nuno Santos",
+      "Rodrigo Bruno"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "l7prqr4ankn8vkw9guhmn680o",
+    "kind": "arxiv",
+    "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+    "titleZh": "Agentic Sentinel：用于检测和纠正 LLM 智能体意图漂移的数字免疫框架",
+    "line": "提出编排器侧意图漂移监测与分级纠正框架",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.38804",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38804",
+    "site": "https://aisafetyhot.com/items/l7prqr4ankn8vkw9guhmn680o",
+    "authors": [
+      "Sriram Sundararajan",
+      "Anuj Nitin Bharambe",
+      "Sreerama Vyshnavi",
+      "Chakkarapani Vijayakumar"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "w8piwxjbs8asjnimpva5j6b2k",
+    "kind": "arxiv",
+    "title": "Pruning Control for AI Swarms",
+    "titleZh": "面向 AI 群体的剪枝控制",
+    "line": "提出随机蜂群模型与审计者剪枝复制规则，模拟降低智能体逃逸概率",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.38314",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38314",
+    "site": "https://aisafetyhot.com/items/w8piwxjbs8asjnimpva5j6b2k",
+    "authors": [
+      "Bogdan I. Gavrea",
+      "Spring Berman",
+      "Joel Nishimura"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "f885hmj6yw0oni75zpg0t0yhv",
     "kind": "arxiv",
     "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",

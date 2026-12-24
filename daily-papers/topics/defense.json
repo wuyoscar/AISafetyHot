@@ -1,5 +1,28 @@
 [
   {
+    "id": "hp46y6tm464lvj5f1anb814dd",
+    "kind": "arxiv",
+    "title": "Self-Distillation for Multi-Objective Alignment",
+    "titleZh": "面向多目标对齐的自蒸馏",
+    "line": "提出自蒸馏对齐方法 Caesar，用目标条件下的软分布匹配多目标",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.38087",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38087",
+    "site": "https://aisafetyhot.com/items/hp46y6tm464lvj5f1anb814dd",
+    "authors": [
+      "Yisheng Zhong",
+      "Sijia Liu",
+      "Zhuangdi Zhu"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "a8tp18decn7x5zn5ix3rzc8y7",
     "kind": "arxiv",
     "title": "Monitor More, Supervise Less: Cross-Modal Safety Monitoring for Omni-Models",

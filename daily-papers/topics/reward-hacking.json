@@ -1,5 +1,51 @@
 [
   {
+    "id": "neurips:2026:AFrqAcX9ti",
+    "kind": "conference",
+    "title": "Imperfect World Models are Exploitable",
+    "titleZh": "不完美世界模型的可利用性",
+    "line": "提出强化学习中模型可利用性的新定义，建立奖励作弊与模型利用的统一理论，证明大策略集上利用不可避免，并给出可避免的安全时域。",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/154874",
+    "site": null,
+    "authors": [
+      "Logan M Bhamidipaty",
+      "Esmeralda S Whitammer",
+      "David Abel",
+      "Mykel J Kochenderfer",
+      "Subramanian Ramamoorthy"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "iajnvfrv1nlf9hr97cy3jtcks",
+    "kind": "arxiv",
+    "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+    "titleZh": "哪些条款能减少作弊？在不可能完成的编码任务上拆解反谋划规范",
+    "line": "拆解反谋划规范条款，测量各组条款对编码任务作弊的影响",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "arXiv 2612.38902",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38902",
+    "site": "https://aisafetyhot.com/items/iajnvfrv1nlf9hr97cy3jtcks",
+    "authors": [
+      "Monica Spisar"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "ssdl89ayadoonn4gl4gwvmbvu",
     "kind": "arxiv",
     "title": "Monitoring Reward Hacking in Preference Training and Coding RL",

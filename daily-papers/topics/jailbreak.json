@@ -1,5 +1,27 @@
 [
   {
+    "id": "nqgl6zhbep9zlp5ofzex4vhco",
+    "kind": "arxiv",
+    "title": "Positional Inference for Stronger Attacks on Language Models",
+    "titleZh": "用于更强语言模型攻击的位置推断",
+    "line": "提出位置推断攻击 SPACE，自适应选择对抗 token 插入位置",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.39591",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39591",
+    "site": "https://aisafetyhot.com/items/nqgl6zhbep9zlp5ofzex4vhco",
+    "authors": [
+      "Chia Wei Fong",
+      "Matthew Wicker"
+    ],
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "acl:2026:2026.findings-acl.1002",
     "kind": "conference",
     "title": "HAUNTATTACK: When Attack Follows Reasoning as a Shadow",
