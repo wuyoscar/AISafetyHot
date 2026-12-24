@@ -20,8 +20,8 @@
 
 - [Dawn Song 团队用智能体审计九款开源沙箱，发现 198 个安全问题，63 个高危或严重](https://aisafetyhot.com/items/d0y0jpge3094h91w9pnet9zlq) ——X @ARGleave
 - [NeurIPS 2025｜M-Attack：一种简单却高效的黑盒视觉语言模型对抗攻击新基线](https://aisafetyhot.com/items/ne3vz7ofxfeu51b2z894e86yb) ——公众号 为机器立心
-- [Google DeepMind 在 AI 智能体与其动作之间加入安全检查](https://aisafetyhot.com/items/z41ce34m9k4uy1is1b6clsyw6) ——Help Net Security AI
 - [微软研究：极少量权重编辑即可移除开放权重模型拒答，Fool's Gold 防御让攻击所得答案不可靠](https://aisafetyhot.com/items/ub2yln1u3uyw7qgpnaewn1vpi) ——公众号 模安局
+- [Google DeepMind 在 AI 智能体与其动作之间加入安全检查](https://aisafetyhot.com/items/z41ce34m9k4uy1is1b6clsyw6) ——Help Net Security AI
 - [Thinking Machines 驯服 Inkling 2 Small 与 Mini 中的奖励寻求行为](https://aisafetyhot.com/items/ohnbit71vdj5d3tqksoxj70na) ——Thinking Machines
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)

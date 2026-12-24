@@ -20,8 +20,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Dawn Song's team uses agents to audit nine open-source sandboxes, finding 198 security issues, 63 of which are high or critical](https://aisafetyhot.com/en/items/d0y0jpge3094h91w9pnet9zlq) — X @ARGleave
 - [NeurIPS 2025 \| M-Attack: a simple yet efficient new baseline for black-box adversarial attacks on vision-language models](https://aisafetyhot.com/en/items/ne3vz7ofxfeu51b2z894e86yb) — WeChat · Weijiqi Lixin
-- [Google DeepMind adds a safety check between AI agents and their actions](https://aisafetyhot.com/en/items/z41ce34m9k4uy1is1b6clsyw6) — Help Net Security AI
 - [Microsoft Research: a very small weight edit can remove refusal in open-weight models; Fool's Gold defense makes attack-obtained answers unreliable](https://aisafetyhot.com/en/items/ub2yln1u3uyw7qgpnaewn1vpi) — WeChat · Mo'anju
+- [Google DeepMind adds a safety check between AI agents and their actions](https://aisafetyhot.com/en/items/z41ce34m9k4uy1is1b6clsyw6) — Help Net Security AI
 - [Thinking Machines tames reward-seeking behavior in Inkling 2 Small and Mini](https://aisafetyhot.com/en/items/ohnbit71vdj5d3tqksoxj70na) — Thinking Machines
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)

@@ -39,8 +39,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 67,
-      "translated": 67,
+      "total": 68,
+      "translated": 68,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "za6ws75cipjmzyf6ityg5xb73",
     "arxivId": "2612.28030",
     "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
-    "titleEn": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+    "titleEn": "AdvCoT: Jailbreaking LLMs by Hijacking via Reasoning Traces",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,9 +63,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 96,
-      "translated": 95,
-      "pending": 1,
-      "status": "partial"
+      "translated": 96,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 55,
-      "translated": 55,
+      "total": 56,
+      "translated": 56,
       "pending": 0,
       "status": "complete"
     }
