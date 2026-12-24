@@ -3,7 +3,7 @@
     "id": "cyjvcoln0g69h17xlu3omzxry",
     "arxivId": "2612.39352",
     "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
-    "titleEn": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "titleEn": "BabelTox: A multilingual benchmark for tool poisoning defenses and where they fail",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +16,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 30,
-      "translated": 29,
-      "pending": 1,
-      "status": "partial"
+      "total": 82,
+      "translated": 82,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -39,9 +39,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 23,
-      "translated": 21,
-      "pending": 2,
+      "total": 97,
+      "translated": 96,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -62,8 +62,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 30,
-      "translated": 28,
+      "total": 96,
+      "translated": 94,
       "pending": 2,
       "status": "partial"
     }
@@ -85,9 +85,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 70,
-      "translated": 44,
-      "pending": 26,
+      "total": 76,
+      "translated": 75,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -95,7 +95,7 @@
     "id": "r3td6q9rq0nkeuq5gvw8chm8x",
     "arxivId": "2612.38635",
     "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
-    "titleEn": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+    "titleEn": "Safety lies in discernment, not refusal: Teaching large reasoning models to judge before acting",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 20,
-      "translated": 19,
-      "pending": 1,
-      "status": "partial"
+      "total": 85,
+      "translated": 85,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]
