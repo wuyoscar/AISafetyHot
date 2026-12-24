@@ -1,0 +1,117 @@
+[
+  {
+    "id": "cyjvcoln0g69h17xlu3omzxry",
+    "arxivId": "2612.39352",
+    "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "titleEn": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39352",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/cyjvcoln0g69h17xlu3omzxry"
+    },
+    "publishedAt": "2026-12-23T15:31:48.000Z",
+    "timelineAt": "2026-12-24T06:32:13.004Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 29,
+      "translated": 26,
+      "pending": 3,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "m9mn8n8cl3z8zgjd0j4c18c3s",
+    "arxivId": "2612.38785",
+    "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+    "titleEn": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38785",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/m9mn8n8cl3z8zgjd0j4c18c3s"
+    },
+    "publishedAt": "2026-12-23T10:29:35.000Z",
+    "timelineAt": "2026-12-24T06:32:12.897Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 23,
+      "translated": 18,
+      "pending": 5,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "ctnwxy6bdrz5c04v4j5hex4tm",
+    "arxivId": "2612.39070",
+    "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+    "titleEn": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39070",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ctnwxy6bdrz5c04v4j5hex4tm"
+    },
+    "publishedAt": "2026-12-23T13:17:08.000Z",
+    "timelineAt": "2026-12-24T06:32:13.126Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 30,
+      "translated": 25,
+      "pending": 5,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "nqgl6zhbep9zlp5ofzex4vhco",
+    "arxivId": "2612.39591",
+    "title": "Positional Inference for Stronger Attacks on Language Models",
+    "titleEn": "Positional Inference for Stronger Attacks on Language Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39591",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/nqgl6zhbep9zlp5ofzex4vhco"
+    },
+    "publishedAt": "2026-12-23T17:38:46.000Z",
+    "timelineAt": "2026-12-24T06:32:13.016Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 10,
+      "translated": 6,
+      "pending": 4,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "r3td6q9rq0nkeuq5gvw8chm8x",
+    "arxivId": "2612.38635",
+    "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+    "titleEn": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38635",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/r3td6q9rq0nkeuq5gvw8chm8x"
+    },
+    "publishedAt": "2026-12-23T09:05:15.000Z",
+    "timelineAt": "2026-12-24T06:32:13.105Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 20,
+      "translated": 16,
+      "pending": 4,
+      "status": "partial"
+    }
+  }
+]

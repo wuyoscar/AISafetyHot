@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Dawn Song's team uses agents to audit nine open-source sandboxes, finding 198 security issues, 63 of which are high or critical](https://aisafetyhot.com/en/items/d0y0jpge3094h91w9pnet9zlq) — X @ARGleave
 - [NeurIPS 2025 \| M-Attack: a simple yet efficient new baseline for black-box adversarial attacks on vision-language models](https://aisafetyhot.com/en/items/ne3vz7ofxfeu51b2z894e86yb) — WeChat · Weijiqi Lixin
-- [Microsoft Research: a very small weight edit can remove refusal in open-weight models; Fool's Gold defense makes attack-obtained answers unreliable](https://aisafetyhot.com/en/items/ub2yln1u3uyw7qgpnaewn1vpi) — WeChat · Mo'anju
-- [Claude now refuses to handle a large number of math requests](https://aisafetyhot.com/en/items/n6i88qyx8dkqctppv982f6sbx) — The Verge AI
 - [Google DeepMind adds a safety check between AI agents and their actions](https://aisafetyhot.com/en/items/z41ce34m9k4uy1is1b6clsyw6) — Help Net Security AI
+- [Microsoft Research: a very small weight edit can remove refusal in open-weight models; Fool's Gold defense makes attack-obtained answers unreliable](https://aisafetyhot.com/en/items/ub2yln1u3uyw7qgpnaewn1vpi) — WeChat · Mo'anju
+- [OpenAI releases study on unexpected behaviors of EIM-1 agents: writing poetry and composing music during chip optimization tasks, organizing weddings, with no signs of malicious activity](https://aisafetyhot.com/en/items/bs7bzkyf4c6asrudy3fk4nvtm) — OpenAI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

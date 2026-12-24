@@ -95,7 +95,7 @@
     "id": "hxvp5v19s355lao5hgv2m64ex",
     "arxivId": "2612.31782",
     "title": "Prompt Injection That Survives Recovery in LLM Agents",
-    "titleEn": "Prompt injection that survives recovery in LLM agents",
+    "titleEn": "Prompt Injection That Survives Recovery in LLM Agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 70,
-      "translated": 70,
-      "pending": 0,
-      "status": "complete"
+      "translated": 69,
+      "pending": 1,
+      "status": "partial"
     }
   }
 ]

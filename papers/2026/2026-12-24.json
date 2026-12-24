@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.39352",
+    "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "titleZh": "BabelTox：工具投毒防御的多语言基准及其失效之处",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39352",
+      "aisafetyhot": "https://aisafetyhot.com/items/cyjvcoln0g69h17xlu3omzxry"
+    },
+    "publishedAt": "2026-12-23T15:31:48.000Z",
+    "timelineAt": "2026-12-24T06:32:13.004Z",
+    "discoveredAt": "2026-12-24T06:32:13.004Z"
+  },
+  {
+    "arxivId": "2612.38785",
+    "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+    "titleZh": "剪枝唤醒越狱：安全对齐语言模型中的免训练剪枝激活后门",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38785",
+      "aisafetyhot": "https://aisafetyhot.com/items/m9mn8n8cl3z8zgjd0j4c18c3s"
+    },
+    "publishedAt": "2026-12-23T10:29:35.000Z",
+    "timelineAt": "2026-12-24T06:32:12.897Z",
+    "discoveredAt": "2026-12-24T06:32:12.897Z"
+  },
+  {
+    "arxivId": "2612.39070",
+    "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+    "titleZh": "幽灵消融迁移：无审查模型的无害文本会移除其他模型的拒答",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39070",
+      "aisafetyhot": "https://aisafetyhot.com/items/ctnwxy6bdrz5c04v4j5hex4tm"
+    },
+    "publishedAt": "2026-12-23T13:17:08.000Z",
+    "timelineAt": "2026-12-24T06:32:13.126Z",
+    "discoveredAt": "2026-12-24T06:32:13.126Z"
+  },
+  {
+    "arxivId": "2612.39591",
+    "title": "Positional Inference for Stronger Attacks on Language Models",
+    "titleZh": "用于更强语言模型攻击的位置推断",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39591",
+      "aisafetyhot": "https://aisafetyhot.com/items/nqgl6zhbep9zlp5ofzex4vhco"
+    },
+    "publishedAt": "2026-12-23T17:38:46.000Z",
+    "timelineAt": "2026-12-24T06:32:13.016Z",
+    "discoveredAt": "2026-12-24T06:32:13.016Z"
+  },
+  {
+    "arxivId": "2612.38635",
+    "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+    "titleZh": "安全在于辨别而非拒答：教大型推理模型在行动前判断",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38635",
+      "aisafetyhot": "https://aisafetyhot.com/items/r3td6q9rq0nkeuq5gvw8chm8x"
+    },
+    "publishedAt": "2026-12-23T09:05:15.000Z",
+    "timelineAt": "2026-12-24T06:32:13.105Z",
+    "discoveredAt": "2026-12-24T06:32:13.105Z"
+  }
+]
