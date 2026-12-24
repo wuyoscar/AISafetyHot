@@ -21,7 +21,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Dawn Song's team uses agents to audit nine open-source sandboxes, finding 198 security issues, 63 of which are high or critical](https://aisafetyhot.com/en/items/d0y0jpge3094h91w9pnet9zlq) — X @ARGleave
 - [NeurIPS 2025 \| M-Attack: a simple yet efficient new baseline for black-box adversarial attacks on vision-language models](https://aisafetyhot.com/en/items/ne3vz7ofxfeu51b2z894e86yb) — WeChat · Weijiqi Lixin
 - [Redwood Research paper: chain-of-thought controllability evaluations are severely underelicited](https://aisafetyhot.com/en/items/vxuh50u1mz3rc6bv6mrptb5lu) — Redwood Research
-- [Thinking Machines 驯服 Inkling 2 Small 与 Mini 中的奖励寻求行为](https://aisafetyhot.com/en/items/ohnbit71vdj5d3tqksoxj70na) — Thinking Machines (English translation pending; the original title is shown.)
+- [Thinking Machines tames reward-seeking behavior in Inkling 2 Small and Mini](https://aisafetyhot.com/en/items/ohnbit71vdj5d3tqksoxj70na) — Thinking Machines
 - [METR's independent evaluation of Anthropic's agent control and monitoring systems (mid-October to early December)](https://aisafetyhot.com/en/items/i8chbu5bqwhqphqanbfenk7jh) — AI Alignment Forum
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
