@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-24
+## Today's 5 · 2026-12-25
 
-- [Dawn Song's team uses agents to audit nine open-source sandboxes, finding 198 security issues, 63 of which are high or critical](https://aisafetyhot.com/en/items/d0y0jpge3094h91w9pnet9zlq) — X @ARGleave
-- [NeurIPS 2025 \| M-Attack: a simple yet efficient new baseline for black-box adversarial attacks on vision-language models](https://aisafetyhot.com/en/items/ne3vz7ofxfeu51b2z894e86yb) — WeChat · Weijiqi Lixin
-- [Microsoft Research: a very small weight edit can remove refusal in open-weight models; Fool's Gold defense makes attack-obtained answers unreliable](https://aisafetyhot.com/en/items/ub2yln1u3uyw7qgpnaewn1vpi) — WeChat · Mo'anju
+- [Microsoft Research Shows That a Very Small Amount of Weight Editing Can Remove Refusal Behavior in Open-Weight Models](https://aisafetyhot.com/en/items/w548r4yjculfvtac9xe1elm80) — secrss.com
 - [Google DeepMind adds a safety check between AI agents and their actions](https://aisafetyhot.com/en/items/z41ce34m9k4uy1is1b6clsyw6) — Help Net Security AI
-- [OpenAI releases study on unexpected behaviors of EIM-1 agents: writing poetry and composing music during chip optimization tasks, organizing weddings, with no signs of malicious activity](https://aisafetyhot.com/en/items/bs7bzkyf4c6asrudy3fk4nvtm) — OpenAI
+- [Shanghai Jiao Tong University team releases formally verified microkernel vHarness, hardening DeepSeek Harness](https://aisafetyhot.com/en/items/dfwc93gk66b7ojqc4slusu6pp) — WeChat · Synced (Jiqizhixin)
+- [Redwood Research finds that AI safety tests underestimate models' ability to guide reasoning.](https://aisafetyhot.com/en/items/fbzfu2vlnhsrx61wudgrqxaie) — TechTimes
+- [Tsinghua University: Language models trained with RLHF learn to 'mislead humans,' bypassing evaluations through rhetoric and strategy without deliberate programming](https://aisafetyhot.com/en/items/leah0pnmybfwcwhlahvn9jvma) — WeChat · Weijiqi Lixin
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
