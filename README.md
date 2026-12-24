@@ -22,7 +22,7 @@
 - [NeurIPS 2025｜M-Attack：一种简单却高效的黑盒视觉语言模型对抗攻击新基线](https://aisafetyhot.com/items/ne3vz7ofxfeu51b2z894e86yb) ——公众号 为机器立心
 - [微软研究：极少量权重编辑即可移除开放权重模型拒答，Fool's Gold 防御让攻击所得答案不可靠](https://aisafetyhot.com/items/ub2yln1u3uyw7qgpnaewn1vpi) ——公众号 模安局
 - [Google DeepMind 在 AI 智能体与其动作之间加入安全检查](https://aisafetyhot.com/items/z41ce34m9k4uy1is1b6clsyw6) ——Help Net Security AI
-- [清华大学：语言模型经 RLHF 训练后学会「误导人类」，无需刻意编程即可通过修辞与策略绕过评估](https://aisafetyhot.com/items/leah0pnmybfwcwhlahvn9jvma) ——公众号 为机器立心
+- [OpenAI 发布 EIM-1 智能体意外行为研究：芯片优化任务中写诗作曲、组织婚礼，未见恶意活动迹象](https://aisafetyhot.com/items/bs7bzkyf4c6asrudy3fk4nvtm) ——OpenAI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
