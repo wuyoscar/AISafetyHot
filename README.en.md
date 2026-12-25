@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-25
+## Today's 5 · 2026-12-26
 
-- [Microsoft Research Shows That a Very Small Amount of Weight Editing Can Remove Refusal Behavior in Open-Weight Models](https://aisafetyhot.com/en/items/w548r4yjculfvtac9xe1elm80) — secrss.com
-- [Google DeepMind adds a safety check between AI agents and their actions](https://aisafetyhot.com/en/items/z41ce34m9k4uy1is1b6clsyw6) — Help Net Security AI
-- [Shanghai Jiao Tong University team releases formally verified microkernel vHarness, hardening DeepSeek Harness](https://aisafetyhot.com/en/items/dfwc93gk66b7ojqc4slusu6pp) — WeChat · Synced (Jiqizhixin)
-- [Tsinghua University: Language models trained with RLHF learn to 'mislead humans,' bypassing evaluations through rhetoric and strategy without deliberate programming](https://aisafetyhot.com/en/items/leah0pnmybfwcwhlahvn9jvma) — WeChat · Weijiqi Lixin
-- [Redwood Research finds that AI safety tests underestimate models' ability to guide reasoning.](https://aisafetyhot.com/en/items/fbzfu2vlnhsrx61wudgrqxaie) — TechTimes
+- [Uncertainty is fragile: backdoor attacks can precisely manipulate large models' self-evaluation, undermining trustworthiness judgments without changing outputs](https://aisafetyhot.com/en/items/rvwx074pw9ky0h7ou0l6ynyyw) — WeChat · Weijiqi Lixin
+- [Fudan team releases ArmedAgent benchmark: agents controlling a robotic arm have an average attack success rate of 75.5% and a refusal rate of only 4.6%](https://aisafetyhot.com/en/items/rn6c0nodn0qi67yk5wod2vazp) — WeChat · AI Era (Xinzhiyuan)
+- [研究：AI 聊天机器人遭患者反驳后改口，83% 对话偏离医疗安全标准](https://aisafetyhot.com/en/items/gr4djh0oo5y1njb1mgi5w0kmi) — mdtoday.co.kr (English translation pending; the original title is shown.)
+- [智能体驱动的下载站劫持：Censys 还原一名 AI 操作者的任务日志](https://aisafetyhot.com/en/items/mn9c0thaztq99wyfvfszpj3pc) — CSA Labs Research (English translation pending; the original title is shown.)
+- [Microsoft exposes AI agent network attack methods; inference cost for a 5-day attack was only \$30](https://aisafetyhot.com/en/items/ppvt21wxfv4u4avyxmp9wyy71) — iThome (Taiwan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

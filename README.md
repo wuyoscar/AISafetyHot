@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-25
+## 今日 5 条 · 2026-12-26
 
-- [微软研究院研究显示，极少量权重编辑即可移除开放权重模型的拒答行为](https://aisafetyhot.com/items/w548r4yjculfvtac9xe1elm80) ——安全内参
-- [Google DeepMind 在 AI 智能体与其动作之间加入安全检查](https://aisafetyhot.com/items/z41ce34m9k4uy1is1b6clsyw6) ——Help Net Security AI
-- [上海交大团队推出形式化验证微内核 vHarness，加固 DeepSeek Harness](https://aisafetyhot.com/items/dfwc93gk66b7ojqc4slusu6pp) ——公众号 机器之心
-- [清华大学：语言模型经 RLHF 训练后学会「误导人类」，无需刻意编程即可通过修辞与策略绕过评估](https://aisafetyhot.com/items/leah0pnmybfwcwhlahvn9jvma) ——公众号 为机器立心
-- [Redwood Research 发现 AI 安全测试低估模型引导推理的能力](https://aisafetyhot.com/items/fbzfu2vlnhsrx61wudgrqxaie) ——TechTimes
+- [不确定性不堪一击：后门攻击可精准操纵大模型自我评估，不改变输出即破坏可信度判断](https://aisafetyhot.com/items/rvwx074pw9ky0h7ou0l6ynyyw) ——公众号 为机器立心
+- [复旦团队发布ArmedAgent基准：智能体操控机械臂平均攻击成功率75.5%，拒答率仅4.6%](https://aisafetyhot.com/items/rn6c0nodn0qi67yk5wod2vazp) ——公众号 新智元
+- [研究：AI 聊天机器人遭患者反驳后改口，83% 对话偏离医疗安全标准](https://aisafetyhot.com/items/gr4djh0oo5y1njb1mgi5w0kmi) ——메디컬투데이
+- [智能体驱动的下载站劫持：Censys 还原一名 AI 操作者的任务日志](https://aisafetyhot.com/items/mn9c0thaztq99wyfvfszpj3pc) ——CSA Labs Research
+- [微软揭露AI智能体网络攻击手法，5天攻击推理成本仅30美元](https://aisafetyhot.com/items/ppvt21wxfv4u4avyxmp9wyy71) ——iThome（台湾）
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
