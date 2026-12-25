@@ -56,7 +56,7 @@
   {
     "arxivId": "2612.41397",
     "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-    "titleZh": "跨载体组合攻击：可插拔 LLM 智能体框架中的新型攻击面",
+    "titleZh": "跨载体组合攻击：可插拔 LLM 智能体运行框架中的新攻击面",
     "authors": [],
     "category": null,
     "selected": true,
@@ -74,7 +74,7 @@
   {
     "arxivId": "2612.41217",
     "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-    "titleZh": "你看不到的正是你运行的：AI 编码智能体中临时软件的安全分析",
+    "titleZh": "你看不到的正是你在运行的：AI 编码智能体中临时软件的安全分析",
     "authors": [],
     "category": null,
     "selected": true,
@@ -85,7 +85,7 @@
       "paper": "https://arxiv.org/abs/2612.41217",
       "aisafetyhot": "https://aisafetyhot.com/items/mqj0dtai1zfa6cnouv2k13a0p"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-24T16:31:16.000Z",
     "timelineAt": "2026-12-25T05:33:29.146Z",
     "discoveredAt": "2026-12-25T05:33:29.146Z"
   }

@@ -3,7 +3,7 @@
     "id": "cyjvcoln0g69h17xlu3omzxry",
     "arxivId": "2612.39352",
     "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
-    "titleEn": "BabelTox: A multilingual benchmark for tool poisoning defenses and where they fail",
+    "titleEn": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,17 +16,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 82,
+      "total": 83,
       "translated": 82,
-      "pending": 0,
-      "status": "complete"
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "m9mn8n8cl3z8zgjd0j4c18c3s",
     "arxivId": "2612.38785",
     "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
-    "titleEn": "Pruning wakes jailbreaks: Training-free pruning-activated backdoors in safety-aligned language models",
+    "titleEn": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,16 +40,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 93,
-      "translated": 93,
-      "pending": 0,
-      "status": "complete"
+      "translated": 91,
+      "pending": 2,
+      "status": "partial"
     }
   },
   {
     "id": "ctnwxy6bdrz5c04v4j5hex4tm",
     "arxivId": "2612.39070",
     "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
-    "titleEn": "Ghost Ablation Transfer: Harmless text from uncensored models removes refusal behavior in other models.",
+    "titleEn": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,9 +63,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 98,
-      "translated": 98,
-      "pending": 0,
-      "status": "complete"
+      "translated": 96,
+      "pending": 2,
+      "status": "partial"
     }
   },
   {
@@ -95,7 +95,7 @@
     "id": "r3td6q9rq0nkeuq5gvw8chm8x",
     "arxivId": "2612.38635",
     "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
-    "titleEn": "Safety lies in discernment, not refusal: Teaching large reasoning models to judge before acting",
+    "titleEn": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 92,
-      "translated": 92,
-      "pending": 0,
-      "status": "complete"
+      "total": 93,
+      "translated": 91,
+      "pending": 2,
+      "status": "partial"
     }
   }
 ]

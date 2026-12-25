@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 28,
-      "translated": 24,
-      "pending": 4,
+      "total": 93,
+      "translated": 63,
+      "pending": 30,
       "status": "partial"
     }
   },
@@ -39,9 +39,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 22,
-      "translated": 18,
-      "pending": 4,
+      "total": 89,
+      "translated": 61,
+      "pending": 28,
       "status": "partial"
     }
   },
@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 12,
-      "translated": 8,
-      "pending": 4,
+      "total": 57,
+      "translated": 27,
+      "pending": 30,
       "status": "partial"
     }
   },
@@ -85,9 +85,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 17,
-      "translated": 13,
-      "pending": 4,
+      "total": 70,
+      "translated": 40,
+      "pending": 30,
       "status": "partial"
     }
   },
@@ -102,15 +102,15 @@
       "paper": "https://arxiv.org/abs/2612.41217",
       "aisafetyhot": "https://aisafetyhot.com/en/items/mqj0dtai1zfa6cnouv2k13a0p"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-24T16:31:16.000Z",
     "timelineAt": "2026-12-25T05:33:29.146Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 3,
+      "total": 4,
       "translated": 0,
-      "pending": 3,
+      "pending": 4,
       "status": "original"
     }
   }
