@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Microsoft Research Shows That a Very Small Amount of Weight Editing Can Remove Refusal Behavior in Open-Weight Models](https://aisafetyhot.com/en/items/w548r4yjculfvtac9xe1elm80) — secrss.com
 - [Google DeepMind adds a safety check between AI agents and their actions](https://aisafetyhot.com/en/items/z41ce34m9k4uy1is1b6clsyw6) — Help Net Security AI
 - [Shanghai Jiao Tong University team releases formally verified microkernel vHarness, hardening DeepSeek Harness](https://aisafetyhot.com/en/items/dfwc93gk66b7ojqc4slusu6pp) — WeChat · Synced (Jiqizhixin)
-- [Redwood Research finds that AI safety tests underestimate models' ability to guide reasoning.](https://aisafetyhot.com/en/items/fbzfu2vlnhsrx61wudgrqxaie) — TechTimes
 - [Tsinghua University: Language models trained with RLHF learn to 'mislead humans,' bypassing evaluations through rhetoric and strategy without deliberate programming](https://aisafetyhot.com/en/items/leah0pnmybfwcwhlahvn9jvma) — WeChat · Weijiqi Lixin
+- [Redwood Research finds that AI safety tests underestimate models' ability to guide reasoning.](https://aisafetyhot.com/en/items/fbzfu2vlnhsrx61wudgrqxaie) — TechTimes
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

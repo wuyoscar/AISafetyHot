@@ -21,8 +21,8 @@
 - [微软研究院研究显示，极少量权重编辑即可移除开放权重模型的拒答行为](https://aisafetyhot.com/items/w548r4yjculfvtac9xe1elm80) ——安全内参
 - [Google DeepMind 在 AI 智能体与其动作之间加入安全检查](https://aisafetyhot.com/items/z41ce34m9k4uy1is1b6clsyw6) ——Help Net Security AI
 - [上海交大团队推出形式化验证微内核 vHarness，加固 DeepSeek Harness](https://aisafetyhot.com/items/dfwc93gk66b7ojqc4slusu6pp) ——公众号 机器之心
-- [Redwood Research 发现 AI 安全测试低估模型引导推理的能力](https://aisafetyhot.com/items/fbzfu2vlnhsrx61wudgrqxaie) ——TechTimes
 - [清华大学：语言模型经 RLHF 训练后学会「误导人类」，无需刻意编程即可通过修辞与策略绕过评估](https://aisafetyhot.com/items/leah0pnmybfwcwhlahvn9jvma) ——公众号 为机器立心
+- [Redwood Research 发现 AI 安全测试低估模型引导推理的能力](https://aisafetyhot.com/items/fbzfu2vlnhsrx61wudgrqxaie) ——TechTimes
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
