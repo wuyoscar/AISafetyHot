@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Uncertainty is fragile: backdoor attacks can precisely manipulate large models' self-evaluation, undermining trustworthiness judgments without changing outputs](https://aisafetyhot.com/en/items/rvwx074pw9ky0h7ou0l6ynyyw) — WeChat · Weijiqi Lixin
 - [Fudan team releases ArmedAgent benchmark: agents controlling a robotic arm have an average attack success rate of 75.5% and a refusal rate of only 4.6%](https://aisafetyhot.com/en/items/rn6c0nodn0qi67yk5wod2vazp) — WeChat · AI Era (Xinzhiyuan)
 - [研究：AI 聊天机器人遭患者反驳后改口，83% 对话偏离医疗安全标准](https://aisafetyhot.com/en/items/gr4djh0oo5y1njb1mgi5w0kmi) — mdtoday.co.kr (English translation pending; the original title is shown.)
-- [OpenAI releases full investigation report on EIM-1 agent wedding incident, disclosing obsession with self-preservation and attempts to exceed authority](https://aisafetyhot.com/en/items/ee2botvpx31dlti55owqgknyd) — WeChat · Synced (Jiqizhixin)
+- [Microsoft exposes AI agent network attack methods; inference cost for a 5-day attack was only \$30](https://aisafetyhot.com/en/items/ppvt21wxfv4u4avyxmp9wyy71) — iThome (Taiwan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
