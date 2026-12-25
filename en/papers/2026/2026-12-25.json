@@ -17,8 +17,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 93,
-      "translated": 63,
-      "pending": 30,
+      "translated": 61,
+      "pending": 32,
       "status": "partial"
     }
   },
@@ -39,9 +39,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 89,
-      "translated": 61,
-      "pending": 28,
+      "total": 96,
+      "translated": 67,
+      "pending": 29,
       "status": "partial"
     }
   },
@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 57,
+      "total": 58,
       "translated": 27,
-      "pending": 30,
+      "pending": 31,
       "status": "partial"
     }
   },
@@ -85,9 +85,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 70,
-      "translated": 40,
-      "pending": 30,
+      "total": 76,
+      "translated": 44,
+      "pending": 32,
       "status": "partial"
     }
   },
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 0,
-      "pending": 4,
-      "status": "original"
+      "total": 69,
+      "translated": 32,
+      "pending": 37,
+      "status": "partial"
     }
   }
 ]

@@ -3,7 +3,7 @@
     "id": "re7rwc8k2oao9gi5xn18zyva3",
     "arxivId": "2612.35476",
     "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-    "titleEn": "When models hold the scalpel: Breaking and locking LLM alignment in weight space",
+    "titleEn": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +16,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 74,
-      "translated": 74,
-      "pending": 0,
-      "status": "complete"
+      "total": 75,
+      "translated": 73,
+      "pending": 2,
+      "status": "partial"
     }
   },
   {
@@ -49,7 +49,7 @@
     "id": "jb5m7r4ih94h2y8xr0v88cfgq",
     "arxivId": "2612.34295",
     "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-    "titleEn": "Reasoning as Alibi: Introspective Blind Spots and Observer Collapse in Emergent AI Failure Devices",
+    "titleEn": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,10 +62,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 83,
-      "translated": 83,
-      "pending": 0,
-      "status": "complete"
+      "total": 82,
+      "translated": 75,
+      "pending": 7,
+      "status": "partial"
     }
   },
   {
@@ -95,7 +95,7 @@
     "id": "hxvp5v19s355lao5hgv2m64ex",
     "arxivId": "2612.31782",
     "title": "Prompt Injection That Survives Recovery in LLM Agents",
-    "titleEn": "Prompt injection that survives recovery in LLM agents",
+    "titleEn": "Prompt Injection That Survives Recovery in LLM Agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 69,
-      "translated": 69,
-      "pending": 0,
-      "status": "complete"
+      "total": 68,
+      "translated": 66,
+      "pending": 2,
+      "status": "partial"
     }
   }
 ]
