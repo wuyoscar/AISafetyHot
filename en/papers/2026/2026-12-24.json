@@ -17,8 +17,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 84,
-      "translated": 82,
-      "pending": 2,
+      "translated": 83,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -40,8 +40,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 94,
-      "translated": 90,
-      "pending": 4,
+      "translated": 91,
+      "pending": 3,
       "status": "partial"
     }
   },
@@ -86,8 +86,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 79,
-      "translated": 75,
-      "pending": 4,
+      "translated": 74,
+      "pending": 5,
       "status": "partial"
     }
   },
