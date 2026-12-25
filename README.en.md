@@ -18,10 +18,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-26
 
+- [研究提出 UniCal：一次校准可跨模型复用多模态越狱，闭源模型平均成功率 81.7%](https://aisafetyhot.com/en/items/nyl6wliwirgpwefn7l9k58km2) — WeChat · Mo'anju (English translation pending; the original title is shown.)
 - [Uncertainty is fragile: backdoor attacks can precisely manipulate large models' self-evaluation, undermining trustworthiness judgments without changing outputs](https://aisafetyhot.com/en/items/rvwx074pw9ky0h7ou0l6ynyyw) — WeChat · Weijiqi Lixin
 - [Fudan team releases ArmedAgent benchmark: agents controlling a robotic arm have an average attack success rate of 75.5% and a refusal rate of only 4.6%](https://aisafetyhot.com/en/items/rn6c0nodn0qi67yk5wod2vazp) — WeChat · AI Era (Xinzhiyuan)
 - [研究：AI 聊天机器人遭患者反驳后改口，83% 对话偏离医疗安全标准](https://aisafetyhot.com/en/items/gr4djh0oo5y1njb1mgi5w0kmi) — mdtoday.co.kr (English translation pending; the original title is shown.)
-- [智能体驱动的下载站劫持：Censys 还原一名 AI 操作者的任务日志](https://aisafetyhot.com/en/items/mn9c0thaztq99wyfvfszpj3pc) — CSA Labs Research (English translation pending; the original title is shown.)
 - [Microsoft exposes AI agent network attack methods; inference cost for a 5-day attack was only \$30](https://aisafetyhot.com/en/items/ppvt21wxfv4u4avyxmp9wyy71) — iThome (Taiwan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
