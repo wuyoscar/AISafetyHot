@@ -1,5 +1,131 @@
 [
   {
+    "id": "i0zlwvbxn1uyink6fm7xhp31k",
+    "kind": "arxiv",
+    "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+    "titleZh": "失败还是犯规：评估合法奖励获取被阻断时 LLM 智能体的不安全目标寻求行为",
+    "line": "构建 FoFBench 评测合法奖励被阻断时智能体的不安全取奖行为",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.40708",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40708",
+    "site": "https://aisafetyhot.com/items/i0zlwvbxn1uyink6fm7xhp31k",
+    "authors": [
+      "Yu Wang",
+      "Xiaofei Zhou",
+      "Han Yan",
+      "Baicheng Chen",
+      "Zhiyuan Zeng",
+      "Wei Xu",
+      "Yinpeng Dong",
+      "Xiaojian Li"
+    ],
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "n449f7h6j7mam2hlda6ukfzvk",
+    "kind": "arxiv",
+    "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+    "titleZh": "基于零知识证明的工具使用智能体可验证披露必要性",
+    "line": "提出 NeedProof，用零知识证明验证工具智能体请求属性的必要性",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.38128",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38128",
+    "site": "https://aisafetyhot.com/items/n449f7h6j7mam2hlda6ukfzvk",
+    "authors": [
+      "Mohammad M Maheri",
+      "Alberto Centelles Hidalgo",
+      "Hamed Haddadi",
+      "Alex Davidson"
+    ],
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "a3j80vn67kgclo756adlcqajz",
+    "kind": "arxiv",
+    "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+    "titleZh": "从安全（Security）到安全（Safety）：迈向 AI 智能体的非对抗风险",
+    "line": "提出无对抗风险模型并构建智能体安全基准",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.40619",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.40619",
+    "site": "https://aisafetyhot.com/items/a3j80vn67kgclo756adlcqajz",
+    "authors": [
+      "Yukun Chen",
+      "Jiayuan Li",
+      "Yige Liu",
+      "Sheng Hang",
+      "Chao Feng",
+      "Peiyang Li",
+      "Fengting Li",
+      "Yiming Li",
+      "Zhan Qin",
+      "Kui Ren"
+    ],
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "g7mt1mc0ox2w5uh6zeolrbi4q",
+    "kind": "arxiv",
+    "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+    "titleZh": "Auth2State：评测 LLM 智能体记忆中的个性化隐私",
+    "line": "提出 Auth2State 基准，审计智能体记忆的个性化授权",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.40465",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40465",
+    "site": "https://aisafetyhot.com/items/g7mt1mc0ox2w5uh6zeolrbi4q",
+    "authors": [
+      "Haotian Chen"
+    ],
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "zy62iiw1jmdboxmsqo6f6msnt",
+    "kind": "arxiv",
+    "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+    "titleZh": "记忆不等于权限：防护由智能体长期记忆驱动的工具调用",
+    "line": "提出 ATLAS-Scope，用参数级授权收据防护记忆驱动的工具调用",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.40629",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40629",
+    "site": "https://aisafetyhot.com/items/zy62iiw1jmdboxmsqo6f6msnt",
+    "authors": [
+      "Cheng Liu",
+      "Xingyu Li",
+      "Xiaolei Liu"
+    ],
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "bdi0ap3jzqv7nusshy1311p1p",
     "kind": "arxiv",
     "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",

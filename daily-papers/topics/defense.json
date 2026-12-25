@@ -1,5 +1,60 @@
 [
   {
+    "id": "ohl1wq2f0apd2jr9dtb38jkhw",
+    "kind": "arxiv",
+    "title": "Are Images Necessary for Visual Safety Alignment?",
+    "titleZh": "视觉安全对齐需要图像吗？",
+    "line": "提出纯文本视觉安全对齐方法，用文本描述训练 VLM 安全回应",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.40825",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40825",
+    "site": "https://aisafetyhot.com/items/ohl1wq2f0apd2jr9dtb38jkhw",
+    "authors": [
+      "Langqi Yang",
+      "Tianhang Zheng",
+      "Yuhan Li",
+      "Kedong Xiu",
+      "Mengnan Zhao",
+      "Youbang Sun",
+      "Qiaosheng Zhang",
+      "Chaochao Lu",
+      "Zhan Qin",
+      "Kui Ren"
+    ],
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "o4iwmeconlk9fayirj6vwldc4",
+    "kind": "arxiv",
+    "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+    "titleZh": "QSPrompt：用于视觉语言模型越狱防御的商谱软提示",
+    "line": "提出商谱风险画像生成输入自适应软提示，防御视觉语言模型越狱",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.40649",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40649",
+    "site": "https://aisafetyhot.com/items/o4iwmeconlk9fayirj6vwldc4",
+    "authors": [
+      "Ziyang Dou",
+      "Ao Liu",
+      "Linjing Li",
+      "Haoran Ou",
+      "Beibei Li"
+    ],
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "hp46y6tm464lvj5f1anb814dd",
     "kind": "arxiv",
     "title": "Self-Distillation for Multi-Objective Alignment",
