@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.39943",
+    "title": "Inference-Time Attention Manipulation",
+    "titleZh": "推理时注意力操纵",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39943",
+      "aisafetyhot": "https://aisafetyhot.com/items/jmfh60a7znn8i4b9rxuxex3qs"
+    },
+    "publishedAt": "2026-12-23T20:36:36.000Z",
+    "timelineAt": "2026-12-25T05:33:27.825Z",
+    "discoveredAt": "2026-12-25T05:33:27.825Z"
+  },
+  {
+    "arxivId": "2612.40277",
+    "title": "Improving Attacks on Agents with Adversarial Decision Support",
+    "titleZh": "用对抗决策支持改进对智能体的攻击",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40277",
+      "aisafetyhot": "https://aisafetyhot.com/items/ge9ngo9cnwpqukdeoha7uh5hq"
+    },
+    "publishedAt": "2026-12-24T04:10:04.000Z",
+    "timelineAt": "2026-12-25T05:33:27.843Z",
+    "discoveredAt": "2026-12-25T05:33:27.843Z"
+  },
+  {
+    "arxivId": "2612.39844",
+    "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+    "titleZh": "DiffScope：对编码智能体运行框架中过度积极行为的差分测试",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39844",
+      "aisafetyhot": "https://aisafetyhot.com/items/m3paghixmcmbg1x9usl6s3l2x"
+    },
+    "publishedAt": "2026-12-23T19:11:34.000Z",
+    "timelineAt": "2026-12-25T05:33:28.263Z",
+    "discoveredAt": "2026-12-25T05:33:28.263Z"
+  },
+  {
+    "arxivId": "2612.41397",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "titleZh": "跨载体组合攻击：可插拔 LLM 智能体框架中的新型攻击面",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41397",
+      "aisafetyhot": "https://aisafetyhot.com/items/bzvzsecwkfbl1t6m839oiwcjx"
+    },
+    "publishedAt": "2026-12-24T18:37:23.000Z",
+    "timelineAt": "2026-12-25T05:33:28.472Z",
+    "discoveredAt": "2026-12-25T05:33:28.472Z"
+  },
+  {
+    "arxivId": "2612.41217",
+    "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "titleZh": "你看不到的正是你运行的：AI 编码智能体中临时软件的安全分析",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41217",
+      "aisafetyhot": "https://aisafetyhot.com/items/mqj0dtai1zfa6cnouv2k13a0p"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-25T05:33:29.146Z",
+    "discoveredAt": "2026-12-25T05:33:29.146Z"
+  }
+]

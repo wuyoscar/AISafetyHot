@@ -1,0 +1,117 @@
+[
+  {
+    "id": "jmfh60a7znn8i4b9rxuxex3qs",
+    "arxivId": "2612.39943",
+    "title": "Inference-Time Attention Manipulation",
+    "titleEn": "Inference-Time Attention Manipulation",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39943",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/jmfh60a7znn8i4b9rxuxex3qs"
+    },
+    "publishedAt": "2026-12-23T20:36:36.000Z",
+    "timelineAt": "2026-12-25T05:33:27.825Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 28,
+      "translated": 24,
+      "pending": 4,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "ge9ngo9cnwpqukdeoha7uh5hq",
+    "arxivId": "2612.40277",
+    "title": "Improving Attacks on Agents with Adversarial Decision Support",
+    "titleEn": "Improving Attacks on Agents with Adversarial Decision Support",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40277",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ge9ngo9cnwpqukdeoha7uh5hq"
+    },
+    "publishedAt": "2026-12-24T04:10:04.000Z",
+    "timelineAt": "2026-12-25T05:33:27.843Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 22,
+      "translated": 18,
+      "pending": 4,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "m3paghixmcmbg1x9usl6s3l2x",
+    "arxivId": "2612.39844",
+    "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+    "titleEn": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39844",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/m3paghixmcmbg1x9usl6s3l2x"
+    },
+    "publishedAt": "2026-12-23T19:11:34.000Z",
+    "timelineAt": "2026-12-25T05:33:28.263Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 12,
+      "translated": 8,
+      "pending": 4,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "bzvzsecwkfbl1t6m839oiwcjx",
+    "arxivId": "2612.41397",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "titleEn": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41397",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/bzvzsecwkfbl1t6m839oiwcjx"
+    },
+    "publishedAt": "2026-12-24T18:37:23.000Z",
+    "timelineAt": "2026-12-25T05:33:28.472Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 17,
+      "translated": 13,
+      "pending": 4,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "mqj0dtai1zfa6cnouv2k13a0p",
+    "arxivId": "2612.41217",
+    "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "titleEn": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41217",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/mqj0dtai1zfa6cnouv2k13a0p"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-25T05:33:29.146Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 3,
+      "translated": 0,
+      "pending": 3,
+      "status": "original"
+    }
+  }
+]
