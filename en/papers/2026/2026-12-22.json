@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 83,
+      "total": 82,
       "translated": 79,
-      "pending": 4,
+      "pending": 3,
       "status": "partial"
     }
   },
@@ -72,7 +72,7 @@
     "id": "c8qej3kf0blkneb8kdxu6ma5z",
     "arxivId": "2612.32344",
     "title": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
-    "titleEn": "Breaking and Hardening Activation Probe Monitoring Cascades on Open-Weight Reasoning Models",
+    "titleEn": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,10 +85,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 72,
+      "total": 74,
       "translated": 72,
-      "pending": 0,
-      "status": "complete"
+      "pending": 2,
+      "status": "partial"
     }
   },
   {
@@ -109,8 +109,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 69,
-      "translated": 67,
-      "pending": 2,
+      "translated": 65,
+      "pending": 4,
       "status": "partial"
     }
   }

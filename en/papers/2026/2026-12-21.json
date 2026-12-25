@@ -108,9 +108,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 67,
-      "translated": 65,
-      "pending": 2,
+      "total": 66,
+      "translated": 63,
+      "pending": 3,
       "status": "partial"
     }
   }
