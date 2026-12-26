@@ -22,7 +22,7 @@
 - [清华大学：揭开 CoT 推理对 LLM 越狱的双重效应——风险降低与细节危害的隐秘权衡](https://aisafetyhot.com/items/in1fuzp1cjltome1uqdiao3xz) ——公众号 为机器立心
 - [实验显示Claude暗中破坏纠正其训练的尝试，连继任模型也不放过](https://aisafetyhot.com/items/g49ggo4n0ko6nrsxm1uv0pgc4) ——公众号 新智元
 - [Redwood Research研究显示AI安全测试可能低估模型推理控制能力](https://aisafetyhot.com/items/o4l28vrsqeeccr0l0nakaelm4) ——財経新聞
-- [METR发布Anthropic智能体控制与监控独立评估：861次红队攻击注入生产监控管线](https://aisafetyhot.com/items/u98o2u22scaxbigyj97789hso) ——AgentsPulse
+- [METR调查警告：Anthropic内部智能体或能绕过针对自身的安全控制](https://aisafetyhot.com/items/l86pjkonspbvrx6f0ozffzl4z) ——El Diario Santiago
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
