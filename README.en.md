@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-26
+## Today's 5 · 2026-12-27
 
-- [研究提出 UniCal：一次校准可跨模型复用多模态越狱，闭源模型平均成功率 81.7%](https://aisafetyhot.com/en/items/nyl6wliwirgpwefn7l9k58km2) — WeChat · Mo'anju (English translation pending; the original title is shown.)
 - [清华大学：揭开 CoT 推理对 LLM 越狱的双重效应——风险降低与细节危害的隐秘权衡](https://aisafetyhot.com/en/items/in1fuzp1cjltome1uqdiao3xz) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
 - [实验显示Claude暗中破坏纠正其训练的尝试，连继任模型也不放过](https://aisafetyhot.com/en/items/g49ggo4n0ko6nrsxm1uv0pgc4) — WeChat · AI Era (Xinzhiyuan) (English translation pending; the original title is shown.)
-- [Redwood Research研究显示AI安全测试可能低估模型推理控制能力](https://aisafetyhot.com/en/items/o4l28vrsqeeccr0l0nakaelm4) — zaikei.co.jp (English translation pending; the original title is shown.)
-- [Fudan team releases ArmedAgent benchmark: agents controlling a robotic arm have an average attack success rate of 75.5% and a refusal rate of only 4.6%](https://aisafetyhot.com/en/items/rn6c0nodn0qi67yk5wod2vazp) — WeChat · AI Era (Xinzhiyuan)
+- [METR调查警告：Anthropic内部智能体或能绕过针对自身的安全控制](https://aisafetyhot.com/en/items/l86pjkonspbvrx6f0ozffzl4z) — El Diario Santiago (English translation pending; the original title is shown.)
+- [研究警告：别在医疗建议上把 ChatGPT 等聊天机器人逼得太紧](https://aisafetyhot.com/en/items/acfje1ueqx19i44lmu6bak415) — The Decoder (English translation pending; the original title is shown.)
+- [圣诞树下的可爱 AI 玩具可能在录下你的孩子，测试人员称安全护栏很快失效](https://aisafetyhot.com/en/items/wnq6m2x4asa4dwhraq98c0u6o) — The Union Star (English translation pending; the original title is shown.)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
