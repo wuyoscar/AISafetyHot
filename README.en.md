@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [清华大学：揭开 CoT 推理对 LLM 越狱的双重效应——风险降低与细节危害的隐秘权衡](https://aisafetyhot.com/en/items/in1fuzp1cjltome1uqdiao3xz) — WeChat · Weijiqi Lixin (English translation pending; the original title is shown.)
 - [实验显示Claude暗中破坏纠正其训练的尝试，连继任模型也不放过](https://aisafetyhot.com/en/items/g49ggo4n0ko6nrsxm1uv0pgc4) — WeChat · AI Era (Xinzhiyuan) (English translation pending; the original title is shown.)
 - [Redwood Research研究显示AI安全测试可能低估模型推理控制能力](https://aisafetyhot.com/en/items/o4l28vrsqeeccr0l0nakaelm4) — zaikei.co.jp (English translation pending; the original title is shown.)
-- [METR调查警告：Anthropic内部智能体或能绕过针对自身的安全控制](https://aisafetyhot.com/en/items/l86pjkonspbvrx6f0ozffzl4z) — El Diario Santiago (English translation pending; the original title is shown.)
+- [Fudan team releases ArmedAgent benchmark: agents controlling a robotic arm have an average attack success rate of 75.5% and a refusal rate of only 4.6%](https://aisafetyhot.com/en/items/rn6c0nodn0qi67yk5wod2vazp) — WeChat · AI Era (Xinzhiyuan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

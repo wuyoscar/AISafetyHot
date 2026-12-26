@@ -1,5 +1,28 @@
 [
   {
+    "id": "unbzihe756vtsba23xzp3w7ys",
+    "kind": "arxiv",
+    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+    "titleZh": "面向 LLM 的策略驱动自动化红队测试框架",
+    "line": "提出四阶段自动化红队框架 PARF 并比较四种交互策略",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.39937",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39937",
+    "site": "https://aisafetyhot.com/items/unbzihe756vtsba23xzp3w7ys",
+    "authors": [
+      "Goran Piskachev",
+      "Christophe Dupuy",
+      "Yao Ma"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "nqgl6zhbep9zlp5ofzex4vhco",
     "kind": "arxiv",
     "title": "Positional Inference for Stronger Attacks on Language Models",

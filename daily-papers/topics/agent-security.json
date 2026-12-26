@@ -1,5 +1,105 @@
 [
   {
+    "id": "m3paghixmcmbg1x9usl6s3l2x",
+    "kind": "arxiv",
+    "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+    "titleZh": "DiffScope：对编码智能体运行框架中过度积极行为的差分测试",
+    "line": "提出差分测试框架，按实际效果检测编码智能体运行框架的越权行为",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.39844",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39844",
+    "site": "https://aisafetyhot.com/items/m3paghixmcmbg1x9usl6s3l2x",
+    "authors": [
+      "Yubin Qu",
+      "Ying Zhang",
+      "Gelei Deng",
+      "Yuekang Li",
+      "Yanjun Zhang",
+      "Leo Yu Zhang",
+      "Yi Liu"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "vagtoq8kp43kgf63hnzf4xgku",
+    "kind": "arxiv",
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "titleZh": "断连智能体何时可以行动？陈旧状态下的预算化策略租约与安全弃权",
+    "line": "提出预算化策略租约与三值授权门，判定断连智能体动作",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.41317",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.41317",
+    "site": "https://aisafetyhot.com/items/vagtoq8kp43kgf63hnzf4xgku",
+    "authors": [
+      "Muralidhar Kurni",
+      "Ramesh Krishnamaneni"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "zhragxrrbezsle079njcf25e4",
+    "kind": "arxiv",
+    "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+    "titleZh": "基于结果的强化学习在工具使用智能体中低估了核查证据与拒绝罕见禁止行为",
+    "line": "提出配对权限任务与 twin replay 训练工具智能体核查证据并拒绝越权",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.40924",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40924",
+    "site": "https://aisafetyhot.com/items/zhragxrrbezsle079njcf25e4",
+    "authors": [
+      "Yannick Limmer"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "i3nwicn73wrcmo0zvwh7g6eok",
+    "kind": "arxiv",
+    "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+    "titleZh": "超越目标分数优化：临床 AI 智能体的安全门控递归自我改进",
+    "line": "提出安全门控的递归自我改进方法，修复临床智能体程序",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.41292",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.41292",
+    "site": "https://aisafetyhot.com/items/i3nwicn73wrcmo0zvwh7g6eok",
+    "authors": [
+      "Suyang Xi",
+      "Songtao Hu",
+      "Shansong Wang",
+      "Mojtaba Safari",
+      "Mingzhe Hu",
+      "Qiyi Xie",
+      "Chenxi Yang",
+      "Luke del Balzo",
+      "Zhaolin Chen",
+      "Xiaofeng Yang"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "i0zlwvbxn1uyink6fm7xhp31k",
     "kind": "arxiv",
     "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",

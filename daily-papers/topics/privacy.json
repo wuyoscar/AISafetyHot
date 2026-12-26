@@ -1,5 +1,27 @@
 [
   {
+    "id": "icml:2026:HDBpda5Vih",
+    "kind": "conference",
+    "title": "Efficient privacy loss accounting for subsampling and random allocation",
+    "titleZh": "子采样与随机分配的高效隐私损失核算",
+    "line": "证明随机分配采样方案的隐私损失分布可高效计算，应用于高斯机制时其隐私-效用权衡不劣于Poisson子采样，且更适合DP-SGD训练。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=HDBpda5Vih",
+    "site": null,
+    "authors": [
+      "Vitaly Feldman",
+      "Moshe Shenfeld"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "neurips:2026:4UOY7tvEhc",
     "kind": "conference",
     "title": "On the Fragility of Latent Knowledge: Layer-wise Influence under Unlearning in Large Language Model",

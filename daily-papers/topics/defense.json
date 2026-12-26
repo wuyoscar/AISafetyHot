@@ -1,5 +1,51 @@
 [
   {
+    "id": "k5110xbgthqkfeimxaulezo4w",
+    "kind": "arxiv",
+    "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+    "titleZh": "面向多模态工具使用智能体的校准拒答优化",
+    "line": "提出 Rotus 强化学习后训练，校准多模态工具智能体的拒答",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.40753",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40753",
+    "site": "https://aisafetyhot.com/items/k5110xbgthqkfeimxaulezo4w",
+    "authors": [
+      "Hyemin Boo",
+      "Yeongeun Byeon",
+      "Jiyoung Lee"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "ie9stq3jidefj9qec05iphh8w",
+    "kind": "arxiv",
+    "title": "Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation",
+    "titleZh": "通过测试时自适应实现对抗多轮攻击的鲁棒 LLM 遗忘",
+    "line": "提出 TWICE，用泄漏检测器触发测试时 LoRA 适应抵御多轮遗忘攻击",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.40435",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40435",
+    "site": "https://aisafetyhot.com/items/ie9stq3jidefj9qec05iphh8w",
+    "authors": [
+      "Jingwen Pu",
+      "Wentao Tang",
+      "Fei Ye"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "ohl1wq2f0apd2jr9dtb38jkhw",
     "kind": "arxiv",
     "title": "Are Images Necessary for Visual Safety Alignment?",

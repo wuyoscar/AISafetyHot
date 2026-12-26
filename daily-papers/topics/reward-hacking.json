@@ -1,5 +1,26 @@
 [
   {
+    "id": "zxutmh1bmbgpdrur4hopc5wpg",
+    "kind": "arxiv",
+    "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+    "titleZh": "相同轨迹，相反结果：用反事实工具审计成功的智能体轨迹",
+    "line": "用反事实工具审计智能体成功轨迹中的虚假成功",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "arXiv 2612.40487",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40487",
+    "site": "https://aisafetyhot.com/items/zxutmh1bmbgpdrur4hopc5wpg",
+    "authors": [
+      "Ziliang Zhang"
+    ],
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "neurips:2026:AFrqAcX9ti",
     "kind": "conference",
     "title": "Imperfect World Models are Exploitable",
