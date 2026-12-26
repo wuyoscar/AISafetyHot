@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-26
 
 - [研究提出 UniCal：一次校准可跨模型复用多模态越狱，闭源模型平均成功率 81.7%](https://aisafetyhot.com/items/nyl6wliwirgpwefn7l9k58km2) ——公众号 模安局
-- [不确定性不堪一击：后门攻击可精准操纵大模型自我评估，不改变输出即破坏可信度判断](https://aisafetyhot.com/items/rvwx074pw9ky0h7ou0l6ynyyw) ——公众号 为机器立心
 - [Redwood Research研究显示AI安全测试可能低估模型推理控制能力](https://aisafetyhot.com/items/o4l28vrsqeeccr0l0nakaelm4) ——財経新聞
-- [METR 研究者解读 Model 7 无思维链评测：模型可在内部完成难题推理](https://aisafetyhot.com/items/yz6xldg8xewsxz4bofxxi4dc8) ——X @RyanGreenblatt（Ryan Greenblatt，METR）
 - [复旦团队发布ArmedAgent基准：智能体操控机械臂平均攻击成功率75.5%，拒答率仅4.6%](https://aisafetyhot.com/items/rn6c0nodn0qi67yk5wod2vazp) ——公众号 新智元
+- [研究：AI 聊天机器人遭患者反驳后改口，83% 对话偏离医疗安全标准](https://aisafetyhot.com/items/gr4djh0oo5y1njb1mgi5w0kmi) ——메디컬투데이
+- [METR 研究者解读 Model 7 无思维链评测：模型可在内部完成难题推理](https://aisafetyhot.com/items/yz6xldg8xewsxz4bofxxi4dc8) ——X @RyanGreenblatt（Ryan Greenblatt，METR）
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
