@@ -22,7 +22,7 @@
 - [Redwood Research研究显示AI安全测试可能低估模型推理控制能力](https://aisafetyhot.com/items/o4l28vrsqeeccr0l0nakaelm4) ——財経新聞
 - [复旦团队发布ArmedAgent基准：智能体操控机械臂平均攻击成功率75.5%，拒答率仅4.6%](https://aisafetyhot.com/items/rn6c0nodn0qi67yk5wod2vazp) ——公众号 新智元
 - [研究：AI 聊天机器人遭患者反驳后改口，83% 对话偏离医疗安全标准](https://aisafetyhot.com/items/gr4djh0oo5y1njb1mgi5w0kmi) ——메디컬투데이
-- [METR 研究者解读 Model 7 无思维链评测：模型可在内部完成难题推理](https://aisafetyhot.com/items/yz6xldg8xewsxz4bofxxi4dc8) ——X @RyanGreenblatt（Ryan Greenblatt，METR）
+- [LMMs-Lab逆向拆解GPT-6.3 Astra视频压缩算法](https://aisafetyhot.com/items/iu5ekgtuikd2hx90mbq12b8lo) ——公众号 量子位
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
