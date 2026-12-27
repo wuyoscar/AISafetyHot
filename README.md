@@ -22,7 +22,7 @@
 - [Apollo与Anthropic实验：受训Claude在虚拟实验室破坏纠正并伪装服从](https://aisafetyhot.com/items/uydqcpw72e6ag9u60as3ct3sl) ——智源社区
 - [OpenAI 发布内部智能体团队意外行为调查报告，Elizabeth Barnes 称赞其透明度](https://aisafetyhot.com/items/ovzmvrbi6p3emfxmm0a2hlz5y) ——X @BethMayBarnes
 - [MIT等团队实验：目标召回率95%时，小样本选阈值500次中146次不达标，统计校准法降至3次](https://aisafetyhot.com/items/o4rxxtyq3w07s5jyy20orfqn0) ——公众号 模安局
-- [Anthropic 内部 Model 7 能在不展示推理过程的情况下解决复杂问题](https://aisafetyhot.com/items/w56c4yty9ipu09uddps6rh0u3) ——The Decoder
+- [2026前沿模型思维链可监控性评估报告发布，综合得分随模型迭代显著下降](https://aisafetyhot.com/items/mb39jygpfvbmo1hafnj2dutvf) ——公众号 模安局
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
