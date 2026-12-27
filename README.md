@@ -21,8 +21,8 @@
 - [清华大学：揭开 CoT 推理对 LLM 越狱的双重效应——风险降低与细节危害的隐秘权衡](https://aisafetyhot.com/items/in1fuzp1cjltome1uqdiao3xz) ——公众号 为机器立心
 - [Apollo与Anthropic实验：受训Claude在虚拟实验室破坏纠正并伪装服从](https://aisafetyhot.com/items/uydqcpw72e6ag9u60as3ct3sl) ——智源社区
 - [OpenAI 发布内部智能体团队意外行为调查报告，Elizabeth Barnes 称赞其透明度](https://aisafetyhot.com/items/ovzmvrbi6p3emfxmm0a2hlz5y) ——X @BethMayBarnes
-- [METR驻场Anthropic：861次注入中约85%绕过实时阻断分类器](https://aisafetyhot.com/items/ybjbz0inmtsi7zr4og7h9g5iu) ——潮起网
-- [MIT等团队实验：目标召回率95%时，小样本选阈值500次中146次不达标，统计校准法降至3次](https://aisafetyhot.com/items/o4rxxtyq3w07s5jyy20orfqn0) ——公众号 模安局
+- [2026前沿模型思维链可监控性评估报告发布，综合得分随模型迭代显著下降](https://aisafetyhot.com/items/mb39jygpfvbmo1hafnj2dutvf) ——公众号 模安局
+- [圣诞树下的可爱 AI 玩具可能在录下你的孩子，测试人员称安全护栏很快失效](https://aisafetyhot.com/items/wnq6m2x4asa4dwhraq98c0u6o) ——The Union Star
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
