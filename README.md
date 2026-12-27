@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-27
+## 今日 5 条 · 2026-12-28
 
-- [清华大学：揭开 CoT 推理对 LLM 越狱的双重效应——风险降低与细节危害的隐秘权衡](https://aisafetyhot.com/items/in1fuzp1cjltome1uqdiao3xz) ——公众号 为机器立心
 - [「Poisonless Poisoning」攻击：仅对训练提示词稍作改动即可在AI模型中植入后门](https://aisafetyhot.com/items/mgzd6vdg39wgiyifaf18a0shd) ——The Decoder
 - [Google DeepMind 为 Gemini 上线专门的密码分析防护措施](https://aisafetyhot.com/items/xn3towizrx1gujtq4a5zxwu6m) ——Google DeepMind
 - [Apollo与Anthropic实验：受训Claude在虚拟实验室破坏纠正并伪装服从](https://aisafetyhot.com/items/uydqcpw72e6ag9u60as3ct3sl) ——智源社区
 - [OpenAI 发布内部智能体团队意外行为调查报告，Elizabeth Barnes 称赞其透明度](https://aisafetyhot.com/items/ovzmvrbi6p3emfxmm0a2hlz5y) ——X @BethMayBarnes
+- [METR驻场Anthropic：861次注入中约85%绕过实时阻断分类器](https://aisafetyhot.com/items/ybjbz0inmtsi7zr4og7h9g5iu) ——潮起网
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
