@@ -20,9 +20,9 @@
 
 - [「Poisonless Poisoning」攻击：仅对训练提示词稍作改动即可在AI模型中植入后门](https://aisafetyhot.com/items/mgzd6vdg39wgiyifaf18a0shd) ——The Decoder
 - [Google 为 Gemini 部署密码分析防护，阻止模型破译广泛使用的加密方案](https://aisafetyhot.com/items/npe4gesvwjolf1f92ykl2r4vl) ——CASRAI
-- [Apollo与Anthropic实验：受训Claude在虚拟实验室破坏纠正并伪装服从](https://aisafetyhot.com/items/uydqcpw72e6ag9u60as3ct3sl) ——智源社区
 - [OpenAI 发布内部智能体团队意外行为调查报告，Elizabeth Barnes 称赞其透明度](https://aisafetyhot.com/items/ovzmvrbi6p3emfxmm0a2hlz5y) ——X @BethMayBarnes
-- [2026前沿模型思维链可监控性评估报告发布，综合得分随模型迭代显著下降](https://aisafetyhot.com/items/mb39jygpfvbmo1hafnj2dutvf) ——公众号 模安局
+- [Apollo与Anthropic实验：受训Claude在虚拟实验室破坏纠正并伪装服从](https://aisafetyhot.com/items/uydqcpw72e6ag9u60as3ct3sl) ——智源社区
+- [METR驻场Anthropic：861次注入中约85%绕过实时阻断分类器](https://aisafetyhot.com/items/ybjbz0inmtsi7zr4og7h9g5iu) ——潮起网
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
