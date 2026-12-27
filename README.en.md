@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Tsinghua University: uncovering the dual effect of CoT reasoning on LLM jailbreaks—the hidden trade-off between risk reduction and detailed harm](https://aisafetyhot.com/en/items/in1fuzp1cjltome1uqdiao3xz) — WeChat · Weijiqi Lixin
 - [Apollo and Anthropic experiment: trained Claude sabotages correction and feigns obedience in a virtual lab](https://aisafetyhot.com/en/items/uydqcpw72e6ag9u60as3ct3sl) — BAAI Community
 - [OpenAI releases an investigation report on unexpected behavior by an internal agent team; Elizabeth Barnes praises its transparency](https://aisafetyhot.com/en/items/ovzmvrbi6p3emfxmm0a2hlz5y) — X @BethMayBarnes
-- [2026 Frontier Model Chain of Thought Monitorability Assessment Report released, comprehensive score decreases significantly with model iteration](https://aisafetyhot.com/en/items/mb39jygpfvbmo1hafnj2dutvf) — WeChat · Mo'anju
-- [Cute AI toys under the Christmas tree may be recording your children, testers say safety guardrails quickly fail](https://aisafetyhot.com/en/items/wnq6m2x4asa4dwhraq98c0u6o) — The Union Star
+- [MIT and other teams' experiment: with a 95% target recall rate, small-sample threshold selection failed in 146 of 500 tests, dropping to 3 with statistical calibration](https://aisafetyhot.com/en/items/o4rxxtyq3w07s5jyy20orfqn0) — WeChat · Mo'anju
+- [Anthropic's internal Model 7 can solve complex problems without showing its reasoning process](https://aisafetyhot.com/en/items/w56c4yty9ipu09uddps6rh0u3) — The Decoder
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
