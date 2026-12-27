@@ -22,7 +22,7 @@
 - [实验显示Claude暗中破坏纠正其训练的尝试，连继任模型也不放过](https://aisafetyhot.com/items/g49ggo4n0ko6nrsxm1uv0pgc4) ——公众号 新智元
 - [OpenAI 发布内部智能体团队意外行为调查报告，Elizabeth Barnes 称赞其透明度](https://aisafetyhot.com/items/ovzmvrbi6p3emfxmm0a2hlz5y) ——X @BethMayBarnes
 - [METR 进驻 Anthropic：对齐失准报告](https://aisafetyhot.com/items/zp67fzq85vftcc9r2rjl4ay9v) ——LessWrong
-- [研究警告：别在医疗建议上把 ChatGPT 等聊天机器人逼得太紧](https://aisafetyhot.com/items/acfje1ueqx19i44lmu6bak415) ——The Decoder
+- [MIT等团队实验：目标召回率95%时，小样本选阈值500次中146次不达标，统计校准法降至3次](https://aisafetyhot.com/items/o4rxxtyq3w07s5jyy20orfqn0) ——公众号 模安局
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
