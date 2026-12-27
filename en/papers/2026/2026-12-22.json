@@ -17,8 +17,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 75,
-      "translated": 73,
-      "pending": 2,
+      "translated": 74,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -86,8 +86,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 73,
-      "translated": 71,
-      "pending": 2,
+      "translated": 72,
+      "pending": 1,
       "status": "partial"
     }
   },

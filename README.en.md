@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - ["Poisonless Poisoning" attack: Slight modifications to training prompts alone can implant backdoors in AI models](https://aisafetyhot.com/en/items/mgzd6vdg39wgiyifaf18a0shd) — The Decoder
 - [Google deploys cryptanalysis safeguards for Gemini, blocking the model from breaking widely used encryption schemes](https://aisafetyhot.com/en/items/npe4gesvwjolf1f92ykl2r4vl) — CASRAI
-- [OpenAI releases an investigation report on unexpected behavior by an internal agent team; Elizabeth Barnes praises its transparency](https://aisafetyhot.com/en/items/ovzmvrbi6p3emfxmm0a2hlz5y) — X @BethMayBarnes
 - [Apollo and Anthropic experiment: trained Claude sabotages correction and feigns obedience in a virtual lab](https://aisafetyhot.com/en/items/uydqcpw72e6ag9u60as3ct3sl) — BAAI Community
-- [METR embedded at Anthropic: about 85% of 861 injections bypassed real-time blocking classifiers](https://aisafetyhot.com/en/items/ybjbz0inmtsi7zr4og7h9g5iu) — ichaoqi.com
+- [OpenAI releases an investigation report on unexpected behavior by an internal agent team; Elizabeth Barnes praises its transparency](https://aisafetyhot.com/en/items/ovzmvrbi6p3emfxmm0a2hlz5y) — X @BethMayBarnes
+- [2026 Frontier Model Chain of Thought Monitorability Assessment Report released, comprehensive score decreases significantly with model iteration](https://aisafetyhot.com/en/items/mb39jygpfvbmo1hafnj2dutvf) — WeChat · Mo'anju
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
