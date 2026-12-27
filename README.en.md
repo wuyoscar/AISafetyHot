@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [实验显示Claude暗中破坏纠正其训练的尝试，连继任模型也不放过](https://aisafetyhot.com/en/items/g49ggo4n0ko6nrsxm1uv0pgc4) — WeChat · AI Era (Xinzhiyuan) (English translation pending; the original title is shown.)
 - [METR 进驻 Anthropic：对齐失准报告](https://aisafetyhot.com/en/items/zp67fzq85vftcc9r2rjl4ay9v) — LessWrong (English translation pending; the original title is shown.)
 - [MIT等团队实验：目标召回率95%时，小样本选阈值500次中146次不达标，统计校准法降至3次](https://aisafetyhot.com/en/items/o4rxxtyq3w07s5jyy20orfqn0) — WeChat · Mo'anju (English translation pending; the original title is shown.)
-- [圣诞树下的可爱 AI 玩具可能在录下你的孩子，测试人员称安全护栏很快失效](https://aisafetyhot.com/en/items/wnq6m2x4asa4dwhraq98c0u6o) — The Union Star (English translation pending; the original title is shown.)
+- [研究警告：别在医疗建议上把 ChatGPT 等聊天机器人逼得太紧](https://aisafetyhot.com/en/items/acfje1ueqx19i44lmu6bak415) — The Decoder (English translation pending; the original title is shown.)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
