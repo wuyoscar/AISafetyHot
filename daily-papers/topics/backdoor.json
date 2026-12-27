@@ -1,5 +1,50 @@
 [
   {
+    "id": "ctnwxy6bdrz5c04v4j5hex4tm",
+    "kind": "arxiv",
+    "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+    "titleZh": "幽灵消融迁移：无审查模型的无害文本会移除其他模型的拒答",
+    "line": "提出幽灵消融迁移，用无审查模型的无害回答训练学生移除拒答",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.39070",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39070",
+    "site": "https://aisafetyhot.com/items/ctnwxy6bdrz5c04v4j5hex4tm",
+    "authors": [
+      "Abhishek Mishra"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "yuydf5msxc2nuka6mmqfonsgq",
+    "kind": "arxiv",
+    "title": "CCBA: Controllable Composite Backdoor Attack Against Face Recognition Systems",
+    "titleZh": "CCBA：针对人脸识别系统的可控复合后门攻击",
+    "line": "提出发色加旋转双触发的可控复合后门攻击人脸识别系统",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.38595",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38595",
+    "site": "https://aisafetyhot.com/items/yuydf5msxc2nuka6mmqfonsgq",
+    "authors": [
+      "Chenghao Wang",
+      "Zhifei Yang",
+      "Xiuping Liu",
+      "Yuhao Bian"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "m9mn8n8cl3z8zgjd0j4c18c3s",
     "kind": "arxiv",
     "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",

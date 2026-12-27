@@ -1,5 +1,32 @@
 [
   {
+    "id": "neurips:2026:cPe7nDE362",
+    "kind": "conference",
+    "title": "MMDiff: Multimodal Model Diffing for Feature Discovery and Control",
+    "titleZh": "MMDiff：用于特征发现与控制的多模态模型差分",
+    "line": "提出MMDiff框架，用多模态SAE差分发现并控制MLLM特征，移除特征可使多模态安全攻击成功率降低24%，且不影响VQA性能。",
+    "topics": [
+      {
+        "slug": "interpretability",
+        "name": "可解释性"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/151180",
+    "site": null,
+    "authors": [
+      "Lachin Naghashyar",
+      "Hunar Batra",
+      "Ashkan Khakzar",
+      "Philip Torr",
+      "Ronald Clark",
+      "Christian Schroeder de Witt",
+      "Constantin Venhoff"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "neurips:2026:e7zF0NYC0J",
     "kind": "conference",
     "title": "Do Thinking Tokens Help with Safety?",

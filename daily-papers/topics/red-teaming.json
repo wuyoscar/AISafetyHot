@@ -1,5 +1,28 @@
 [
   {
+    "id": "acl:2026:2026.findings-acl.1202",
+    "kind": "conference",
+    "title": "GRE Score: Generative Risk Evaluation for Large Language Models",
+    "titleZh": "GRE Score：大模型生成式风险评估指标",
+    "line": "提出攻击无关的鲁棒性评估指标 GRE Score，通过拒答分数间隔量化模型抗红队能力，与 TrustLLM 攻击排名一致且评估速度提升 5-8 倍。",
+    "topics": [
+      {
+        "slug": "red-teaming",
+        "name": "红队测试与挑战赛"
+      }
+    ],
+    "venue": "ACL 2026 findings",
+    "date": null,
+    "url": "https://aclanthology.org/2026.findings-acl.1202/",
+    "site": null,
+    "authors": [
+      "Zaitang LI",
+      "Pin-Yu Chen",
+      "Tsung-Yi Ho"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "acl:2026:2026.findings-acl.506",
     "kind": "conference",
     "title": "Red-Teaming NSFW Image Classifiers as Text-to-Image Safeguards",

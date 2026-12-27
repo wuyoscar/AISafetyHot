@@ -1,5 +1,50 @@
 [
   {
+    "id": "r89orv5vtx7u7lm3wwu38bh8r",
+    "kind": "arxiv",
+    "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+    "titleZh": "移动 AI 智能体的安全性：威胁模型、攻击场景与纵深防御",
+    "line": "提出移动智能体参考架构与七类攻击场景，并归纳纵深防御",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.40648",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.40648",
+    "site": "https://aisafetyhot.com/items/r89orv5vtx7u7lm3wwu38bh8r",
+    "authors": [
+      "Li Shi",
+      "Shipei Qu",
+      "Xuangan Xiao",
+      "Chen Lu"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "daj5m59dk8jfksnhmvrd66wag",
+    "kind": "arxiv",
+    "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+    "titleZh": "缩小暴露包络：后量子时代面向智能体访问的无头数据中介",
+    "line": "提出无头数据中介架构，用工作区与预算限制被盗凭据可取数据",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.41280",
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.41280",
+    "site": "https://aisafetyhot.com/items/daj5m59dk8jfksnhmvrd66wag",
+    "authors": [
+      "Ravi Venugopal"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "m3paghixmcmbg1x9usl6s3l2x",
     "kind": "arxiv",
     "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",

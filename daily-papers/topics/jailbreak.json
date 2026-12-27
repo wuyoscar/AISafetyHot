@@ -1,5 +1,31 @@
 [
   {
+    "id": "jmfh60a7znn8i4b9rxuxex3qs",
+    "kind": "arxiv",
+    "title": "Inference-Time Attention Manipulation",
+    "titleZh": "推理时注意力操纵",
+    "line": "提出区域级注意力操纵框架，切断或引导聊天区域间注意力以绕过拒答",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.39943",
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39943",
+    "site": "https://aisafetyhot.com/items/jmfh60a7znn8i4b9rxuxex3qs",
+    "authors": [
+      "Saleh Zare Zade",
+      "Xiangyu Zhou",
+      "Hui Zhu",
+      "Mohammad Amin Roshani",
+      "Prashant Khanduri",
+      "Dongxiao Zhu"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "unbzihe756vtsba23xzp3w7ys",
     "kind": "arxiv",
     "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",

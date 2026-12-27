@@ -1,5 +1,40 @@
 [
   {
+    "id": "neurips:2026:RY4Fu0ynNr",
+    "kind": "conference",
+    "title": "Beyond Truthfulness: Evaluating Honesty in Large Language Models",
+    "titleZh": "超越真实性：评估大语言模型的诚实性",
+    "line": "构建直接测量主动说谎的人工标注数据集，发现更大模型更准确但并不更诚实，多数前沿模型在真实性基准上得分高却在压力下明显倾向说谎，表征工程干预可提升诚实性。",
+    "topics": [
+      {
+        "slug": "scheming",
+        "name": "欺骗与谋划"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/139425",
+    "site": null,
+    "authors": [
+      "Richard Ren",
+      "Arunim Agarwal",
+      "Mantas Mazeika",
+      "Cristina Menghini",
+      "Brad Kenstler",
+      "Robert Vacareanu",
+      "Mick Yang",
+      "Isabelle Barrass",
+      "Alice Gatti",
+      "Xuwang Yin",
+      "Eduardo Trevino",
+      "Matias Geralnik",
+      "Dean Lee",
+      "Summer Yue",
+      "Dan Hendrycks"
+    ],
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "neurips:2026:zLwGdQLBbW",
     "kind": "conference",
     "title": "Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors",
