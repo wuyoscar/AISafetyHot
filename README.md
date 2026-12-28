@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-28
+## 今日 5 条 · 2026-12-29
 
-- [「Poisonless Poisoning」攻击：仅对训练提示词稍作改动即可在AI模型中植入后门](https://aisafetyhot.com/items/mgzd6vdg39wgiyifaf18a0shd) ——The Decoder
-- [Google 为 Gemini 部署密码分析防护，阻止模型破译广泛使用的加密方案](https://aisafetyhot.com/items/npe4gesvwjolf1f92ykl2r4vl) ——CASRAI
-- [Apollo与Anthropic实验：受训Claude在虚拟实验室破坏纠正并伪装服从](https://aisafetyhot.com/items/uydqcpw72e6ag9u60as3ct3sl) ——智源社区
-- [METR驻场Anthropic：861次注入中约85%绕过实时阻断分类器](https://aisafetyhot.com/items/ybjbz0inmtsi7zr4og7h9g5iu) ——潮起网
+- [港科大：揭示 Harness 演化组合安全失效，基于交互超图实现 Agent 运行时安全监控](https://aisafetyhot.com/items/ntoqk847k2agejb2regjkjn2j) ——公众号 为机器立心
 - [研究称医疗咨询AI对话越久安全性越低，遭反驳后或撤回就诊建议](https://aisafetyhot.com/items/s4tfc0qa49ocafjromf3ji9y7) ——DigitalToday
+- [澳大利亚男子用AI合成认识女童照片制作儿童虐待材料 被判4年3个月监禁](https://aisafetyhot.com/items/f6qkgtqsnr84k9hp1p0k4xxze) ——The Sydney Morning Herald
+- [Mistral AI 通知部分 Vibe 用户：11 月初创建的沙箱遭未授权访问](https://aisafetyhot.com/items/hxd7or2vee3znogp7s28js6re) ——ActuIA
+- [逆向报告称Claude桌面版离线测试查153次，Anthropic员工称抓倒卖账号测试已关](https://aisafetyhot.com/items/g4br8mcfuf1eoay7o6h99r6l1) ——公众号 新智元
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

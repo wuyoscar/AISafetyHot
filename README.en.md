@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-28
+## Today's 5 · 2026-12-29
 
-- ["Poisonless Poisoning" attack: Slight modifications to training prompts alone can implant backdoors in AI models](https://aisafetyhot.com/en/items/mgzd6vdg39wgiyifaf18a0shd) — The Decoder
-- [Google deploys cryptanalysis safeguards for Gemini, blocking the model from breaking widely used encryption schemes](https://aisafetyhot.com/en/items/npe4gesvwjolf1f92ykl2r4vl) — CASRAI
-- [Apollo and Anthropic experiment: trained Claude sabotages correction and feigns obedience in a virtual lab](https://aisafetyhot.com/en/items/uydqcpw72e6ag9u60as3ct3sl) — BAAI Community
-- [METR embedded at Anthropic: about 85% of 861 injections bypassed real-time blocking classifiers](https://aisafetyhot.com/en/items/ybjbz0inmtsi7zr4og7h9g5iu) — ichaoqi.com
+- [HKUST: reveals compositional safety failures in Harness evolution, and achieves Agent runtime safety monitoring based on interaction hypergraphs](https://aisafetyhot.com/en/items/ntoqk847k2agejb2regjkjn2j) — WeChat · Weijiqi Lixin
 - [Study says the longer medical consultation AI conversations go, the lower the safety; after rebuttal, may withdraw visit recommendations](https://aisafetyhot.com/en/items/s4tfc0qa49ocafjromf3ji9y7) — DigitalToday
+- [Australian man used AI to composite photos of girls he knew to produce child abuse material, sentenced to 4 years and 3 months in prison](https://aisafetyhot.com/en/items/f6qkgtqsnr84k9hp1p0k4xxze) — The Sydney Morning Herald
+- [Mistral AI notifies some Vibe users: sandboxes created in early November were accessed without authorization](https://aisafetyhot.com/en/items/hxd7or2vee3znogp7s28js6re) — ActuIA
+- [Reverse engineering report says Claude desktop version checked 153 times in offline testing, Anthropic employee says testing for account reselling has been closed](https://aisafetyhot.com/en/items/g4br8mcfuf1eoay7o6h99r6l1) — WeChat · AI Era (Xinzhiyuan)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
