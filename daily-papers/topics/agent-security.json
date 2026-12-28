@@ -1,5 +1,52 @@
 [
   {
+    "id": "gkqibfnqayvmt7kalpp4qi98c",
+    "kind": "arxiv",
+    "title": "Janus: a Playground for User-Involved Agentic Permission Management",
+    "titleZh": "Janus：用户参与的 Agent 权限管理实验平台",
+    "line": "构建 Janus 平台，评测用户参与式 Agent 权限管理的设计权衡",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2607.01510",
+    "date": "2026-07-01",
+    "url": "https://arxiv.org/abs/2607.01510v2",
+    "site": "https://aisafetyhot.com/items/gkqibfnqayvmt7kalpp4qi98c",
+    "authors": [
+      "Natalie Grace Brigham",
+      "Eugene Bagdasarian",
+      "Tadayoshi Kohno",
+      "Franziska Roesner"
+    ],
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "bmqbbjsh6kisaz94zkrunrp6p",
+    "kind": "arxiv",
+    "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+    "titleZh": "点击过去：当屏幕历史误导计算机使用智能体",
+    "line": "发现多帧屏幕历史误导点击，提出免训练解耦定位方法",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.33907",
+    "date": "2026-12-21",
+    "url": "https://huggingface.co/papers/2612.33907",
+    "site": "https://aisafetyhot.com/items/bmqbbjsh6kisaz94zkrunrp6p",
+    "authors": [
+      "Tianyu Ding",
+      "Jinxin Zhou",
+      "Luming Liang"
+    ],
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "r89orv5vtx7u7lm3wwu38bh8r",
     "kind": "arxiv",
     "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",

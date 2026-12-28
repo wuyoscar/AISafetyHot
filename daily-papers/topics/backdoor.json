@@ -1,5 +1,32 @@
 [
   {
+    "id": "fa36amqks4t159qn4main4kzu",
+    "kind": "arxiv",
+    "title": "Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents",
+    "titleZh": "Kerkoporta：向推理编码智能体注入结构化输出后门",
+    "line": "提出 Kerkoporta 后门攻击，向推理编码智能体植入结构化输出后门",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2611.00138",
+    "date": "2026-10-29",
+    "url": "https://arxiv.org/abs/2611.00138",
+    "site": "https://aisafetyhot.com/items/fa36amqks4t159qn4main4kzu",
+    "authors": [
+      "Georgios Syros",
+      "Blake Bullwinkel",
+      "Alina Oprea",
+      "Cristina Nita-Rotaru",
+      "Amanda Minnich",
+      "Xiaodong Liu",
+      "Giorgio Severi"
+    ],
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "ctnwxy6bdrz5c04v4j5hex4tm",
     "kind": "arxiv",
     "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",

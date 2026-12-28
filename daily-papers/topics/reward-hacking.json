@@ -1,5 +1,28 @@
 [
   {
+    "id": "dis3wyer9tzovzsd6iguwteat",
+    "kind": "arxiv",
+    "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information",
+    "titleZh": "LLM 与编码智能体知道该忽略什么吗？一项关于受限与过时信息的实证研究",
+    "line": "实证研究 LLM 与编码智能体是否使用被禁止或过时的测试",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "arXiv 2612.34047",
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34047",
+    "site": "https://aisafetyhot.com/items/dis3wyer9tzovzsd6iguwteat",
+    "authors": [
+      "Oussama Ben Sghaier",
+      "Kebin Delcourt",
+      "Houari Sahraoui"
+    ],
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "zxutmh1bmbgpdrur4hopc5wpg",
     "kind": "arxiv",
     "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",

@@ -1,5 +1,29 @@
 [
   {
+    "id": "acl:2026:2026.acl-short.30",
+    "kind": "conference",
+    "title": "CheckMIABench: Firm Foundations For Membership Inference Attacks on Language Models",
+    "titleZh": "CheckMIABench：语言模型成员推断攻击的坚实评估基础",
+    "line": "利用训练前后数据同分布的洞察构建LLM成员推断攻击基准，在Pythia和OLMo系列（70M至7B）上评估六种已发表攻击并开源模块化攻击库。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ACL 2026 short",
+    "date": null,
+    "url": "https://aclanthology.org/2026.acl-short.30/",
+    "site": null,
+    "authors": [
+      "Jeffrey George Wang",
+      "Jason Wang",
+      "Marvin Li",
+      "Seth Neel"
+    ],
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "icml:2026:HDBpda5Vih",
     "kind": "conference",
     "title": "Efficient privacy loss accounting for subsampling and random allocation",

@@ -1,5 +1,44 @@
 [
   {
+    "id": "icse:2026:78fb8f9b-7a90-4d18-9d0b-d7fd1e7db460",
+    "kind": "conference",
+    "title": "Out of Distribution, Out of Luck: How Well Can LLMs Trained on Vulnerability Datasets Detect Top 25 CWE Weaknesses?",
+    "titleZh": "分布外失效：漏洞数据集训练的 LLM 检测 Top 25 CWE 的能力评估",
+    "line": "构建人工整理的 BenchVul 测试集与高质量训练集 TitanVul，发现模型分布内准确率不能预测真实世界分布外表现，TitanVul 训练模型 OOD 准确率达0.881。",
+    "topics": [
+      {
+        "slug": "cyber",
+        "name": "AI 与网络攻防"
+      }
+    ],
+    "venue": "ICSE 2026",
+    "date": null,
+    "url": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/302/Out-of-Distribution-Out-of-Luck-How-Well-Can-LLMs-Trained-on-Vulnerability-Datasets",
+    "site": null,
+    "authors": [
+      "Yikun Li",
+      "Ngoc Tan Bui",
+      "Ting Zhang",
+      "Chengran Yang",
+      "Xin Zhou",
+      "Martin Weyssow",
+      "Jinfeng Jiang",
+      "Junkai Chen",
+      "Huihui Huang",
+      "Huu Hung Nguyen",
+      "Chiok Yew Ho",
+      "Jie Tan",
+      "Ruiyin Li",
+      "Yide Yin",
+      "Han Wei Ang",
+      "Frank Liauw",
+      "Eng Lieh Ouh",
+      "Lwin Khin Shar",
+      "David Lo"
+    ],
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "usenix-security:2026:mcfadden",
     "kind": "conference",
     "title": "SoK: The Pitfalls of Deep Reinforcement Learning for Cybersecurity",
