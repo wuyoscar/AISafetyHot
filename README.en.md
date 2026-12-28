@@ -18,7 +18,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-29
 
-- [HKUST: reveals compositional safety failures in Harness evolution, and achieves Agent runtime safety monitoring based on interaction hypergraphs](https://aisafetyhot.com/en/items/ntoqk847k2agejb2regjkjn2j) — WeChat · Weijiqi Lixin
+- [卢森堡大学提出无预设策略越狱框架 TabulaRasa，对 Claude Sonnet 5.5 成功率 42%](https://aisafetyhot.com/en/items/nrk6ce219uzxd3evososhtil5) — WeChat · Mo'anju (English translation pending; the original title is shown.)
 - [Study says the longer medical consultation AI conversations go, the lower the safety; after rebuttal, may withdraw visit recommendations](https://aisafetyhot.com/en/items/s4tfc0qa49ocafjromf3ji9y7) — DigitalToday
 - [Australian man used AI to composite photos of girls he knew to produce child abuse material, sentenced to 4 years and 3 months in prison](https://aisafetyhot.com/en/items/f6qkgtqsnr84k9hp1p0k4xxze) — The Sydney Morning Herald
 - [Mistral AI notifies some Vibe users: sandboxes created in early November were accessed without authorization](https://aisafetyhot.com/en/items/hxd7or2vee3znogp7s28js6re) — ActuIA

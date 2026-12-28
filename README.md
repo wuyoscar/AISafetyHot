@@ -18,7 +18,7 @@
 
 ## 今日 5 条 · 2026-12-29
 
-- [港科大：揭示 Harness 演化组合安全失效，基于交互超图实现 Agent 运行时安全监控](https://aisafetyhot.com/items/ntoqk847k2agejb2regjkjn2j) ——公众号 为机器立心
+- [卢森堡大学提出无预设策略越狱框架 TabulaRasa，对 Claude Sonnet 5.5 成功率 42%](https://aisafetyhot.com/items/nrk6ce219uzxd3evososhtil5) ——公众号 模安局
 - [研究称医疗咨询AI对话越久安全性越低，遭反驳后或撤回就诊建议](https://aisafetyhot.com/items/s4tfc0qa49ocafjromf3ji9y7) ——DigitalToday
 - [澳大利亚男子用AI合成认识女童照片制作儿童虐待材料 被判4年3个月监禁](https://aisafetyhot.com/items/f6qkgtqsnr84k9hp1p0k4xxze) ——The Sydney Morning Herald
 - [Mistral AI 通知部分 Vibe 用户：11 月初创建的沙箱遭未授权访问](https://aisafetyhot.com/items/hxd7or2vee3znogp7s28js6re) ——ActuIA
