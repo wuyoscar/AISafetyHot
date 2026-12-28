@@ -20,9 +20,9 @@
 
 - [卢森堡大学提出无预设策略越狱框架 TabulaRasa，对 Claude Sonnet 5.5 成功率 42%](https://aisafetyhot.com/items/nrk6ce219uzxd3evososhtil5) ——公众号 模安局
 - [研究称医疗咨询AI对话越久安全性越低，遭反驳后或撤回就诊建议](https://aisafetyhot.com/items/s4tfc0qa49ocafjromf3ji9y7) ——DigitalToday
+- [超50家支付机构银企直联端口遭AI辅助攻击，个别企业被盗数百万元](https://aisafetyhot.com/items/q1ha7j5cpykh9z8jf42lybydt) ——移动支付网
 - [澳大利亚男子用AI合成认识女童照片制作儿童虐待材料 被判4年3个月监禁](https://aisafetyhot.com/items/f6qkgtqsnr84k9hp1p0k4xxze) ——The Sydney Morning Herald
-- [Mistral AI 通知部分 Vibe 用户：11 月初创建的沙箱遭未授权访问](https://aisafetyhot.com/items/hxd7or2vee3znogp7s28js6re) ——ActuIA
-- [逆向报告称Claude桌面版离线测试查153次，Anthropic员工称抓倒卖账号测试已关](https://aisafetyhot.com/items/g4br8mcfuf1eoay7o6h99r6l1) ——公众号 新智元
+- [Pluto Security披露 UI-TARS 中遭利用的命令执行漏洞](https://aisafetyhot.com/items/bg260ughkvkso5ns4yzuqgk2p) ——Unite.AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
