@@ -1,5 +1,23 @@
 [
   {
+    "arxivId": "2612.39507",
+    "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
+    "titleZh": "古德哈特幻象：前沿基准如何扭曲排名并夸大优化收益",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39507",
+      "aisafetyhot": "https://aisafetyhot.com/items/p1eo835wruf116kgno6w0zhaf"
+    },
+    "publishedAt": "2026-12-23T17:00:09.000Z",
+    "timelineAt": "2026-12-23T17:00:09.000Z",
+    "discoveredAt": "2026-12-28T08:22:27.230Z"
+  },
+  {
     "arxivId": "2612.39352",
     "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
     "titleZh": "BabelTox：工具投毒防御的多语言基准及其失效之处",
@@ -70,23 +88,5 @@
     "publishedAt": "2026-12-23T17:38:46.000Z",
     "timelineAt": "2026-12-24T06:32:13.016Z",
     "discoveredAt": "2026-12-24T06:32:13.016Z"
-  },
-  {
-    "arxivId": "2612.38635",
-    "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
-    "titleZh": "安全在于辨别而非拒答：教大型推理模型在行动前判断",
-    "authors": [],
-    "category": null,
-    "selected": true,
-    "attention": null,
-    "summaryZh": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.38635",
-      "aisafetyhot": "https://aisafetyhot.com/items/r3td6q9rq0nkeuq5gvw8chm8x"
-    },
-    "publishedAt": "2026-12-23T09:05:15.000Z",
-    "timelineAt": "2026-12-24T06:32:13.105Z",
-    "discoveredAt": "2026-12-24T06:32:13.105Z"
   }
 ]
