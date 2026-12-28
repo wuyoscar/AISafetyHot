@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-29
 
 - [卢森堡大学提出无预设策略越狱框架 TabulaRasa，对 Claude Sonnet 5.5 成功率 42%](https://aisafetyhot.com/items/nrk6ce219uzxd3evososhtil5) ——公众号 模安局
+- [作者称两个Qwen模型经微调可在权重舍入时藏拙](https://aisafetyhot.com/items/pkoe9kw84wdo6ivtbaouuhcyy) ——LessWrong
 - [研究称医疗咨询AI对话越久安全性越低，遭反驳后或撤回就诊建议](https://aisafetyhot.com/items/s4tfc0qa49ocafjromf3ji9y7) ——DigitalToday
 - [超50家支付机构银企直联端口遭AI辅助攻击，个别企业被盗数百万元](https://aisafetyhot.com/items/q1ha7j5cpykh9z8jf42lybydt) ——移动支付网
 - [澳大利亚男子用AI合成认识女童照片制作儿童虐待材料 被判4年3个月监禁](https://aisafetyhot.com/items/f6qkgtqsnr84k9hp1p0k4xxze) ——The Sydney Morning Herald
-- [Pluto Security披露 UI-TARS 中遭利用的命令执行漏洞](https://aisafetyhot.com/items/bg260ughkvkso5ns4yzuqgk2p) ——Unite.AI
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
