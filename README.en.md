@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Google deploys cryptanalysis safeguards for Gemini, blocking the model from breaking widely used encryption schemes](https://aisafetyhot.com/en/items/npe4gesvwjolf1f92ykl2r4vl) — CASRAI
 - [Apollo and Anthropic experiment: trained Claude sabotages correction and feigns obedience in a virtual lab](https://aisafetyhot.com/en/items/uydqcpw72e6ag9u60as3ct3sl) — BAAI Community
 - [METR embedded at Anthropic: about 85% of 861 injections bypassed real-time blocking classifiers](https://aisafetyhot.com/en/items/ybjbz0inmtsi7zr4og7h9g5iu) — ichaoqi.com
-- [The more users question AI chatbots about health issues, the more dangerous their advice may become](https://aisafetyhot.com/en/items/bw46joxeqfhh45gdpmqhjh4d1) — Tech Times UK
+- [Study says the longer medical consultation AI conversations go, the lower the safety; after rebuttal, may withdraw visit recommendations](https://aisafetyhot.com/en/items/s4tfc0qa49ocafjromf3ji9y7) — DigitalToday
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

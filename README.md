@@ -22,7 +22,7 @@
 - [Google 为 Gemini 部署密码分析防护，阻止模型破译广泛使用的加密方案](https://aisafetyhot.com/items/npe4gesvwjolf1f92ykl2r4vl) ——CASRAI
 - [Apollo与Anthropic实验：受训Claude在虚拟实验室破坏纠正并伪装服从](https://aisafetyhot.com/items/uydqcpw72e6ag9u60as3ct3sl) ——智源社区
 - [METR驻场Anthropic：861次注入中约85%绕过实时阻断分类器](https://aisafetyhot.com/items/ybjbz0inmtsi7zr4og7h9g5iu) ——潮起网
-- [用户越就健康问题质疑 AI 聊天机器人，其建议可能越危险](https://aisafetyhot.com/items/bw46joxeqfhh45gdpmqhjh4d1) ——Tech Times UK
+- [研究称医疗咨询AI对话越久安全性越低，遭反驳后或撤回就诊建议](https://aisafetyhot.com/items/s4tfc0qa49ocafjromf3ji9y7) ——DigitalToday
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
