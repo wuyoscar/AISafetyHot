@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 86,
+      "total": 87,
       "translated": 85,
-      "pending": 1,
+      "pending": 2,
       "status": "partial"
     }
   },
@@ -49,7 +49,7 @@
     "id": "x8s8ogo1x4gytdwxuwbw0vvx6",
     "arxivId": "2612.44870",
     "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
-    "titleEn": "Read-only is not safe: isolation gaps and specification laundering in multi-agent coding handoffs",
+    "titleEn": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,10 +62,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 68,
-      "translated": 68,
-      "pending": 0,
-      "status": "complete"
+      "total": 66,
+      "translated": 65,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 95,
-      "translated": 94,
+      "total": 94,
+      "translated": 93,
       "pending": 1,
       "status": "partial"
     }
