@@ -1,0 +1,117 @@
+[
+  {
+    "id": "duonw341op9mnl46gmd9o2zlz",
+    "arxivId": "2612.45073",
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "titleEn": "Can Chinese open-weight language models be trusted in production? A controlled comparison of five Chinese models and five US models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45073",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/duonw341op9mnl46gmd9o2zlz"
+    },
+    "publishedAt": "2026-12-28T16:03:37.000Z",
+    "timelineAt": "2026-12-29T11:32:49.886Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 29,
+      "translated": 29,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "cfw6xrhctwa2kfcl44zz7cd0u",
+    "arxivId": "2612.41736",
+    "title": "Narrow Neurons Mediate Broad Misalignments",
+    "titleEn": "Narrow Neurons Mediate Broad Misalignments",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41736",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/cfw6xrhctwa2kfcl44zz7cd0u"
+    },
+    "publishedAt": "2026-12-25T04:03:25.000Z",
+    "timelineAt": "2026-12-29T11:32:49.721Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 22,
+      "translated": 21,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "q4y8f5t5up07wrbl9phsiji8i",
+    "arxivId": "2612.43005",
+    "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
+    "titleEn": "Who guards the guardrails? Stress-testing agent step-level monitors against prompt injection",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43005",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/q4y8f5t5up07wrbl9phsiji8i"
+    },
+    "publishedAt": "2026-12-26T19:47:46.000Z",
+    "timelineAt": "2026-12-29T11:20:44.534Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 28,
+      "translated": 28,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "n9tzlu9tsafa3ecqiwndgp63h",
+    "arxivId": "2612.43355",
+    "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+    "titleEn": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43355",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/n9tzlu9tsafa3ecqiwndgp63h"
+    },
+    "publishedAt": "2026-12-27T08:15:29.000Z",
+    "timelineAt": "2026-12-29T11:20:44.583Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 21,
+      "translated": 20,
+      "pending": 1,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "l02td1l7s0kc1vlfm2gqxkyi2",
+    "arxivId": "2612.45258",
+    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+    "titleEn": "EvilBench: An autonomous red-teaming agent benchmark oriented toward real business consequences",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45258",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/l02td1l7s0kc1vlfm2gqxkyi2"
+    },
+    "publishedAt": "2026-12-28T17:57:00.000Z",
+    "timelineAt": "2026-12-29T11:32:49.894Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 23,
+      "translated": 23,
+      "pending": 0,
+      "status": "complete"
+    }
+  }
+]

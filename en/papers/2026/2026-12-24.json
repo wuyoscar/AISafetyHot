@@ -17,8 +17,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 75,
-      "translated": 74,
-      "pending": 1,
+      "translated": 52,
+      "pending": 23,
       "status": "partial"
     }
   },

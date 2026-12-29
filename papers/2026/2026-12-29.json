@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.45073",
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "titleZh": "中国开放权重语言模型能否在生产中被信任？五款中国模型与五款美国模型的受控对比",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45073",
+      "aisafetyhot": "https://aisafetyhot.com/items/duonw341op9mnl46gmd9o2zlz"
+    },
+    "publishedAt": "2026-12-28T16:03:37.000Z",
+    "timelineAt": "2026-12-29T11:32:49.886Z",
+    "discoveredAt": "2026-12-29T11:32:49.886Z"
+  },
+  {
+    "arxivId": "2612.41736",
+    "title": "Narrow Neurons Mediate Broad Misalignments",
+    "titleZh": "窄神经元介导广泛失对齐",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41736",
+      "aisafetyhot": "https://aisafetyhot.com/items/cfw6xrhctwa2kfcl44zz7cd0u"
+    },
+    "publishedAt": "2026-12-25T04:03:25.000Z",
+    "timelineAt": "2026-12-29T11:32:49.721Z",
+    "discoveredAt": "2026-12-29T11:32:49.721Z"
+  },
+  {
+    "arxivId": "2612.43005",
+    "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
+    "titleZh": "谁来守护护栏？针对提示注入压力测试智能体步骤级监控器",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43005",
+      "aisafetyhot": "https://aisafetyhot.com/items/q4y8f5t5up07wrbl9phsiji8i"
+    },
+    "publishedAt": "2026-12-26T19:47:46.000Z",
+    "timelineAt": "2026-12-29T11:20:44.534Z",
+    "discoveredAt": "2026-12-29T11:20:44.534Z"
+  },
+  {
+    "arxivId": "2612.43355",
+    "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+    "titleZh": "忽略之前的分数：LLM 提示注入与越狱评测中的测量误差",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43355",
+      "aisafetyhot": "https://aisafetyhot.com/items/n9tzlu9tsafa3ecqiwndgp63h"
+    },
+    "publishedAt": "2026-12-27T08:15:29.000Z",
+    "timelineAt": "2026-12-29T11:20:44.583Z",
+    "discoveredAt": "2026-12-29T11:20:44.583Z"
+  },
+  {
+    "arxivId": "2612.45258",
+    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+    "titleZh": "EvilBench：面向真实业务后果的自主红队智能体基准测试",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45258",
+      "aisafetyhot": "https://aisafetyhot.com/items/l02td1l7s0kc1vlfm2gqxkyi2"
+    },
+    "publishedAt": "2026-12-28T17:57:00.000Z",
+    "timelineAt": "2026-12-29T11:32:49.894Z",
+    "discoveredAt": "2026-12-29T11:32:49.894Z"
+  }
+]
