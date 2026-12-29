@@ -3,7 +3,7 @@
     "id": "duonw341op9mnl46gmd9o2zlz",
     "arxivId": "2612.45073",
     "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-    "titleEn": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "titleEn": "Are Chinese open-weight language models trustworthy in production environments? A controlled comparison of five Chinese models and five US models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,9 +17,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 86,
-      "translated": 71,
-      "pending": 15,
-      "status": "partial"
+      "translated": 86,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -49,7 +49,7 @@
     "id": "x8s8ogo1x4gytdwxuwbw0vvx6",
     "arxivId": "2612.44870",
     "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
-    "titleEn": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
+    "titleEn": "Read-only is not safe: isolation gaps and specification laundering in multi-agent coding handoffs",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,17 +62,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 68,
-      "translated": 43,
-      "pending": 25,
-      "status": "partial"
+      "total": 69,
+      "translated": 69,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "cfw6xrhctwa2kfcl44zz7cd0u",
     "arxivId": "2612.41736",
     "title": "Narrow Neurons Mediate Broad Misalignments",
-    "titleEn": "Narrow neurons mediate broad misalignment",
+    "titleEn": "Narrow Neurons Mediate Broad Misalignments",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,10 +85,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 22,
-      "translated": 22,
-      "pending": 0,
-      "status": "complete"
+      "total": 56,
+      "translated": 32,
+      "pending": 24,
+      "status": "partial"
     }
   },
   {
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 29,
-      "translated": 29,
+      "total": 94,
+      "translated": 94,
       "pending": 0,
       "status": "complete"
     }
