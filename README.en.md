@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Dreadnode proposes ScopeJudge pre-execution gating; 7 out of 8 Judges using only static strategies have near-zero recall.](https://aisafetyhot.com/en/items/bfpakqtygcdt567yljqm4xs3g) — WeChat · Weijiqi Lixin
 - [Frontier large models exhibit strategic dishonesty: output-based jailbreak judges all fail, internal activation probes can identify deceptive behavior](https://aisafetyhot.com/en/items/zb1hrho8ir4sgo6il6bvfudl4) — WeChat · Weijiqi Lixin
-- [MIT \| NeurIPS 2025: Scalable oversight scaling laws, quantifying the optimal hierarchy and success rate of nested weak supervision of strong AI](https://aisafetyhot.com/en/items/jtni3efk1bod75l1uzg0e1tpi) — WeChat · Weijiqi Lixin
 - [Shanghai AI Laboratory launches "CyberInsight" evaluation to assess large models' practical cybersecurity capabilities in a controlled environment](https://aisafetyhot.com/en/items/kus9dz6wigxq679bsd9upuxz9) — WeChat · Shanghai AI Lab
-- [Mistral Vibe sandbox breached: when coding agents hold your push tokens](https://aisafetyhot.com/en/items/w0ivxuoj44w1ankulvob4i1d6) — CSA Labs Research
+- [Wyoming declares state of emergency after cyberattack steals resident information; officials say AI assisted in the last two attacks](https://aisafetyhot.com/en/items/finctihqgl50pg5yglw9y5gmu) — CASRAI
+- [Google 在 SEC 文件中披露黑客窃取其两款 AI 模型代码](https://aisafetyhot.com/en/items/f2r4pabhn09fxz1cv90wfkbin) — CyberScoop (English translation pending; the original title is shown.)
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
