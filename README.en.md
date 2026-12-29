@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-29
 
 - [University of Luxembourg proposes TabulaRasa, a jailbreak framework without preset strategies, with a 42% success rate against Claude Sonnet 5.5](https://aisafetyhot.com/en/items/nrk6ce219uzxd3evososhtil5) — WeChat · Mo'anju
+- [ScopeJudge: cost-aware pre-execution gating for penetration security agents, empirically demonstrating that static security policies are insufficient to control scope overreach](https://aisafetyhot.com/en/items/bfpakqtygcdt567yljqm4xs3g) — WeChat · Weijiqi Lixin
+- [Frontier large models exhibit strategic dishonesty: output-based jailbreak judges all fail, internal activation probes can identify deceptive behavior](https://aisafetyhot.com/en/items/zb1hrho8ir4sgo6il6bvfudl4) — WeChat · Weijiqi Lixin
 - [The author says two Qwen models can, after fine-tuning, sandbag when weights are rounded](https://aisafetyhot.com/en/items/pkoe9kw84wdo6ivtbaouuhcyy) — LessWrong
 - [Study says the longer medical consultation AI conversations go, the lower the safety; after rebuttal, may withdraw visit recommendations](https://aisafetyhot.com/en/items/s4tfc0qa49ocafjromf3ji9y7) — DigitalToday
-- [Claude Desktop exposed as containing hidden device scanning module; Anthropic urgently revokes it](https://aisafetyhot.com/en/items/ykxn6eyzdecs4z39lu08b8tvs) — iThome (Taiwan)
-- [Australian man used AI to composite photos of girls he knew to produce child abuse material, sentenced to 4 years and 3 months in prison](https://aisafetyhot.com/en/items/f6qkgtqsnr84k9hp1p0k4xxze) — The Sydney Morning Herald
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
