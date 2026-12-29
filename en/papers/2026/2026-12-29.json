@@ -3,7 +3,7 @@
     "id": "duonw341op9mnl46gmd9o2zlz",
     "arxivId": "2612.45073",
     "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-    "titleEn": "Can Chinese open-weight language models be trusted in production? A controlled comparison of five Chinese models and five US models",
+    "titleEn": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,17 +16,63 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 29,
-      "translated": 29,
+      "total": 83,
+      "translated": 56,
+      "pending": 27,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "sxlvtwcn8rw5bbh8aoqo64mze",
+    "arxivId": "2612.44732",
+    "title": "Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks",
+    "titleEn": "Duplication and Misuse of Human Approval in Tool Calls: A Study of Twelve LLM Agent Frameworks",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44732",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/sxlvtwcn8rw5bbh8aoqo64mze"
+    },
+    "publishedAt": "2026-12-24T18:54:32.000Z",
+    "timelineAt": "2026-12-29T11:32:51.827Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 3,
+      "translated": 3,
       "pending": 0,
       "status": "complete"
+    }
+  },
+  {
+    "id": "x8s8ogo1x4gytdwxuwbw0vvx6",
+    "arxivId": "2612.44870",
+    "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
+    "titleEn": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44870",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/x8s8ogo1x4gytdwxuwbw0vvx6"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-29T11:32:51.905Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 17,
+      "translated": 14,
+      "pending": 3,
+      "status": "partial"
     }
   },
   {
     "id": "cfw6xrhctwa2kfcl44zz7cd0u",
     "arxivId": "2612.41736",
     "title": "Narrow Neurons Mediate Broad Misalignments",
-    "titleEn": "Narrow Neurons Mediate Broad Misalignments",
+    "titleEn": "Narrow neurons mediate broad misalignment",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,16 +86,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 22,
-      "translated": 21,
-      "pending": 1,
-      "status": "partial"
+      "translated": 22,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "q4y8f5t5up07wrbl9phsiji8i",
     "arxivId": "2612.43005",
     "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
-    "titleEn": "Who guards the guardrails? Stress-testing agent step-level monitors against prompt injection",
+    "titleEn": "Who guards the guardrails? Prompt injection stress testing of step-level agent monitors",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,54 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 28,
-      "translated": 28,
-      "pending": 0,
-      "status": "complete"
-    }
-  },
-  {
-    "id": "n9tzlu9tsafa3ecqiwndgp63h",
-    "arxivId": "2612.43355",
-    "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
-    "titleEn": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.43355",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/n9tzlu9tsafa3ecqiwndgp63h"
-    },
-    "publishedAt": "2026-12-27T08:15:29.000Z",
-    "timelineAt": "2026-12-29T11:20:44.583Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 21,
-      "translated": 20,
-      "pending": 1,
-      "status": "partial"
-    }
-  },
-  {
-    "id": "l02td1l7s0kc1vlfm2gqxkyi2",
-    "arxivId": "2612.45258",
-    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
-    "titleEn": "EvilBench: An autonomous red-teaming agent benchmark oriented toward real business consequences",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.45258",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/l02td1l7s0kc1vlfm2gqxkyi2"
-    },
-    "publishedAt": "2026-12-28T17:57:00.000Z",
-    "timelineAt": "2026-12-29T11:32:49.894Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 23,
-      "translated": 23,
+      "total": 29,
+      "translated": 29,
       "pending": 0,
       "status": "complete"
     }
