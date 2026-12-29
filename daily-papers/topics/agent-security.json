@@ -1,5 +1,95 @@
 [
   {
+    "id": "sfq56x68ao34y21j4s2bhl41w",
+    "kind": "arxiv",
+    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+    "titleZh": "别让智能体自选证据：防止越权操作的 AgentBounds",
+    "line": "提出独立取证并三值裁决的运行时守卫，阻止智能体越权操作",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.45306",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.45306",
+    "site": "https://aisafetyhot.com/items/sfq56x68ao34y21j4s2bhl41w",
+    "authors": [
+      "Sabrine Ennaji",
+      "Daria Smirnova",
+      "Maddie Gibbons",
+      "Peter Garraghan"
+    ],
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "pt6t9llwz7zskfrci9ntw1yqr",
+    "kind": "arxiv",
+    "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+    "titleZh": "分离确定性与概率性工具调用：模型风险受监管环境中智能体系统的强制控制",
+    "line": "提出分离确定性与概率性工具调用的强制控制架构",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.45209",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.45209",
+    "site": "https://aisafetyhot.com/items/pt6t9llwz7zskfrci9ntw1yqr",
+    "authors": [
+      "Gopi Balasingam"
+    ],
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "e8rt65g424o2lyet3ifgffhyl",
+    "kind": "arxiv",
+    "title": "Evaluating Mobile Agent Safety in Real-World Scam Scenarios",
+    "titleZh": "评估真实诈骗场景中的移动智能体安全",
+    "line": "构建移动诈骗场景基准，评测移动智能体的安全表现",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.44229",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44229",
+    "site": "https://aisafetyhot.com/items/e8rt65g424o2lyet3ifgffhyl",
+    "authors": [
+      "Xinyi Wu",
+      "Siquan Li",
+      "Yihe Huang",
+      "Geng Hong"
+    ],
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "duonw341op9mnl46gmd9o2zlz",
+    "kind": "arxiv",
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "titleZh": "中国开源权重语言模型在生产环境中值得信任吗？五款中国模型与五款美国模型的受控对比",
+    "line": "在密封沙箱中对比中美开源模型的外泄、注入与事实行为",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.45073",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.45073",
+    "site": "https://aisafetyhot.com/items/duonw341op9mnl46gmd9o2zlz",
+    "authors": [
+      "Travis Lelle"
+    ],
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "gkqibfnqayvmt7kalpp4qi98c",
     "kind": "arxiv",
     "title": "Janus: a Playground for User-Involved Agentic Permission Management",

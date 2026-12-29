@@ -3,7 +3,7 @@
     "id": "duonw341op9mnl46gmd9o2zlz",
     "arxivId": "2612.45073",
     "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-    "titleEn": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "titleEn": "Are Chinese open-weight language models trustworthy in production environments? A controlled comparison of five Chinese models and five US models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,16 +17,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 87,
-      "translated": 86,
-      "pending": 1,
-      "status": "partial"
+      "translated": 87,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "sxlvtwcn8rw5bbh8aoqo64mze",
     "arxivId": "2612.44732",
     "title": "Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks",
-    "titleEn": "Duplication and misuse of human approval in tool calls: A study of twelve LLM agent frameworks",
+    "titleEn": "Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,10 +39,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
-      "pending": 0,
-      "status": "complete"
+      "total": 56,
+      "translated": 55,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -72,7 +72,7 @@
     "id": "cfw6xrhctwa2kfcl44zz7cd0u",
     "arxivId": "2612.41736",
     "title": "Narrow Neurons Mediate Broad Misalignments",
-    "titleEn": "Narrow Neurons Mediate Broad Misalignments",
+    "titleEn": "Narrow neurons mediate broad misalignment",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 83,
-      "translated": 80,
-      "pending": 3,
-      "status": "partial"
+      "translated": 83,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -108,8 +108,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 94,
-      "translated": 93,
+      "total": 95,
+      "translated": 94,
       "pending": 1,
       "status": "partial"
     }

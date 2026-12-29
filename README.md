@@ -107,72 +107,72 @@
 | [archive](archive) | 年度索引 |
 
 <!-- papers:start -->
-### 2026-12-29 · 30 篇
+### 2026-12-30 · 30 篇
 
-1. **[When the Rule Is Clear but the Case Isn't: How User Claims Shape LLM Advice](https://arxiv.org/abs/2612.37107)**  
-   构建配对请求评测用户声称如何影响模型政策建议 · Jennifer Hsia … Aarti Singh · arXiv 2612.37107 · 2026-12-22 · [解读](https://aisafetyhot.com/items/uwqdok1jfrig1p3kehgv3j5iz)
-2. **[MedBiasBench: Medical Question Benchmark for LLM Bias Estimation](https://arxiv.org/abs/2612.32087)**  
-   构建医学问题基准并评测 LLM 回答的偏见检测器 · Maria-Ruxandra Gontescu … Mubarak Shah · arXiv 2612.32087 · 2026-12-19 · [解读](https://aisafetyhot.com/items/i0bzfaxjxnrwgkx5ishgzxv2h)
-3. **[Measuring Personal Information Exposure in Mental Health-Related Conversations with LLMs](https://arxiv.org/abs/2610.41045v1)**  
-   提出 profile-recovery 框架，量化心理健康对话中的个人信息暴露 · Synthia Qia Wang … Nick Feamster · arXiv 2610.41045 · 2026-10-29 · [解读](https://aisafetyhot.com/items/nbbhupw8pgeb25b4ea0t5fl79)
-4. **[Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents](https://arxiv.org/abs/2611.00138)**  
-   提出 Kerkoporta 后门攻击，向推理编码智能体植入结构化输出后门 · `后门与投毒` · Georgios Syros … Giorgio Severi · arXiv 2611.00138 · 2026-10-29 · [解读](https://aisafetyhot.com/items/fa36amqks4t159qn4main4kzu)
-5. **[Janus: a Playground for User-Involved Agentic Permission Management](https://arxiv.org/abs/2607.01510v2)**  
-   构建 Janus 平台，评测用户参与式 Agent 权限管理的设计权衡 · `Agent 安全` · Natalie Grace Brigham … Franziska Roesner · arXiv 2607.01510 · 2026-07-01 · [解读](https://aisafetyhot.com/items/gkqibfnqayvmt7kalpp4qi98c)
-6. **[Open Technical Problems in Open-Weight AI Model Risk Management](https://arxiv.org/abs/2608.07514v1)**  
-   梳理开放权重模型风险管理的五类开放技术问题并分析模型报告现状 · Stephen Casper … Dylan Hadfield-Menell · arXiv 2608.07514 · 2026-07-01 · [解读](https://aisafetyhot.com/items/uqdvwlx9yytkzmwskpqmutysa)
-7. **[Safe Alone, Unsafe Together: Safeguarding Against Implicit Toxicity When Benign Images Combine](https://arxiv.org/abs/2607.00576v1)**  
-   定义多图隐式毒性，构建数据集并训练审核模型 · Jiaxian Lv … Minlie Huang · arXiv 2607.00576 · 2026-07-01 · [解读](https://aisafetyhot.com/items/qx7rrp5400bzd1q54w6ticsby)
-8. **[Antaeus: Hunting Repository-Level Logic Vulnerabilities via Context-Grounded LLM Reasoning](https://arxiv.org/abs/2607.01138v2)**  
-   提出 Antaeus 仓库级上下文接地推理流水线，静态检测 C/C++ 逻辑漏洞 · Michele Armillotta … Lorenzo Cavallaro · arXiv 2607.01138 · 2026-07-01 · [解读](https://aisafetyhot.com/items/fwu0zg5ed1tmqfgkyv8unu0jv)
-9. **[Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences](https://arxiv.org/abs/2607.00738v2)**  
-   构建 RefChecker 审计四大顶会录用论文中的幻觉引用 · Mark Russinovich … Ahmed Salem · arXiv 2607.00738 · 2026-07-01 · [解读](https://aisafetyhot.com/items/q96177c22fcg7mjnu9nm4jl8j)
-10. **[CheckMIABench: Firm Foundations For Membership Inference Attacks on Language Models](https://aclanthology.org/2026.acl-short.30/)**  
-   利用训练前后数据同分布的洞察构建LLM成员推断攻击基准，在Pythia和OLMo系列（70M至7B）上评估六种已发表攻击并开源模块化攻击库。 · `隐私与数据泄露` · Jeffrey George Wang … Seth Neel · ACL 2026 short
-11. **[Out of Distribution, Out of Luck: How Well Can LLMs Trained on Vulnerability Datasets Detect Top 25 CWE Weaknesses?](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/302/Out-of-Distribution-Out-of-Luck-How-Well-Can-LLMs-Trained-on-Vulnerability-Datasets)**  
-   构建人工整理的 BenchVul 测试集与高质量训练集 TitanVul，发现模型分布内准确率不能预测真实世界分布外表现，TitanVul 训练模型 OOD 准确率达0.881。 · `AI 与网络攻防` · Yikun Li … David Lo · ICSE 2026
-12. **[The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains](https://arxiv.org/abs/2612.39507)**  
-   对比前沿智能体基准官方验证器与 Oracle 评分，量化排名与优化失真 · Fidian Team … Mike Watts · arXiv 2612.39507 · 2026-12-23 · [解读](https://aisafetyhot.com/items/p1eo835wruf116kgno6w0zhaf)
-13. **[Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges](https://arxiv.org/abs/2612.33793)**  
-   冻结思维链只改署名来源，重放给审计模型测评审偏移 · Yang Lu … Weidong Shi · arXiv 2612.33793 · 2026-12-21 · [解读](https://aisafetyhot.com/items/ghszqxf8l3p9cgvjqyzlef7xc)
-14. **[Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](https://arxiv.org/abs/2612.34047)**  
-   实证研究 LLM 与编码智能体是否使用被禁止或过时的测试 · `奖励作弊` · Oussama Ben Sghaier … Houari Sahraoui · arXiv 2612.34047 · 2026-12-21 · [解读](https://aisafetyhot.com/items/dis3wyer9tzovzsd6iguwteat)
-15. **[When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.34833)**  
-   提出检索诱导认识漂移指标，审计商用助手并测试屏蔽指令 · Emanuela Gallinelli … Fabio Massimo Zanzotto · arXiv 2612.34833 · 2026-12-21 · [解读](https://aisafetyhot.com/items/ishw5h6ls6f4unyl7vvt2rd74)
-16. **[AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?](https://arxiv.org/abs/2612.32716)**  
-   构建审计轨迹证据选择基准，评测审计者所需证据与弃答 · Yucheng Du … Yue Zhao · arXiv 2612.32716 · 2026-12-20 · [解读](https://aisafetyhot.com/items/fdalldo22yv06sldbqqbsxcf3)
-17. **[Continuous-Time Unlearning](https://arxiv.org/abs/2612.32662)**  
-   提出连续时间模型的前瞻式片段反学习架构 CISU · Guangsheng Yu … Qin Wang · arXiv 2612.32662 · 2026-12-19 · [解读](https://aisafetyhot.com/items/jvjge0p586zt3iwj35zmmfz0j)
-18. **[BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](https://huggingface.co/papers/2612.40707)**  
-   BenchSage 是一条自主流水线，可将自然语言请求转化为经过验证的智能体基准。 · Yixuan Tang, Yi Yang · arXiv 2612.40707 · 2026-12-24 · [解读](https://aisafetyhot.com/items/pgm1l21htgp7sfgk7rcboe8q6)
-19. **[VAgentX: Unifying Video Agent Capabilities and Evaluation](https://huggingface.co/papers/2612.37373)**  
-   VAgentX：统一视频智能体能力与评估 · Yuxi Chen … Yeying Jin · arXiv 2612.37373 · 2026-12-22 · [解读](https://aisafetyhot.com/items/d40cm5qbodr2xgjuo0i5cgjqu)
-20. **[Aligning Rule-Governed Agents and Their Evaluation](https://arxiv.org/abs/2612.36294)**  
-   提出跨角色规则对齐的智能体评估框架并检验归因 · Pankaj Malhotra … Karan Yadav · arXiv 2612.36294 · 2026-12-22 · [解读](https://aisafetyhot.com/items/ezl8ebe74e5leyrlace0rv1bo)
-21. **[Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents](https://arxiv.org/abs/2612.40789)**  
-   研究查询改写策略如何放大 RAG 智能体的知识抽取 · Yixing Dai … Hecheng Cai · arXiv 2612.40789 · 2026-12-22 · [解读](https://aisafetyhot.com/items/ur43lawqe18xgzjkbaifvugn5)
-22. **[Cross-provider Refusal of AI Agents: Lessons from Revocation in the Web PKI](https://arxiv.org/abs/2612.38116)**  
-   提出拒绝的五项属性，评估网页 PKI 与智能体身份文档 · Arjhun Swaminathan … Kevin Kohler · arXiv 2612.38116 · 2026-12-22 · [解读](https://aisafetyhot.com/items/t9b96kq6jnf4fzgjywadtbwdh)
-23. **[BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://huggingface.co/papers/2612.35410)**  
-   BeyondDRC：在模拟 IC 版图中对 LLM 智能体与人类专家进行压测 · Xintian Li … Lu Jie · arXiv 2612.35410 · 2026-12-21 · [解读](https://aisafetyhot.com/items/wa7vi179rjz7kos03t354e6wk)
-24. **[Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers](https://arxiv.org/abs/2612.35918)**  
-   提出 Peer Check，用第二模型同意度为二元分类置信度打分 · Melvin Smith Sam Bruce, Vignesh Balaji · arXiv 2612.35918 · 2026-12-21 · [解读](https://aisafetyhot.com/items/pgrt8rhdqiys7fcu037lxix33)
-25. **[Clicking the Past: When Screen History Misdirects Computer-Use Agents](https://huggingface.co/papers/2612.33907)**  
-   发现多帧屏幕历史误导点击，提出免训练解耦定位方法 · `Agent 安全` · Tianyu Ding … Luming Liang · arXiv 2612.33907 · 2026-12-21 · [解读](https://aisafetyhot.com/items/bmqbbjsh6kisaz94zkrunrp6p)
-26. **[Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](https://arxiv.org/abs/2612.34436)**  
-   评测 interRAI 评估生成临床摘要的质量、安全与公平 · Mahfuz Rahman … Jim Warren · arXiv 2612.34436 · 2026-12-21 · [解读](https://aisafetyhot.com/items/usfcyadj30o8odfs9tfe34way)
-27. **[Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation](https://arxiv.org/abs/2612.34794)**  
-   提出基于宪章的 RLAIF 方法训练小模型做搜索查询安全审核 · Sangho Kim … Changwan Jo · arXiv 2612.34794 · 2026-12-21 · [解读](https://aisafetyhot.com/items/y0dub7jfle878h0p2g8rha7jr)
-28. **[FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079)**  
-   提出免训练正交换基伪装 MoE 安全神经元，抵御剪枝攻击 · Gong Cheng … Xi Luo · arXiv 2612.34079 · 2026-12-21 · [解读](https://aisafetyhot.com/items/n33l0u89s1u9613xjfy49c5rv)
-29. **[Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models](https://arxiv.org/abs/2612.33897)**  
-   用五层对称性框架测量残差流几何并做单参数控制 · Jioh Jung · arXiv 2612.33897 · 2026-12-21 · [解读](https://aisafetyhot.com/items/o0nsrpgbu5pd6cimdh94nfrc7)
-30. **[Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels](https://arxiv.org/abs/2612.33995)**  
-   提出无标签足迹推与方向编辑，解锁密码锁沙袋模型 · Caleb DeLeeuw … Linh Le · arXiv 2612.33995 · 2026-12-21 · [解读](https://aisafetyhot.com/items/oi5oag0j3bs6z5hs82ginmatw)
+1. **[Behavior Graphs: Unsupervised Graph Structures for Interpreting Robot Deployment Data](https://arxiv.org/abs/2611.00405)**  
+   提出 behavior graphs，将机器人部署轨迹压缩为可解释有向图 · Erik Bauer … Masha Itkina · arXiv 2611.00405 · 2026-10-30 · [解读](https://aisafetyhot.com/items/cxapdxu3gnwkt5k8bq8bewgyt)
+2. **[Self-Improvement with Auxiliary Rewards: Learning from Verified Traces and Evaluating Transfer](https://huggingface.co/papers/2610.41296)**  
+   提出用辅助轨迹偏好改进小模型自我改进的训练方法 · Minju Gwak, Alan Ritter · arXiv 2610.41296 · 2026-10-30 · [解读](https://aisafetyhot.com/items/fms3el1nvdfxfykcpzkuojiht)
+3. **[Scaling Trends for Lie Detector Oversight in Preference Learning](https://arxiv.org/abs/2607.01567v1)**  
+   扩展 SOLiD 至 405B 规模，用内部激活训练的谎言检测器监督偏好学习标注 · Oskar J. Hollinsworth … Chris Cundy · arXiv 2607.01567 · 2026-07-02 · [解读](https://aisafetyhot.com/items/z6ak37xtf4ha5z9q7dgsj8dbn)
+4. **[Towards Anytime-Valid Statistical Watermarking](https://neurips.cc/virtual/2026/poster/148466)**  
+   提出首个基于 e-value 的水印框架 Anchored E-Watermarking，支持随时有效推断，检测所需平均 token 预算减少 13-15%。 · `防御与护栏` · Baihe Huang … Michael Jordan · NeurIPS 2026 poster
+5. **[TraceRouter: Robust Safety for Large Foundation Models via Path-Level Intervention](https://openreview.net/forum?id=Qg8cAQC5sU)**  
+   提出TraceRouter框架，用SAE和特征影响分数追踪并切断有害语义的跨层因果传播路径，在对抗鲁棒性与通用效用间取得更优权衡。 · `可解释性` · Chuancheng Shi … Tat-Seng Chua · ICML 2026 regular
+6. **[SCARCE: Scalable Cascade Analysis for Rare-event Characterisation via Embeddings](https://arxiv.org/abs/2606.29623v1)**  
+   提出 SCARCE 框架，用嵌入几何标尺做子集模拟以估计越狱等稀有安全事件概率 · Yingjie Wang … Xiaowei Huang · arXiv 2606.29623 · 2026-06-28 · [解读](https://aisafetyhot.com/items/z9rehy76jw7x99zrlmrr4m43q)
+7. **[Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions](https://arxiv.org/abs/2612.45306)**  
+   提出独立取证并三值裁决的运行时守卫，阻止智能体越权操作 · `Agent 安全` · Sabrine Ennaji … Peter Garraghan · arXiv 2612.45306 · 2026-12-28 · [解读](https://aisafetyhot.com/items/sfq56x68ao34y21j4s2bhl41w)
+8. **[Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting](https://arxiv.org/abs/2612.44150)**  
+   提出多场景基准评测记忆智能体的选择性遗忘 · Wenjing Tan … Jitao Sang · arXiv 2612.44150 · 2026-12-28 · [解读](https://aisafetyhot.com/items/histsb5hwl9tk17h6zfsdxe6h)
+9. **[Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning](https://arxiv.org/abs/2612.44629)**  
+   论文提出 Safe-Anchored Relocation（SAR）方法改进 LLM 遗忘（unlearning），即在无需代价高昂重新训练的情况下去除模型中的特定知识。 · Peng Cui … Lijie Hu · arXiv 2612.44629 · 2026-12-28 · [解读](https://aisafetyhot.com/items/zey9nv64ao1vj79ufj8r72jc0)
+10. **[Polyphony: Recursive Self-Improvement for Agent Red-Teaming](https://arxiv.org/abs/2612.44660)**  
+   提出递归自我改进框架，共同演化红队智能体的 harness 与 playbook · `越狱与攻击` · Tengyun Ma … Daojing He · arXiv 2612.44660 · 2026-12-28 · [解读](https://aisafetyhot.com/items/ky0ivjiowfmzq6dmyqztgl1yz)
+11. **[What a Compressed Model Reveals About Its Owner's Private Data](https://arxiv.org/abs/2612.45198)**  
+   提出基于神经元吸收的成员推断与主题属性推断攻击 · Alberto Fernández-Hernández … Enrique S. Quintana-Ortí · arXiv 2612.45198 · 2026-12-28 · [解读](https://aisafetyhot.com/items/deddrsuq5izdb6ckwx2hlitil)
+12. **[Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs](https://arxiv.org/abs/2612.45149)**  
+   提出用密码学证明实现 AI 治理声明可验证的框架 · Simona Ramos, Vanesa Daza · arXiv 2612.45149 · 2026-12-28 · [解读](https://aisafetyhot.com/items/oyy5r0hbnfemickv1nbjbtslb)
+13. **[Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation](https://arxiv.org/abs/2612.44868)**  
+   研究者筛选七个开放权重 LLM 作为涌现性失配评估的评判模型，发现 Qwen3.5-35B-A3B 与现有 GPT-4o 协议判定最接近。 · Mikhail Seleznyov … Elena Tutubalina · arXiv 2612.44868 · 2026-12-28 · [解读](https://aisafetyhot.com/items/xnqbnyl86clg05608a383e8p9)
+14. **[Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers](https://arxiv.org/abs/2612.45023)**  
+   提出密码分析式提取方法，从 logits 恢复 MoE Transformer 全部参数 · Shi Tang … Xiaoyang Dong · arXiv 2612.45023 · 2026-12-28 · [解读](https://aisafetyhot.com/items/lh0uhb00hsm9n38mf7dtbhhlj)
+15. **[PathBalance: Diagnosing Path-Load Imbalance in Dense Language Models](https://arxiv.org/abs/2612.44529)**  
+   论文将稠密语言模型微调后计算向少数注意力头、MLP 神经元和残差维度集中的现象称为路径负载失衡，并提出负载感知 dropout 方法 PathBalance。 · Dushyant Singh Chauhan, Nils Lukas · arXiv 2612.44529 · 2026-12-28 · [解读](https://aisafetyhot.com/items/c43r5qljsg3zrhhywhawhmh47)
+16. **[You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference](https://arxiv.org/abs/2612.43682)**  
+   研究者提出 TELEX，一个在完全同态加密（FHE）下进行非交互式自回归 LLM 推理的框架，旨在降低服务端部署中的敏感数据泄露风险。 · Jiahao Zhong … Kwok-Yan Lam · arXiv 2612.43682 · 2026-12-27 · [解读](https://aisafetyhot.com/items/i695feuv108kl1pc4b89p83bf)
+17. **[How Does Communication Fail in Distributed Runtime Agent Coordination?](https://arxiv.org/abs/2612.43804)**  
+   分布式运行时智能体协调中的通信如何失败？ · Xisen Wang … Jindong Gu · arXiv 2612.43804 · 2026-12-27 · [解读](https://aisafetyhot.com/items/ch7lvrt7exosgjycmi9xc343g)
+18. **[The Shape of Robustness: Understanding and Mitigating Corpus Poisoning Through Embedding Geometry](https://arxiv.org/abs/2612.42831)**  
+   研究者提出 HEART，一种通过重塑嵌入空间几何来防御语料库投毒的训练时方法。 · Matan Ben-Tov … Mahmood Sharif · arXiv 2612.42831 · 2026-12-26 · [解读](https://aisafetyhot.com/items/wgjmv4tb1ykguqi9pokiiaand)
+19. **[Privacy-Preserving Edge-Cloud Agent Collaboration through Commitment-Boundary Verification](https://arxiv.org/abs/2612.44822)**  
+   论文提出隐私保护控制卸载框架，让边缘端保留明文执行权，云端无状态评审器只审计提交草稿。 · Tao Huang … Chen Hou · arXiv 2612.44822 · 2026-12-28 · [解读](https://aisafetyhot.com/items/zj01vly49inormzar3zn6wye3)
+20. **[Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff](https://arxiv.org/abs/2612.44870)**  
+   审计多智能体编码交接的隔离缺口与规格洗白 · Xingfu Zhou, Pengfei Wang · arXiv 2612.44870 · 2026-12-28 · [解读](https://aisafetyhot.com/items/x8s8ogo1x4gytdwxuwbw0vvx6)
+21. **[PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair](https://arxiv.org/abs/2612.44616)**  
+   PrivRepair 是一种面向多技能 LLM 智能体工作流的运行时隐私防御方法，通过任务感知双向追踪与修复减少中间输出中的敏感信息泄露。 · Peng Ying … Zhixiao Wang · arXiv 2612.44616 · 2026-12-28 · [解读](https://aisafetyhot.com/items/kojar3w3u3gla5vw7yz6ujavy)
+22. **[Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments](https://arxiv.org/abs/2612.45209)**  
+   提出分离确定性与概率性工具调用的强制控制架构 · `Agent 安全` · Gopi Balasingam · arXiv 2612.45209 · 2026-12-28 · [解读](https://aisafetyhot.com/items/pt6t9llwz7zskfrci9ntw1yqr)
+23. **[Evaluating Mobile Agent Safety in Real-World Scam Scenarios](https://arxiv.org/abs/2612.44229)**  
+   构建移动诈骗场景基准，评测移动智能体的安全表现 · `Agent 安全` · Xinyi Wu … Geng Hong · arXiv 2612.44229 · 2026-12-28 · [解读](https://aisafetyhot.com/items/e8rt65g424o2lyet3ifgffhyl)
+24. **[Towards Measuring Secure Agent Deployment In The Indian Institutional Context](https://arxiv.org/abs/2612.44360)**  
+   论文提出三个面向印度机构场景的 Inspect 概念验证环境，用于测量智能体在数字公共基础设施中的安全部署风险。 · Basil Labib, Sai Sasank Yadati · arXiv 2612.44360 · 2026-12-28 · [解读](https://aisafetyhot.com/items/smugz72uv6nj6okxviz9nrmyl)
+25. **[TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose](https://huggingface.co/papers/2612.44071)**  
+   研究者提出 TouchOrPose 诊断基准，检验视觉到触觉模型预测的究竟是压力还是只读出了手部姿态。 · Zhuoyu Wu … Heshan Li · arXiv 2612.44071 · 2026-12-28 · [解读](https://aisafetyhot.com/items/c4khg995mtno11srnjephe06g)
+26. **[Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](https://arxiv.org/abs/2612.45073)**  
+   在密封沙箱中对比中美开源模型的外泄、注入与事实行为 · `Agent 安全` · Travis Lelle · arXiv 2612.45073 · 2026-12-28 · [解读](https://aisafetyhot.com/items/duonw341op9mnl46gmd9o2zlz)
+27. **[Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety](https://arxiv.org/abs/2612.44735)**  
+   论文提出 Agentic Weight Programming，一种无梯度微调方法，使对齐 LLM 在学习新任务时保持安全。 · Peng Zhang … Bin Zhu · arXiv 2612.44735 · 2026-12-28 · [解读](https://aisafetyhot.com/items/s3yxmm1s1f31u56xfhaxamj1y)
+28. **[TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory](https://arxiv.org/abs/2612.45072)**  
+   研究者提出 TimingAttack，一种针对基于动态图的智能体记忆的定向投毒攻击，可在记忆更新与防御之后仍然有效。 · Yanli Jiang … Siyu Xia · arXiv 2612.45072 · 2026-12-28 · [解读](https://aisafetyhot.com/items/nvs38vld9hg41xchtykmz15i5)
+29. **[When Every Layer Says Success: Independent Measurement of Silent Policy Misses in Cross-System AI Workflows](https://arxiv.org/abs/2612.44307)**  
+   论文提出 PolicyClosureBench，用于独立测量跨系统智能体工作流中所有层级报告成功但策略要求未完成的静默策略遗漏。 · Shreshta Shyamsundar … Muralidharan G · arXiv 2612.44307 · 2026-12-28 · [解读](https://aisafetyhot.com/items/hbm16j21xu7v85c6z8ndf1381)
+30. **[Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies](https://arxiv.org/abs/2612.44514)**  
+   提出测量伪造提示注入，在 VLA 策略任务文本中写入伪造关节读数 · Itamar Eliakim, Yoni Birman · arXiv 2612.44514 · 2026-12-28 · [解读](https://aisafetyhot.com/items/os0sqg0zk2ofs0tnjrc411c2z)
 
 [往期每日论文](daily-papers/2026) · [论文库](https://aisafetyhot.com/zh/papers)
 
-**按方向**：[Agent 安全](daily-papers/topics/agent-security.md) 97 · [防御与护栏](daily-papers/topics/defense.md) 59 · [越狱与攻击](daily-papers/topics/jailbreak.md) 29 · [后门与投毒](daily-papers/topics/backdoor.md) 26 · [隐私与数据泄露](daily-papers/topics/privacy.md) 18 · [奖励作弊](daily-papers/topics/reward-hacking.md) 15 · [对齐](daily-papers/topics/alignment.md) 11 · [监控与 AI 控制](daily-papers/topics/ai-control.md) 8 · [欺骗与谋划](daily-papers/topics/scheming.md) 5 · [AI 与网络攻防](daily-papers/topics/cyber.md) 5 · [可解释性](daily-papers/topics/interpretability.md) 4 · [红队测试与挑战赛](daily-papers/topics/red-teaming.md) 3 · [开源模型与权重安全](daily-papers/topics/open-models.md) 3 · [提示注入](daily-papers/topics/prompt-injection.md) 3 · [危险能力](daily-papers/topics/dangerous-capabilities.md) 3 · [儿童、青少年与心理健康](daily-papers/topics/minors-mental-health.md) 2 · [供应链安全](daily-papers/topics/supply-chain.md) 2
+**按方向**：[Agent 安全](daily-papers/topics/agent-security.md) 101 · [防御与护栏](daily-papers/topics/defense.md) 60 · [越狱与攻击](daily-papers/topics/jailbreak.md) 30 · [后门与投毒](daily-papers/topics/backdoor.md) 26 · [隐私与数据泄露](daily-papers/topics/privacy.md) 18 · [奖励作弊](daily-papers/topics/reward-hacking.md) 15 · [对齐](daily-papers/topics/alignment.md) 11 · [监控与 AI 控制](daily-papers/topics/ai-control.md) 8 · [可解释性](daily-papers/topics/interpretability.md) 5 · [欺骗与谋划](daily-papers/topics/scheming.md) 5 · [AI 与网络攻防](daily-papers/topics/cyber.md) 5 · [红队测试与挑战赛](daily-papers/topics/red-teaming.md) 3 · [开源模型与权重安全](daily-papers/topics/open-models.md) 3 · [提示注入](daily-papers/topics/prompt-injection.md) 3 · [危险能力](daily-papers/topics/dangerous-capabilities.md) 3 · [儿童、青少年与心理健康](daily-papers/topics/minors-mental-health.md) 2 · [供应链安全](daily-papers/topics/supply-chain.md) 2
 <!-- papers:end -->
 
 ## 反馈

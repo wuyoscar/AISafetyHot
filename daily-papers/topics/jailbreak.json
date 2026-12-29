@@ -1,5 +1,30 @@
 [
   {
+    "id": "ky0ivjiowfmzq6dmyqztgl1yz",
+    "kind": "arxiv",
+    "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+    "titleZh": "Polyphony：面向智能体红队测试的递归自我改进",
+    "line": "提出递归自我改进框架，共同演化红队智能体的 harness 与 playbook",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.44660",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44660",
+    "site": "https://aisafetyhot.com/items/ky0ivjiowfmzq6dmyqztgl1yz",
+    "authors": [
+      "Tengyun Ma",
+      "Yihao Zhang",
+      "Hangsheng Zhang",
+      "Meng Sun",
+      "Daojing He"
+    ],
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "jmfh60a7znn8i4b9rxuxex3qs",
     "kind": "arxiv",
     "title": "Inference-Time Attention Manipulation",

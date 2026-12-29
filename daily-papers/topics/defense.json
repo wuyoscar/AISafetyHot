@@ -1,5 +1,30 @@
 [
   {
+    "id": "neurips:2026:xbsjNKS4Iq",
+    "kind": "conference",
+    "title": "Towards Anytime-Valid Statistical Watermarking",
+    "titleZh": "迈向随时有效的统计水印",
+    "line": "提出首个基于 e-value 的水印框架 Anchored E-Watermarking，支持随时有效推断，检测所需平均 token 预算减少 13-15%。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/148466",
+    "site": null,
+    "authors": [
+      "Baihe Huang",
+      "Eric Xu",
+      "Kannan Ramchandran",
+      "Jiantao Jiao",
+      "Michael Jordan"
+    ],
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "tx2vdu54k3dn5nv4h1iawtvcp",
     "kind": "arxiv",
     "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",

@@ -1,5 +1,33 @@
 [
   {
+    "id": "icml:2026:Qg8cAQC5sU",
+    "kind": "conference",
+    "title": "TraceRouter: Robust Safety for Large Foundation Models via Path-Level Intervention",
+    "titleZh": "TraceRouter：通过路径级干预实现大模型鲁棒安全",
+    "line": "提出TraceRouter框架，用SAE和特征影响分数追踪并切断有害语义的跨层因果传播路径，在对抗鲁棒性与通用效用间取得更优权衡。",
+    "topics": [
+      {
+        "slug": "interpretability",
+        "name": "可解释性"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=Qg8cAQC5sU",
+    "site": null,
+    "authors": [
+      "Chuancheng Shi",
+      "Shangze Li",
+      "Wenjun Lu",
+      "Wenhua Wu",
+      "Fei Shen",
+      "Cong Wang",
+      "Zifeng Cheng",
+      "Tat-Seng Chua"
+    ],
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "neurips:2026:cPe7nDE362",
     "kind": "conference",
     "title": "MMDiff: Multimodal Model Diffing for Feature Discovery and Control",
