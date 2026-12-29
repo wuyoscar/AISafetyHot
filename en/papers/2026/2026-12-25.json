@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 96,
-      "translated": 95,
-      "pending": 1,
+      "total": 98,
+      "translated": 96,
+      "pending": 2,
       "status": "partial"
     }
   },
@@ -26,7 +26,7 @@
     "id": "ge9ngo9cnwpqukdeoha7uh5hq",
     "arxivId": "2612.40277",
     "title": "Improving Attacks on Agents with Adversarial Decision Support",
-    "titleEn": "Improving Attacks on Agents with Adversarial Decision Support",
+    "titleEn": "Improving attacks on agents with adversarial decision support",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,9 +40,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 94,
-      "translated": 93,
-      "pending": 1,
-      "status": "partial"
+      "translated": 94,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -95,7 +95,7 @@
     "id": "mqj0dtai1zfa6cnouv2k13a0p",
     "arxivId": "2612.41217",
     "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-    "titleEn": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "titleEn": "What you can't see is what you're running: a security analysis of ephemeral software in AI coding agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 71,
-      "translated": 70,
-      "pending": 1,
-      "status": "partial"
+      "translated": 71,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]

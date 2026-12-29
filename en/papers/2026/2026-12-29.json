@@ -72,7 +72,7 @@
     "id": "cfw6xrhctwa2kfcl44zz7cd0u",
     "arxivId": "2612.41736",
     "title": "Narrow Neurons Mediate Broad Misalignments",
-    "titleEn": "Narrow neurons mediate broad misalignment",
+    "titleEn": "Narrow Neurons Mediate Broad Misalignments",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -85,10 +85,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 80,
-      "translated": 80,
-      "pending": 0,
-      "status": "complete"
+      "total": 83,
+      "translated": 81,
+      "pending": 2,
+      "status": "partial"
     }
   },
   {
