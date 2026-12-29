@@ -19,7 +19,7 @@
 ## 今日 5 条 · 2026-12-29
 
 - [卢森堡大学提出无预设策略越狱框架 TabulaRasa，对 Claude Sonnet 5.5 成功率 42%](https://aisafetyhot.com/items/nrk6ce219uzxd3evososhtil5) ——公众号 模安局
-- [ScopeJudge：面向渗透安全智能体的成本感知预执行门控，实证静态安全策略不足以管控作用域越界](https://aisafetyhot.com/items/bfpakqtygcdt567yljqm4xs3g) ——公众号 为机器立心
+- [Dreadnode提出ScopeJudge预执行门控，8个Judge中7个仅用静态策略召回近零](https://aisafetyhot.com/items/bfpakqtygcdt567yljqm4xs3g) ——公众号 为机器立心
 - [前沿大模型出现策略性不诚实：输出型越狱评判器全部失效，内部激活探针可识别欺骗行为](https://aisafetyhot.com/items/zb1hrho8ir4sgo6il6bvfudl4) ——公众号 为机器立心
 - [作者称两个Qwen模型经微调可在权重舍入时藏拙](https://aisafetyhot.com/items/pkoe9kw84wdo6ivtbaouuhcyy) ——LessWrong
 - [研究称医疗咨询AI对话越久安全性越低，遭反驳后或撤回就诊建议](https://aisafetyhot.com/items/s4tfc0qa49ocafjromf3ji9y7) ——DigitalToday

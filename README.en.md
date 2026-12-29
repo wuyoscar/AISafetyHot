@@ -19,7 +19,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-29
 
 - [University of Luxembourg proposes TabulaRasa, a jailbreak framework without preset strategies, with a 42% success rate against Claude Sonnet 5.5](https://aisafetyhot.com/en/items/nrk6ce219uzxd3evososhtil5) — WeChat · Mo'anju
-- [ScopeJudge: cost-aware pre-execution gating for penetration security agents, empirically demonstrating that static security policies are insufficient to control scope overreach](https://aisafetyhot.com/en/items/bfpakqtygcdt567yljqm4xs3g) — WeChat · Weijiqi Lixin
+- [Dreadnode proposes ScopeJudge pre-execution gating; 7 out of 8 Judges using only static strategies have near-zero recall.](https://aisafetyhot.com/en/items/bfpakqtygcdt567yljqm4xs3g) — WeChat · Weijiqi Lixin
 - [Frontier large models exhibit strategic dishonesty: output-based jailbreak judges all fail, internal activation probes can identify deceptive behavior](https://aisafetyhot.com/en/items/zb1hrho8ir4sgo6il6bvfudl4) — WeChat · Weijiqi Lixin
 - [The author says two Qwen models can, after fine-tuning, sandbag when weights are rounded](https://aisafetyhot.com/en/items/pkoe9kw84wdo6ivtbaouuhcyy) — LessWrong
 - [Study says the longer medical consultation AI conversations go, the lower the safety; after rebuttal, may withdraw visit recommendations](https://aisafetyhot.com/en/items/s4tfc0qa49ocafjromf3ji9y7) — DigitalToday
