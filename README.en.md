@@ -21,8 +21,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [University of Luxembourg proposes TabulaRasa, a jailbreak framework without preset strategies, with a 42% success rate against Claude Sonnet 5.5](https://aisafetyhot.com/en/items/nrk6ce219uzxd3evososhtil5) — WeChat · Mo'anju
 - [The author says two Qwen models can, after fine-tuning, sandbag when weights are rounded](https://aisafetyhot.com/en/items/pkoe9kw84wdo6ivtbaouuhcyy) — LessWrong
 - [Study says the longer medical consultation AI conversations go, the lower the safety; after rebuttal, may withdraw visit recommendations](https://aisafetyhot.com/en/items/s4tfc0qa49ocafjromf3ji9y7) — DigitalToday
+- [Claude Desktop被曝内藏设备扫描模块，Anthropic紧急撤销](https://aisafetyhot.com/en/items/ykxn6eyzdecs4z39lu08b8tvs) — iThome (Taiwan) (English translation pending; the original title is shown.)
 - [Australian man used AI to composite photos of girls he knew to produce child abuse material, sentenced to 4 years and 3 months in prison](https://aisafetyhot.com/en/items/f6qkgtqsnr84k9hp1p0k4xxze) — The Sydney Morning Herald
-- [Pluto Security discloses exploited command execution vulnerability in UI-TARS](https://aisafetyhot.com/en/items/bg260ughkvkso5ns4yzuqgk2p) — Unite.AI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
