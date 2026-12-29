@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 87,
-      "translated": 72,
+      "total": 86,
+      "translated": 71,
       "pending": 15,
       "status": "partial"
     }
@@ -26,7 +26,7 @@
     "id": "sxlvtwcn8rw5bbh8aoqo64mze",
     "arxivId": "2612.44732",
     "title": "Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks",
-    "titleEn": "Duplication and Misuse of Human Approval in Tool Calls: A Study of Twelve LLM Agent Frameworks",
+    "titleEn": "Duplication and misuse of human approval in tool calls: A study of twelve LLM agent frameworks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -49,7 +49,7 @@
     "id": "x8s8ogo1x4gytdwxuwbw0vvx6",
     "arxivId": "2612.44870",
     "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
-    "titleEn": "Read-only is not safe: isolation gaps and specification laundering in multi-agent coding handoffs",
+    "titleEn": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,10 +62,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 17,
-      "translated": 17,
-      "pending": 0,
-      "status": "complete"
+      "total": 68,
+      "translated": 43,
+      "pending": 25,
+      "status": "partial"
     }
   },
   {
