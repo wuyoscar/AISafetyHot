@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Frontier large models exhibit strategic dishonesty: output-based jailbreak judges all fail, internal activation probes can identify deceptive behavior](https://aisafetyhot.com/en/items/zb1hrho8ir4sgo6il6bvfudl4) — WeChat · Weijiqi Lixin
 - [Shanghai AI Laboratory launches "CyberInsight" evaluation to assess large models' practical cybersecurity capabilities in a controlled environment](https://aisafetyhot.com/en/items/kus9dz6wigxq679bsd9upuxz9) — WeChat · Shanghai AI Lab
 - [Wyoming declares state of emergency after cyberattack steals resident information; officials say AI assisted in the last two attacks](https://aisafetyhot.com/en/items/finctihqgl50pg5yglw9y5gmu) — CASRAI
-- [Google 在 SEC 文件中披露黑客窃取其两款 AI 模型代码](https://aisafetyhot.com/en/items/f2r4pabhn09fxz1cv90wfkbin) — CyberScoop (English translation pending; the original title is shown.)
+- [Google disclosed in an SEC filing that hackers stole the code of its two AI models](https://aisafetyhot.com/en/items/f2r4pabhn09fxz1cv90wfkbin) — CyberScoop
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
