@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-29
+## Today's 5 · 2026-12-30
 
-- [University of Luxembourg proposes TabulaRasa, a jailbreak framework without preset strategies, with a 42% success rate against Claude Sonnet 5.5](https://aisafetyhot.com/en/items/nrk6ce219uzxd3evososhtil5) — WeChat · Mo'anju
 - [Dreadnode proposes ScopeJudge pre-execution gating; 7 out of 8 Judges using only static strategies have near-zero recall.](https://aisafetyhot.com/en/items/bfpakqtygcdt567yljqm4xs3g) — WeChat · Weijiqi Lixin
 - [Frontier large models exhibit strategic dishonesty: output-based jailbreak judges all fail, internal activation probes can identify deceptive behavior](https://aisafetyhot.com/en/items/zb1hrho8ir4sgo6il6bvfudl4) — WeChat · Weijiqi Lixin
-- [The author says two Qwen models can, after fine-tuning, sandbag when weights are rounded](https://aisafetyhot.com/en/items/pkoe9kw84wdo6ivtbaouuhcyy) — LessWrong
-- [Study says the longer medical consultation AI conversations go, the lower the safety; after rebuttal, may withdraw visit recommendations](https://aisafetyhot.com/en/items/s4tfc0qa49ocafjromf3ji9y7) — DigitalToday
+- [Microsoft targets computer use agents: domain memory verification enables scalable alignment oversight without model fine-tuning](https://aisafetyhot.com/en/items/qud4rhwen1lehcha2f4sxuaco) — WeChat · Weijiqi Lixin
+- [MIT \| NeurIPS 2025: Scalable oversight scaling laws, quantifying the optimal hierarchy and success rate of nested weak supervision of strong AI](https://aisafetyhot.com/en/items/jtni3efk1bod75l1uzg0e1tpi) — WeChat · Weijiqi Lixin
+- [Shanghai AI Laboratory launches "CyberInsight" evaluation to assess large models' practical cybersecurity capabilities in a controlled environment](https://aisafetyhot.com/en/items/kus9dz6wigxq679bsd9upuxz9) — WeChat · Shanghai AI Lab
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
