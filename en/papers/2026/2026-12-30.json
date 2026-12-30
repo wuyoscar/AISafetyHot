@@ -1,5 +1,28 @@
 [
   {
+    "id": "ts6vnwa2vub3ooo34vqua9ap5",
+    "arxivId": "2612.45723",
+    "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+    "titleEn": "Beyond attack success rate: understanding and evaluating cross-agent attacks with MASRange",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45723",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ts6vnwa2vub3ooo34vqua9ap5"
+    },
+    "publishedAt": "2026-12-29T00:58:00.000Z",
+    "timelineAt": "2026-12-30T05:33:06.182Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 28,
+      "translated": 28,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
     "id": "iz3lwssr6ucao7l0g8sh2h9bk",
     "arxivId": "2612.46389",
     "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
@@ -10,16 +33,16 @@
       "paper": "https://arxiv.org/abs/2612.46389",
       "aisafetyhot": "https://aisafetyhot.com/en/items/iz3lwssr6ucao7l0g8sh2h9bk"
     },
-    "publishedAt": null,
+    "publishedAt": "2026-12-29T11:05:28.000Z",
     "timelineAt": "2026-12-30T05:33:06.330Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 3,
-      "translated": 0,
-      "pending": 3,
-      "status": "original"
+      "total": 30,
+      "translated": 29,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -39,79 +62,56 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 11,
-      "translated": 7,
-      "pending": 4,
+      "total": 62,
+      "translated": 38,
+      "pending": 24,
       "status": "partial"
     }
   },
   {
-    "id": "ymc7y6w83m11cnqjk24mts1kf",
-    "arxivId": "2612.45789",
-    "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
-    "titleEn": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+    "id": "olc75e1xfjvjwkcr59wzokw4j",
+    "arxivId": "2612.46833",
+    "title": "Political Cycles in AI Safety Research",
+    "titleEn": "Political Cycles in AI Safety Research",
     "summary": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.45789",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/ymc7y6w83m11cnqjk24mts1kf"
+      "paper": "https://arxiv.org/abs/2612.46833",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/olc75e1xfjvjwkcr59wzokw4j"
     },
-    "publishedAt": null,
-    "timelineAt": "2026-12-30T05:33:06.337Z",
+    "publishedAt": "2026-12-29T15:48:13.000Z",
+    "timelineAt": "2026-12-30T05:33:06.069Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 3,
-      "translated": 0,
-      "pending": 3,
-      "status": "original"
+      "total": 28,
+      "translated": 27,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
-    "id": "tv52hs8xvcis9hvsgkf8r7905",
-    "arxivId": "2612.46851",
-    "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
-    "titleEn": "Firefly effect: emergent temporal synchronization in multi-agent LLMs",
+    "id": "opsfwtgyq66cd857lobczf3ah",
+    "arxivId": "2612.45896",
+    "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
+    "titleEn": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
     "summary": null,
     "quickRead": null,
     "links": {
-      "paper": "https://arxiv.org/abs/2612.46851",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/tv52hs8xvcis9hvsgkf8r7905"
+      "paper": "https://arxiv.org/abs/2612.45896",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/opsfwtgyq66cd857lobczf3ah"
     },
-    "publishedAt": "2026-12-29T16:00:26.000Z",
-    "timelineAt": "2026-12-30T05:33:06.359Z",
+    "publishedAt": "2026-12-29T04:14:30.000Z",
+    "timelineAt": "2026-12-30T05:33:06.189Z",
     "translation": {
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 9,
-      "translated": 9,
-      "pending": 0,
-      "status": "complete"
-    }
-  },
-  {
-    "id": "koow6i72j5qjh2xty74br5u96",
-    "arxivId": "2612.45942",
-    "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
-    "titleEn": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
-    "summary": null,
-    "quickRead": null,
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.45942",
-      "aisafetyhot": "https://aisafetyhot.com/en/items/koow6i72j5qjh2xty74br5u96"
-    },
-    "publishedAt": null,
-    "timelineAt": "2026-12-30T05:33:06.282Z",
-    "translation": {
-      "locale": "en",
-      "scope": "editorial_prose",
-      "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 3,
-      "translated": 0,
-      "pending": 3,
-      "status": "original"
+      "total": 29,
+      "translated": 25,
+      "pending": 4,
+      "status": "partial"
     }
   }
 ]
