@@ -18,7 +18,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2026-12-31
 
-- [作者称经权重空间编程，单个LoRA可编码100种行为](https://aisafetyhot.com/en/items/smni16f6lz1yhc8egfznjztjx) — LessWrong (English translation pending; the original title is shown.)
+- [The authors state that through weight-space programming, a single LoRA can encode 100 behaviors](https://aisafetyhot.com/en/items/smni16f6lz1yhc8egfznjztjx) — LessWrong
 - [Korea Financial Security Institute: 14 general AI models miss nearly 40% of financial attacks on average](https://aisafetyhot.com/en/items/io3j6so7y6dgjlpuxfexu3qva) — market-ink.co.kr
 - [CAIS and others propose the WMDP high-risk knowledge benchmark and the CUT unlearning method](https://aisafetyhot.com/en/items/z2ghxb8axz6extc8ogy1rjk9f) — WeChat · Weijiqi Lixin
 - [Scale AI study: LLMs improve novices' performance on virtual dual-use biology tasks, most subjects encountered no safety obstruction](https://aisafetyhot.com/en/items/layxb4xyz20wb96uw2gjhdpov) — WeChat · Weijiqi Lixin

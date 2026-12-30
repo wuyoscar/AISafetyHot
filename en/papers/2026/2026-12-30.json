@@ -3,7 +3,7 @@
     "id": "ts6vnwa2vub3ooo34vqua9ap5",
     "arxivId": "2612.45723",
     "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
-    "titleEn": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+    "titleEn": "Beyond Attack Success Rate: Understanding and Evaluating Cross-Agent Attacks with MASRange",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,16 +17,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 79,
-      "translated": 58,
-      "pending": 21,
-      "status": "partial"
+      "translated": 79,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "iz3lwssr6ucao7l0g8sh2h9bk",
     "arxivId": "2612.46389",
     "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-    "titleEn": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+    "titleEn": "Delete-to-Deceive: Weaponizing prompt injection sanitizers in LLM agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,9 +40,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 97,
-      "translated": 94,
-      "pending": 3,
-      "status": "partial"
+      "translated": 97,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -95,7 +95,7 @@
     "id": "opsfwtgyq66cd857lobczf3ah",
     "arxivId": "2612.45896",
     "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
-    "titleEn": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
+    "titleEn": "Measuring agent robustness requires domain-specific attacks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 94,
-      "translated": 70,
-      "pending": 24,
-      "status": "partial"
+      "translated": 94,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]
