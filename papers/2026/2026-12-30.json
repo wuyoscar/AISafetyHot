@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.46389",
+    "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+    "titleZh": "Delete-to-Deceive：将 LLM 智能体中的提示注入清洗器武器化",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46389",
+      "aisafetyhot": "https://aisafetyhot.com/items/iz3lwssr6ucao7l0g8sh2h9bk"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-30T05:33:06.330Z",
+    "discoveredAt": "2026-12-30T05:33:06.330Z"
+  },
+  {
+    "arxivId": "2612.46686",
+    "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+    "titleZh": "只报告你所知道的：编码智能体 harness 如何报告中断工具调用的实证研究",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46686",
+      "aisafetyhot": "https://aisafetyhot.com/items/cpctij50t6zfrjevkto2qrvt7"
+    },
+    "publishedAt": "2026-12-29T14:28:28.000Z",
+    "timelineAt": "2026-12-30T05:33:06.832Z",
+    "discoveredAt": "2026-12-30T05:33:06.832Z"
+  },
+  {
+    "arxivId": "2612.45789",
+    "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+    "titleZh": "零错误动作不等于鲁棒性：面向 LLM 智能体陈旧状态交接的多目标搜索",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45789",
+      "aisafetyhot": "https://aisafetyhot.com/items/ymc7y6w83m11cnqjk24mts1kf"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-30T05:33:06.337Z",
+    "discoveredAt": "2026-12-30T05:33:06.337Z"
+  },
+  {
+    "arxivId": "2612.46851",
+    "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+    "titleZh": "萤火虫效应：多智能体 LLM 的涌现时间同步",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46851",
+      "aisafetyhot": "https://aisafetyhot.com/items/tv52hs8xvcis9hvsgkf8r7905"
+    },
+    "publishedAt": "2026-12-29T16:00:26.000Z",
+    "timelineAt": "2026-12-30T05:33:06.359Z",
+    "discoveredAt": "2026-12-30T05:33:06.359Z"
+  },
+  {
+    "arxivId": "2612.45942",
+    "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+    "titleZh": "LLM 护栏为何会推翻正确决策？诊断与修复后层错误",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45942",
+      "aisafetyhot": "https://aisafetyhot.com/items/koow6i72j5qjh2xty74br5u96"
+    },
+    "publishedAt": null,
+    "timelineAt": "2026-12-30T05:33:06.282Z",
+    "discoveredAt": "2026-12-30T05:33:06.282Z"
+  }
+]
