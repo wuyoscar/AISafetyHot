@@ -18,7 +18,7 @@
 
 ## 今日 5 条 · 2026-12-31
 
-- [作者称经权重空间编程，单个LoRA可编码100种行为](https://aisafetyhot.com/items/smni16f6lz1yhc8egfznjztjx) ——LessWrong
+- [作者演示：一个LoRA经刻意构造可在100个指定强度下呈现100种行为](https://aisafetyhot.com/items/hyrl1a9y2deteo8zjtbane2v2) ——LessWrong
 - [韩国金融安全院：14种通用AI判定模型平均漏检近四成金融攻击](https://aisafetyhot.com/items/io3j6so7y6dgjlpuxfexu3qva) ——마켓잉크
 - [CAIS 等提出 WMDP 高危知识基准与 CUT 反遗忘方法](https://aisafetyhot.com/items/z2ghxb8axz6extc8ogy1rjk9f) ——公众号 为机器立心
 - [Scale AI 研究：LLM 提升新手虚拟两用生物学任务表现，多数受试者未遇安全阻碍](https://aisafetyhot.com/items/layxb4xyz20wb96uw2gjhdpov) ——公众号 为机器立心
