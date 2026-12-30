@@ -3,7 +3,7 @@
     "id": "duonw341op9mnl46gmd9o2zlz",
     "arxivId": "2612.45073",
     "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-    "titleEn": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "titleEn": "Are Chinese open-weight language models trustworthy in production environments? A controlled comparison of five Chinese models and five US models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -17,9 +17,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 89,
-      "translated": 88,
-      "pending": 1,
-      "status": "partial"
+      "translated": 89,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -39,9 +39,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 51,
-      "translated": 48,
-      "pending": 3,
+      "total": 54,
+      "translated": 50,
+      "pending": 4,
       "status": "partial"
     }
   },
@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 65,
-      "translated": 63,
-      "pending": 2,
+      "total": 69,
+      "translated": 65,
+      "pending": 4,
       "status": "partial"
     }
   },
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 83,
-      "translated": 82,
+      "total": 82,
+      "translated": 81,
       "pending": 1,
       "status": "partial"
     }
