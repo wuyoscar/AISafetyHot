@@ -17,8 +17,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 96,
-      "translated": 92,
-      "pending": 4,
+      "translated": 95,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -40,8 +40,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 94,
-      "translated": 90,
-      "pending": 4,
+      "translated": 93,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -63,8 +63,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 58,
-      "translated": 56,
-      "pending": 2,
+      "translated": 33,
+      "pending": 25,
       "status": "partial"
     }
   },
@@ -72,7 +72,7 @@
     "id": "bzvzsecwkfbl1t6m839oiwcjx",
     "arxivId": "2612.41397",
     "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-    "titleEn": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "titleEn": "Cross-carrier compositional attacks: a new attack surface in pluggable LLM agent runtime frameworks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,16 +86,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 76,
-      "translated": 75,
-      "pending": 1,
-      "status": "partial"
+      "translated": 76,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "mqj0dtai1zfa6cnouv2k13a0p",
     "arxivId": "2612.41217",
     "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-    "titleEn": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "titleEn": "What you can't see is what you're running: a security analysis of ephemeral software in AI coding agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 69,
-      "translated": 66,
-      "pending": 3,
-      "status": "partial"
+      "total": 68,
+      "translated": 68,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]

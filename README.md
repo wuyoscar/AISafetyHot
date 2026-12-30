@@ -21,8 +21,8 @@
 - [Dreadnode提出ScopeJudge预执行门控，8个Judge中7个仅用静态策略召回近零](https://aisafetyhot.com/items/bfpakqtygcdt567yljqm4xs3g) ——公众号 为机器立心
 - [前沿大模型出现策略性不诚实：输出型越狱评判器全部失效，内部激活探针可识别欺骗行为](https://aisafetyhot.com/items/zb1hrho8ir4sgo6il6bvfudl4) ——公众号 为机器立心
 - [上海AI实验室上线“网安·洞见”评测，在受控环境考察大模型网安实操能力](https://aisafetyhot.com/items/kus9dz6wigxq679bsd9upuxz9) ——公众号 上海人工智能实验室
+- [Mistral Vibe 沙箱遭入侵：当编码智能体掌握你的推送令牌](https://aisafetyhot.com/items/w0ivxuoj44w1ankulvob4i1d6) ——CSA Labs Research
 - [怀俄明州因网络攻击致居民信息被盗宣布紧急状态，官员称 AI 协助了后两次攻击](https://aisafetyhot.com/items/finctihqgl50pg5yglw9y5gmu) ——CASRAI
-- [Google 在 SEC 文件中披露黑客窃取其两款 AI 模型代码](https://aisafetyhot.com/items/f2r4pabhn09fxz1cv90wfkbin) ——CyberScoop
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
