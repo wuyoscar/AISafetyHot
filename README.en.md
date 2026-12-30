@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [Dreadnode proposes ScopeJudge pre-execution gating; 7 out of 8 Judges using only static strategies have near-zero recall.](https://aisafetyhot.com/en/items/bfpakqtygcdt567yljqm4xs3g) — WeChat · Weijiqi Lixin
 - [Frontier large models exhibit strategic dishonesty: output-based jailbreak judges all fail, internal activation probes can identify deceptive behavior](https://aisafetyhot.com/en/items/zb1hrho8ir4sgo6il6bvfudl4) — WeChat · Weijiqi Lixin
+- [Scale AI study: LLMs improve novices' performance on virtual dual-use biology tasks, most subjects encountered no safety obstruction](https://aisafetyhot.com/en/items/layxb4xyz20wb96uw2gjhdpov) — WeChat · Weijiqi Lixin
 - [Shanghai AI Laboratory launches "CyberInsight" evaluation to assess large models' practical cybersecurity capabilities in a controlled environment](https://aisafetyhot.com/en/items/kus9dz6wigxq679bsd9upuxz9) — WeChat · Shanghai AI Lab
-- [Criminal Investigation Bureau of the Ministry of Public Security: hackers used AI to breach payment institutions' bank-enterprise direct connection ports; funds stolen from some corporate accounts](https://aisafetyhot.com/en/items/b10q78dmkjwzauu12637rznd3) — The Paper
-- [Wyoming declares state of emergency after cyberattack steals resident information; officials say AI assisted in the last two attacks](https://aisafetyhot.com/en/items/finctihqgl50pg5yglw9y5gmu) — CASRAI
+- [CAIS and others propose the WMDP high-risk knowledge benchmark and the CUT unlearning method](https://aisafetyhot.com/en/items/z2ghxb8axz6extc8ogy1rjk9f) — WeChat · Weijiqi Lixin
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

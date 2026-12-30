@@ -20,9 +20,9 @@
 
 - [Dreadnode提出ScopeJudge预执行门控，8个Judge中7个仅用静态策略召回近零](https://aisafetyhot.com/items/bfpakqtygcdt567yljqm4xs3g) ——公众号 为机器立心
 - [前沿大模型出现策略性不诚实：输出型越狱评判器全部失效，内部激活探针可识别欺骗行为](https://aisafetyhot.com/items/zb1hrho8ir4sgo6il6bvfudl4) ——公众号 为机器立心
+- [Scale AI 研究：LLM 提升新手虚拟两用生物学任务表现，多数受试者未遇安全阻碍](https://aisafetyhot.com/items/layxb4xyz20wb96uw2gjhdpov) ——公众号 为机器立心
 - [上海AI实验室上线“网安·洞见”评测，在受控环境考察大模型网安实操能力](https://aisafetyhot.com/items/kus9dz6wigxq679bsd9upuxz9) ——公众号 上海人工智能实验室
-- [公安部刑侦局：黑客借AI入侵支付机构银企直联端口，有企业账户资金被盗](https://aisafetyhot.com/items/b10q78dmkjwzauu12637rznd3) ——澎湃新闻
-- [怀俄明州因网络攻击致居民信息被盗宣布紧急状态，官员称 AI 协助了后两次攻击](https://aisafetyhot.com/items/finctihqgl50pg5yglw9y5gmu) ——CASRAI
+- [CAIS 等提出 WMDP 高危知识基准与 CUT 反遗忘方法](https://aisafetyhot.com/items/z2ghxb8axz6extc8ogy1rjk9f) ——公众号 为机器立心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
