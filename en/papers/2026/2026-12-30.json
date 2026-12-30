@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 29,
-      "translated": 26,
-      "pending": 3,
+      "total": 79,
+      "translated": 53,
+      "pending": 26,
       "status": "partial"
     }
   },
@@ -40,8 +40,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 97,
-      "translated": 90,
-      "pending": 7,
+      "translated": 91,
+      "pending": 6,
       "status": "partial"
     }
   },
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 70,
-      "translated": 46,
+      "total": 71,
+      "translated": 47,
       "pending": 24,
       "status": "partial"
     }
@@ -95,7 +95,7 @@
     "id": "opsfwtgyq66cd857lobczf3ah",
     "arxivId": "2612.45896",
     "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
-    "titleEn": "Measuring agent robustness requires domain-specific attacks",
+    "titleEn": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 29,
-      "translated": 29,
-      "pending": 0,
-      "status": "complete"
+      "total": 94,
+      "translated": 67,
+      "pending": 27,
+      "status": "partial"
     }
   }
 ]
