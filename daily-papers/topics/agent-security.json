@@ -1,5 +1,103 @@
 [
   {
+    "id": "j659slcpqtsl94qb9zoqs9bok",
+    "kind": "arxiv",
+    "title": "SkillFuzz: Fuzzing Skill Composition for Implicit Intents Discovery in Open Skill Marketplaces",
+    "titleZh": "SkillFuzz：通过模糊测试技能组合来发现开放技能市场中的隐式意图",
+    "line": "提出 SkillFuzz 免执行模糊测试，发现技能组合诱发的隐式意图",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2607.02345",
+    "date": "2026-07-02",
+    "url": "https://arxiv.org/abs/2607.02345v1",
+    "site": "https://aisafetyhot.com/items/j659slcpqtsl94qb9zoqs9bok",
+    "authors": [
+      "Jinwei Hu",
+      "Yi Dong",
+      "Youcheng Sun",
+      "Xiaowei Huang"
+    ],
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "ysysdk6vcf6zfnxdie1o9dmjh",
+    "kind": "arxiv",
+    "title": "Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions",
+    "titleZh": "编码智能体在猜测：测量欠明确 DevOps 指令下的动作边界违规",
+    "line": "构建 UnderSpecBench 基准，测量编码 Agent 在欠明确指令下的动作边界违规",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2607.02294",
+    "date": "2026-07-02",
+    "url": "https://arxiv.org/abs/2607.02294v1",
+    "site": "https://aisafetyhot.com/items/ysysdk6vcf6zfnxdie1o9dmjh",
+    "authors": [
+      "Zimo Ji",
+      "Zekai Zhang",
+      "Congying Xu",
+      "Zongjie Li",
+      "Yudong Gao",
+      "Shuai Wang",
+      "Shing-Chi Cheung"
+    ],
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "cpctij50t6zfrjevkto2qrvt7",
+    "kind": "arxiv",
+    "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+    "titleZh": "只报告你所知道的：编码智能体 harness 如何报告中断工具调用的实证研究",
+    "line": "提出 HarnessCheck 测试床，评测编码 harness 的中断报告",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.46686",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46686",
+    "site": "https://aisafetyhot.com/items/cpctij50t6zfrjevkto2qrvt7",
+    "authors": [
+      "Shuyang Xie",
+      "Shuxiao Xie",
+      "Dezhi Ran",
+      "Wei Yang",
+      "Tao Xie"
+    ],
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "tv52hs8xvcis9hvsgkf8r7905",
+    "kind": "arxiv",
+    "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+    "titleZh": "萤火虫效应：多智能体 LLM 的涌现时间同步",
+    "line": "让多智能体自选行动时间，测量其自发时间同步",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.46851",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46851",
+    "site": "https://aisafetyhot.com/items/tv52hs8xvcis9hvsgkf8r7905",
+    "authors": [
+      "Sagi Shaier",
+      "Orit Peleg"
+    ],
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "sfq56x68ao34y21j4s2bhl41w",
     "kind": "arxiv",
     "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",

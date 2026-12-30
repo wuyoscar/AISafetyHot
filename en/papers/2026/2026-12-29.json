@@ -3,7 +3,7 @@
     "id": "duonw341op9mnl46gmd9o2zlz",
     "arxivId": "2612.45073",
     "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-    "titleEn": "Are Chinese open-weight language models trustworthy in production environments? A controlled comparison of five Chinese models and five US models",
+    "titleEn": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,17 +16,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 86,
-      "translated": 86,
-      "pending": 0,
-      "status": "complete"
+      "total": 89,
+      "translated": 88,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "sxlvtwcn8rw5bbh8aoqo64mze",
     "arxivId": "2612.44732",
     "title": "Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks",
-    "titleEn": "Duplication and misuse of human approval in tool calls: A study of twelve LLM agent frameworks",
+    "titleEn": "Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,17 +39,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 56,
-      "translated": 56,
-      "pending": 0,
-      "status": "complete"
+      "total": 51,
+      "translated": 48,
+      "pending": 3,
+      "status": "partial"
     }
   },
   {
     "id": "x8s8ogo1x4gytdwxuwbw0vvx6",
     "arxivId": "2612.44870",
     "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
-    "titleEn": "Read-only is not safe: isolation gaps and specification laundering in multi-agent coding handoffs",
+    "titleEn": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -62,17 +62,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 67,
-      "translated": 67,
-      "pending": 0,
-      "status": "complete"
+      "total": 65,
+      "translated": 63,
+      "pending": 2,
+      "status": "partial"
     }
   },
   {
     "id": "cfw6xrhctwa2kfcl44zz7cd0u",
     "arxivId": "2612.41736",
     "title": "Narrow Neurons Mediate Broad Misalignments",
-    "titleEn": "Narrow neurons mediate broad misalignment",
+    "titleEn": "Narrow Neurons Mediate Broad Misalignments",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,16 +86,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 83,
-      "translated": 83,
-      "pending": 0,
-      "status": "complete"
+      "translated": 82,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "q4y8f5t5up07wrbl9phsiji8i",
     "arxivId": "2612.43005",
     "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
-    "titleEn": "Who guards the guardrails? Prompt injection stress testing of step-level agent monitors",
+    "titleEn": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 95,
-      "translated": 95,
-      "pending": 0,
-      "status": "complete"
+      "total": 94,
+      "translated": 92,
+      "pending": 2,
+      "status": "partial"
     }
   }
 ]

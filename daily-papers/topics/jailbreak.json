@@ -1,5 +1,28 @@
 [
   {
+    "id": "eupyquifwd838n2sqv619l964",
+    "kind": "arxiv",
+    "title": "Overloading Large Vision-Language Models for Jailbreaking",
+    "titleZh": "研究者提出信息过载方法越狱大型视觉语言模型",
+    "line": "提出 INFER+ 信息过载方法，越狱大型视觉语言模型",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2607.02961",
+    "date": "2026-07-03",
+    "url": "https://arxiv.org/abs/2607.02961",
+    "site": "https://aisafetyhot.com/items/eupyquifwd838n2sqv619l964",
+    "authors": [
+      "Haoyu Zhang",
+      "Yangyang Guo",
+      "Mohan Kankanhalli"
+    ],
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "ky0ivjiowfmzq6dmyqztgl1yz",
     "kind": "arxiv",
     "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",

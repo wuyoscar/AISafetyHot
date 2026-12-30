@@ -16,17 +16,17 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 96,
-      "translated": 96,
-      "pending": 0,
-      "status": "complete"
+      "total": 99,
+      "translated": 98,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "ge9ngo9cnwpqukdeoha7uh5hq",
     "arxivId": "2612.40277",
     "title": "Improving Attacks on Agents with Adversarial Decision Support",
-    "titleEn": "Improving attacks on agents with adversarial decision support",
+    "titleEn": "Improving Attacks on Agents with Adversarial Decision Support",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,9 +40,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 94,
-      "translated": 94,
-      "pending": 0,
-      "status": "complete"
+      "translated": 93,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
@@ -72,7 +72,7 @@
     "id": "bzvzsecwkfbl1t6m839oiwcjx",
     "arxivId": "2612.41397",
     "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-    "titleEn": "Cross-carrier compositional attacks: a new attack surface in pluggable LLM agent runtime frameworks",
+    "titleEn": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,16 +86,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 76,
-      "translated": 76,
-      "pending": 0,
-      "status": "complete"
+      "translated": 75,
+      "pending": 1,
+      "status": "partial"
     }
   },
   {
     "id": "mqj0dtai1zfa6cnouv2k13a0p",
     "arxivId": "2612.41217",
     "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-    "titleEn": "What you can't see is what you're running: a security analysis of ephemeral software in AI coding agents",
+    "titleEn": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 69,
-      "translated": 69,
-      "pending": 0,
-      "status": "complete"
+      "total": 70,
+      "translated": 68,
+      "pending": 2,
+      "status": "partial"
     }
   }
 ]

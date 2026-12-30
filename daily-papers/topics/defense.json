@@ -1,5 +1,32 @@
 [
   {
+    "id": "jcnpkaq141mij7822vp5sz17a",
+    "kind": "arxiv",
+    "title": "AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model",
+    "titleZh": "AraGuard：文化感知的阿拉伯语安全对齐数据集与护栏模型",
+    "line": "构建阿拉伯语安全数据集并微调护栏模型",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.43401",
+    "date": "2026-12-27",
+    "url": "https://arxiv.org/abs/2612.43401",
+    "site": "https://aisafetyhot.com/items/jcnpkaq141mij7822vp5sz17a",
+    "authors": [
+      "Harethah Abu Shairah",
+      "Shahad Alghannam",
+      "Lama Alsaif",
+      "Zaid Alyafeai",
+      "Bernard Ghanem",
+      "Omar Knio",
+      "George Turkiyyah"
+    ],
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "neurips:2026:xbsjNKS4Iq",
     "kind": "conference",
     "title": "Towards Anytime-Valid Statistical Watermarking",

@@ -3,7 +3,7 @@
     "id": "ts6vnwa2vub3ooo34vqua9ap5",
     "arxivId": "2612.45723",
     "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
-    "titleEn": "Beyond attack success rate: understanding and evaluating cross-agent attacks with MASRange",
+    "titleEn": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -16,10 +16,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 28,
-      "translated": 28,
-      "pending": 0,
-      "status": "complete"
+      "total": 29,
+      "translated": 26,
+      "pending": 3,
+      "status": "partial"
     }
   },
   {
@@ -39,9 +39,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 30,
-      "translated": 29,
-      "pending": 1,
+      "total": 97,
+      "translated": 90,
+      "pending": 7,
       "status": "partial"
     }
   },
@@ -62,9 +62,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 62,
-      "translated": 38,
-      "pending": 24,
+      "total": 63,
+      "translated": 48,
+      "pending": 15,
       "status": "partial"
     }
   },
@@ -85,9 +85,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 28,
-      "translated": 27,
-      "pending": 1,
+      "total": 70,
+      "translated": 46,
+      "pending": 24,
       "status": "partial"
     }
   },
@@ -95,7 +95,7 @@
     "id": "opsfwtgyq66cd857lobczf3ah",
     "arxivId": "2612.45896",
     "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
-    "titleEn": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
+    "titleEn": "Measuring agent robustness requires domain-specific attacks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -109,9 +109,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 29,
-      "translated": 25,
-      "pending": 4,
-      "status": "partial"
+      "translated": 29,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]
