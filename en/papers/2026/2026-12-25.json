@@ -16,9 +16,9 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 99,
-      "translated": 96,
-      "pending": 3,
+      "total": 100,
+      "translated": 99,
+      "pending": 1,
       "status": "partial"
     }
   },
@@ -26,7 +26,7 @@
     "id": "ge9ngo9cnwpqukdeoha7uh5hq",
     "arxivId": "2612.40277",
     "title": "Improving Attacks on Agents with Adversarial Decision Support",
-    "titleEn": "Improving Attacks on Agents with Adversarial Decision Support",
+    "titleEn": "Improving attacks on agents with adversarial decision support",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -40,16 +40,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 91,
-      "translated": 88,
-      "pending": 3,
-      "status": "partial"
+      "translated": 91,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "m3paghixmcmbg1x9usl6s3l2x",
     "arxivId": "2612.39844",
     "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
-    "titleEn": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+    "titleEn": "DiffScope: Differential testing of over-eager behavior in coding agent harnesses",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,16 +63,16 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 58,
-      "translated": 57,
-      "pending": 1,
-      "status": "partial"
+      "translated": 58,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
     "id": "bzvzsecwkfbl1t6m839oiwcjx",
     "arxivId": "2612.41397",
     "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-    "titleEn": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "titleEn": "Cross-carrier compositional attacks: a new attack surface in pluggable LLM agent runtime frameworks",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -86,9 +86,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 76,
-      "translated": 75,
-      "pending": 1,
-      "status": "partial"
+      "translated": 76,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -109,8 +109,8 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 71,
-      "translated": 66,
-      "pending": 5,
+      "translated": 70,
+      "pending": 1,
       "status": "partial"
     }
   }
