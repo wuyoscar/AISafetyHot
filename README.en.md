@@ -19,10 +19,10 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2026-12-31
 
 - [The authors demonstrate that a single LoRA, through deliberate construction, can exhibit 100 behaviors at 100 specified strengths.](https://aisafetyhot.com/en/items/hyrl1a9y2deteo8zjtbane2v2) — LessWrong
-- [Korea Financial Security Institute: 14 general AI models miss nearly 40% of financial attacks on average](https://aisafetyhot.com/en/items/io3j6so7y6dgjlpuxfexu3qva) — market-ink.co.kr
 - [CAIS and others propose the WMDP high-risk knowledge benchmark and the CUT unlearning method](https://aisafetyhot.com/en/items/z2ghxb8axz6extc8ogy1rjk9f) — WeChat · Weijiqi Lixin
 - [Scale AI study: LLMs improve novices' performance on virtual dual-use biology tasks, most subjects encountered no safety obstruction](https://aisafetyhot.com/en/items/layxb4xyz20wb96uw2gjhdpov) — WeChat · Weijiqi Lixin
 - [ICLR 2025: Stanford's Cybench quantifies large-model agents' cybersecurity capabilities based on a Kali sandbox](https://aisafetyhot.com/en/items/c6uzne5dtr5h335lm9t6422i2) — WeChat · Weijiqi Lixin
+- [Shanghai AI Laboratory and others release "2026 Analysis Report on the Development of Artificial Intelligence in the Healthcare Sector," testing medical AI reliability with 51 tasks](https://aisafetyhot.com/en/items/fsx25sqjftx4vsqmxtb35urht) — WeChat · Shanghai AI Lab
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
