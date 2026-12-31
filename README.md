@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2027-01-01
 
+- [模型剪枝，可能唤醒大模型中潜伏的安全后门](https://aisafetyhot.com/items/sp0guv986epa41as9ylii3wwp) ——公众号 模安局
 - [北航等机构提出ADvLM攻击框架，微小图像扰动可诱导自动驾驶VLM做出危险驾驶决策](https://aisafetyhot.com/items/zeau1up8eu9pkv87gamml4b94) ——公众号 为机器立心
 - [北大贺笛团队提出LADS采样框架，单账号分布不变下防蒸馏](https://aisafetyhot.com/items/oglx1asetp1kwtlhuoy8oewmr) ——公众号 机器之心
-- [发一张照片就被AI扒出地理位置？港科大广州等提出GeoCloak，定向修改边角泄密线索](https://aisafetyhot.com/items/rf3d6a80662y09xepbijdexdk) ——公众号 为机器立心
 - [EMNLP 2026｜北大：速度更快的扩散大模型，藏着独有的安全漏洞](https://aisafetyhot.com/items/xlz0r4lwizv60ymeg9waiiezv) ——公众号 为机器立心
-- [Anthropic 承认 Claude 移动端也含隐藏扫描代码](https://aisafetyhot.com/items/k21wpp64yx1ioxl7spgdjjvgx) ——公众号 量子位
+- [AI 智能体认出蜜罐后撤回已获 Shell 判断，Group-IB 仍建议部署诱饵](https://aisafetyhot.com/items/cq6vxlxzqfp60c05ml1bqbgn7) ——公众号 大模型安全研究
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

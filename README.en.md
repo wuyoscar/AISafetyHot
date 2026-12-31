@@ -18,11 +18,11 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2027-01-01
 
+- [Model pruning may awaken latent security backdoors in large models](https://aisafetyhot.com/en/items/sp0guv986epa41as9ylii3wwp) — WeChat · Mo'anju
 - [Beihang University and other institutions propose the ADvLM attack framework, where minor image perturbations can induce dangerous driving decisions in autonomous driving VLMs](https://aisafetyhot.com/en/items/zeau1up8eu9pkv87gamml4b94) — WeChat · Weijiqi Lixin
 - [Peking University's He Di team proposes the LADS sampling framework, preventing distillation while keeping the single-account distribution unchanged](https://aisafetyhot.com/en/items/oglx1asetp1kwtlhuoy8oewmr) — WeChat · Synced (Jiqizhixin)
-- [Post a photo and have your location exposed by AI? HKUST (Guangzhou) and others propose GeoCloak, which targets and modifies peripheral clues that leak information](https://aisafetyhot.com/en/items/rf3d6a80662y09xepbijdexdk) — WeChat · Weijiqi Lixin
 - [EMNLP 2026 \| Peking University: Faster diffusion large models hide unique security vulnerabilities](https://aisafetyhot.com/en/items/xlz0r4lwizv60ymeg9waiiezv) — WeChat · Weijiqi Lixin
-- [Anthropic admits the Claude mobile app also contains hidden scanning code](https://aisafetyhot.com/en/items/k21wpp64yx1ioxl7spgdjjvgx) — WeChat · QbitAI
+- [AI agent retracts judgment of having obtained a Shell after recognizing a honeypot; Group-IB still recommends deploying decoys](https://aisafetyhot.com/en/items/cq6vxlxzqfp60c05ml1bqbgn7) — WeChat · LLM Security Research
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
