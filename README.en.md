@@ -20,9 +20,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 - [The authors demonstrate that a single LoRA, through deliberate construction, can exhibit 100 behaviors at 100 specified strengths.](https://aisafetyhot.com/en/items/hyrl1a9y2deteo8zjtbane2v2) — LessWrong
 - [Beihang University and other institutions propose the ADvLM attack framework, where minor image perturbations can induce dangerous driving decisions in autonomous driving VLMs](https://aisafetyhot.com/en/items/zeau1up8eu9pkv87gamml4b94) — WeChat · Weijiqi Lixin
-- [EMNLP 2026 \| Peking University: Faster diffusion large models hide unique security vulnerabilities](https://aisafetyhot.com/en/items/xlz0r4lwizv60ymeg9waiiezv) — WeChat · Weijiqi Lixin
 - [CAIS and others propose the WMDP high-risk knowledge benchmark and the CUT unlearning method](https://aisafetyhot.com/en/items/z2ghxb8axz6extc8ogy1rjk9f) — WeChat · Weijiqi Lixin
 - [Scale AI study: LLMs improve novices' performance on virtual dual-use biology tasks, most subjects encountered no safety obstruction](https://aisafetyhot.com/en/items/layxb4xyz20wb96uw2gjhdpov) — WeChat · Weijiqi Lixin
+- [EMNLP 2026 \| Peking University: Faster diffusion large models hide unique security vulnerabilities](https://aisafetyhot.com/en/items/xlz0r4lwizv60ymeg9waiiezv) — WeChat · Weijiqi Lixin
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
