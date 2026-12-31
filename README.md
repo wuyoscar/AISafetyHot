@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2026-12-31
 
 - [作者演示：一个LoRA经刻意构造可在100个指定强度下呈现100种行为](https://aisafetyhot.com/items/hyrl1a9y2deteo8zjtbane2v2) ——LessWrong
+- [北航等机构提出ADvLM攻击框架，微小图像扰动可诱导自动驾驶VLM做出危险驾驶决策](https://aisafetyhot.com/items/zeau1up8eu9pkv87gamml4b94) ——公众号 为机器立心
+- [EMNLP 2026｜北大：速度更快的扩散大模型，藏着独有的安全漏洞](https://aisafetyhot.com/items/xlz0r4lwizv60ymeg9waiiezv) ——公众号 为机器立心
 - [CAIS 等提出 WMDP 高危知识基准与 CUT 反遗忘方法](https://aisafetyhot.com/items/z2ghxb8axz6extc8ogy1rjk9f) ——公众号 为机器立心
 - [Scale AI 研究：LLM 提升新手虚拟两用生物学任务表现，多数受试者未遇安全阻碍](https://aisafetyhot.com/items/layxb4xyz20wb96uw2gjhdpov) ——公众号 为机器立心
-- [ICLR 2025：斯坦福 Cybench 基于 Kali 沙箱量化大模型智能体网络安全能力](https://aisafetyhot.com/items/c6uzne5dtr5h335lm9t6422i2) ——公众号 为机器立心
-- [上海AI实验室等发布《2026医疗健康领域人工智能发展分析报告》，51项任务实测医疗AI可靠性](https://aisafetyhot.com/items/fsx25sqjftx4vsqmxtb35urht) ——公众号 上海人工智能实验室
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
