@@ -49,7 +49,7 @@
     "id": "cpctij50t6zfrjevkto2qrvt7",
     "arxivId": "2612.46686",
     "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
-    "titleEn": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+    "titleEn": "Report only what you know: an empirical study of how coding agent harnesses report interrupted tool calls",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,9 +63,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 63,
-      "translated": 48,
-      "pending": 15,
-      "status": "partial"
+      "translated": 63,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
