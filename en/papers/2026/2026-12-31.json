@@ -1,5 +1,28 @@
 [
   {
+    "id": "vxuh97mjvxizi45gi0sqskukr",
+    "arxivId": "2612.48528",
+    "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+    "titleEn": "What was not verbalized before RL remains unverbalized after RL: verbalization priors drive chain-of-thought omission",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48528",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/vxuh97mjvxizi45gi0sqskukr"
+    },
+    "publishedAt": "2026-12-30T14:26:05.000Z",
+    "timelineAt": "2026-12-31T05:31:55.631Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 7,
+      "translated": 7,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
     "id": "dvagl150yvsgri6ykpf3xd64r",
     "arxivId": "2612.40127",
     "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
@@ -18,6 +41,75 @@
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 59,
       "translated": 59,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "pkm7r5e0saxse35c7u20wfuvp",
+    "arxivId": "2612.47668",
+    "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+    "titleEn": "ChoiceBreak: Jailbreaking Decision Models to Make Them Write Harmful Content",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47668",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/pkm7r5e0saxse35c7u20wfuvp"
+    },
+    "publishedAt": "2026-12-30T03:31:33.000Z",
+    "timelineAt": "2026-12-31T05:31:55.572Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 87,
+      "translated": 87,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "tyedz3rhpzi0h2k9wdj71ubsk",
+    "arxivId": "2612.48449",
+    "title": "Language Models Remember What They Are Trained to Hide",
+    "titleEn": "Language models remember what they were trained to hide",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48449",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/tyedz3rhpzi0h2k9wdj71ubsk"
+    },
+    "publishedAt": "2026-12-30T13:35:17.000Z",
+    "timelineAt": "2026-12-31T05:31:57.522Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 20,
+      "translated": 20,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "ssi0uk1si5zg0r674irt6fjwu",
+    "arxivId": "2612.49111",
+    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "titleEn": "Shared weights, uneven forgetting: forgetting in recurrent language models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49111",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/ssi0uk1si5zg0r674irt6fjwu"
+    },
+    "publishedAt": "2026-12-30T18:50:05.000Z",
+    "timelineAt": "2026-12-31T05:31:56.831Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
       "pending": 0,
       "status": "complete"
     }

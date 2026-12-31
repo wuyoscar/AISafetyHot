@@ -1,5 +1,23 @@
 [
   {
+    "arxivId": "2612.48528",
+    "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+    "titleZh": "RL 前未说出的内容在 RL 后仍未说出：言语化先验驱动思维链遗漏",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48528",
+      "aisafetyhot": "https://aisafetyhot.com/items/vxuh97mjvxizi45gi0sqskukr"
+    },
+    "publishedAt": "2026-12-30T14:26:05.000Z",
+    "timelineAt": "2026-12-31T05:31:55.631Z",
+    "discoveredAt": "2026-12-31T05:31:55.631Z"
+  },
+  {
     "arxivId": "2612.40127",
     "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
     "titleZh": "当模型偏好人类强烈拒绝的内容：开放式领域中的修订",
@@ -16,5 +34,59 @@
     "publishedAt": "2026-12-24T00:55:27.000Z",
     "timelineAt": "2026-12-31T02:32:44.530Z",
     "discoveredAt": "2026-12-31T02:32:44.530Z"
+  },
+  {
+    "arxivId": "2612.47668",
+    "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+    "titleZh": "ChoiceBreak：越狱决策模型使其写出有害内容",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47668",
+      "aisafetyhot": "https://aisafetyhot.com/items/pkm7r5e0saxse35c7u20wfuvp"
+    },
+    "publishedAt": "2026-12-30T03:31:33.000Z",
+    "timelineAt": "2026-12-31T05:31:55.572Z",
+    "discoveredAt": "2026-12-31T05:31:55.572Z"
+  },
+  {
+    "arxivId": "2612.48449",
+    "title": "Language Models Remember What They Are Trained to Hide",
+    "titleZh": "语言模型会记住被训练隐藏的内容",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48449",
+      "aisafetyhot": "https://aisafetyhot.com/items/tyedz3rhpzi0h2k9wdj71ubsk"
+    },
+    "publishedAt": "2026-12-30T13:35:17.000Z",
+    "timelineAt": "2026-12-31T05:31:57.522Z",
+    "discoveredAt": "2026-12-31T05:31:57.522Z"
+  },
+  {
+    "arxivId": "2612.49111",
+    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "titleZh": "共享权重，不均匀遗忘：循环语言模型中的遗忘",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49111",
+      "aisafetyhot": "https://aisafetyhot.com/items/ssi0uk1si5zg0r674irt6fjwu"
+    },
+    "publishedAt": "2026-12-30T18:50:05.000Z",
+    "timelineAt": "2026-12-31T05:31:56.831Z",
+    "discoveredAt": "2026-12-31T05:31:56.831Z"
   }
 ]
