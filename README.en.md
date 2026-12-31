@@ -16,13 +16,13 @@
 <!-- today:start -->
 Read AI safety news and papers daily, with links to the details and original sources.
 
-## Today's 5 · 2026-12-31
+## Today's 5 · 2027-01-01
 
-- [The authors demonstrate that a single LoRA, through deliberate construction, can exhibit 100 behaviors at 100 specified strengths.](https://aisafetyhot.com/en/items/hyrl1a9y2deteo8zjtbane2v2) — LessWrong
 - [Beihang University and other institutions propose the ADvLM attack framework, where minor image perturbations can induce dangerous driving decisions in autonomous driving VLMs](https://aisafetyhot.com/en/items/zeau1up8eu9pkv87gamml4b94) — WeChat · Weijiqi Lixin
+- [Peking University's He Di team proposes the LADS sampling framework, preventing distillation while keeping the single-account distribution unchanged](https://aisafetyhot.com/en/items/oglx1asetp1kwtlhuoy8oewmr) — WeChat · Synced (Jiqizhixin)
+- [Post a photo and have your location exposed by AI? HKUST (Guangzhou) and others propose GeoCloak, which targets and modifies peripheral clues that leak information](https://aisafetyhot.com/en/items/rf3d6a80662y09xepbijdexdk) — WeChat · Weijiqi Lixin
 - [EMNLP 2026 \| Peking University: Faster diffusion large models hide unique security vulnerabilities](https://aisafetyhot.com/en/items/xlz0r4lwizv60ymeg9waiiezv) — WeChat · Weijiqi Lixin
-- [CAIS and others propose the WMDP high-risk knowledge benchmark and the CUT unlearning method](https://aisafetyhot.com/en/items/z2ghxb8axz6extc8ogy1rjk9f) — WeChat · Weijiqi Lixin
-- [Scale AI study: LLMs improve novices' performance on virtual dual-use biology tasks, most subjects encountered no safety obstruction](https://aisafetyhot.com/en/items/layxb4xyz20wb96uw2gjhdpov) — WeChat · Weijiqi Lixin
+- [Anthropic admits the Claude mobile app also contains hidden scanning code](https://aisafetyhot.com/en/items/k21wpp64yx1ioxl7spgdjjvgx) — WeChat · QbitAI
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->

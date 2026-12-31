@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2026-12-31
+## 今日 5 条 · 2027-01-01
 
-- [作者演示：一个LoRA经刻意构造可在100个指定强度下呈现100种行为](https://aisafetyhot.com/items/hyrl1a9y2deteo8zjtbane2v2) ——LessWrong
 - [北航等机构提出ADvLM攻击框架，微小图像扰动可诱导自动驾驶VLM做出危险驾驶决策](https://aisafetyhot.com/items/zeau1up8eu9pkv87gamml4b94) ——公众号 为机器立心
+- [北大贺笛团队提出LADS采样框架，单账号分布不变下防蒸馏](https://aisafetyhot.com/items/oglx1asetp1kwtlhuoy8oewmr) ——公众号 机器之心
+- [发一张照片就被AI扒出地理位置？港科大广州等提出GeoCloak，定向修改边角泄密线索](https://aisafetyhot.com/items/rf3d6a80662y09xepbijdexdk) ——公众号 为机器立心
 - [EMNLP 2026｜北大：速度更快的扩散大模型，藏着独有的安全漏洞](https://aisafetyhot.com/items/xlz0r4lwizv60ymeg9waiiezv) ——公众号 为机器立心
-- [CAIS 等提出 WMDP 高危知识基准与 CUT 反遗忘方法](https://aisafetyhot.com/items/z2ghxb8axz6extc8ogy1rjk9f) ——公众号 为机器立心
-- [Scale AI 研究：LLM 提升新手虚拟两用生物学任务表现，多数受试者未遇安全阻碍](https://aisafetyhot.com/items/layxb4xyz20wb96uw2gjhdpov) ——公众号 为机器立心
+- [Anthropic 承认 Claude 移动端也含隐藏扫描代码](https://aisafetyhot.com/items/k21wpp64yx1ioxl7spgdjjvgx) ——公众号 量子位
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
