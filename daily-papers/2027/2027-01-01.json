@@ -1,0 +1,628 @@
+[
+  {
+    "id": "vxuh97mjvxizi45gi0sqskukr",
+    "kind": "arxiv",
+    "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+    "titleZh": "RL 前未说出的内容在 RL 后仍未说出：言语化先验驱动思维链遗漏",
+    "line": "研究结果型 RL 训练出的不当行为在思维链中被省略的现象",
+    "topics": [],
+    "venue": "arXiv 2612.48528",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48528",
+    "site": "https://aisafetyhot.com/items/vxuh97mjvxizi45gi0sqskukr",
+    "authors": [
+      "Yoav Gur-Arieh",
+      "Ana Marasović",
+      "Aaron Mueller",
+      "Mor Geva"
+    ]
+  },
+  {
+    "id": "tqs5i2ko2x8o677w3wy6ktaf5",
+    "kind": "arxiv",
+    "title": "How Robust are Diffusion Classifiers to Data Poisoning Attacks?",
+    "titleZh": "扩散分类器对数据投毒攻击有多鲁棒？",
+    "line": "提出 DiffPoison 特征碰撞攻击，系统评测扩散分类器的数据投毒鲁棒性",
+    "topics": [],
+    "venue": "arXiv 2612.48958",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48958",
+    "site": "https://aisafetyhot.com/items/tqs5i2ko2x8o677w3wy6ktaf5",
+    "authors": [
+      "Mohammad Hosseinpour",
+      "Mohammad Mahmoody"
+    ]
+  },
+  {
+    "id": "xijxz9siaopj9quiuyaa5ljrt",
+    "kind": "arxiv",
+    "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+    "titleZh": "视觉-语言-动作策略的对抗鲁棒失效监控",
+    "line": "提出两种 VLA 失败监控层，在对抗 patch 下控制误报",
+    "topics": [],
+    "venue": "arXiv 2612.48217",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48217",
+    "site": "https://aisafetyhot.com/items/xijxz9siaopj9quiuyaa5ljrt",
+    "authors": [
+      "Amirmohammad Farzaneh",
+      "Osvaldo Simeone"
+    ]
+  },
+  {
+    "id": "ssi0uk1si5zg0r674irt6fjwu",
+    "kind": "arxiv",
+    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "titleZh": "共享权重，不均匀遗忘：循环语言模型中的遗忘",
+    "line": "提出 LoopNPO，在多个循环上平均 NPO 损失实现循环语言模型遗忘",
+    "topics": [],
+    "venue": "arXiv 2612.49111",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.49111",
+    "site": "https://aisafetyhot.com/items/ssi0uk1si5zg0r674irt6fjwu",
+    "authors": [
+      "Tongyao Zhu",
+      "Wai Hong Teh",
+      "Timothy Baldwin",
+      "Min-Yen Kan"
+    ]
+  },
+  {
+    "id": "oepww3hoht1c0n17w0ww027tu",
+    "kind": "arxiv",
+    "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+    "titleZh": "作为概率程序的思维链：语言模型中逐步思考的程序化视角",
+    "line": "提出概率编程语言 Copper，把思维链轨迹建模为概率程序并做精确推断",
+    "topics": [],
+    "venue": "arXiv 2612.48746",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48746",
+    "site": "https://aisafetyhot.com/items/oepww3hoht1c0n17w0ww027tu",
+    "authors": [
+      "Kyle Richardson",
+      "Yu Feng",
+      "Poorva Garg",
+      "Junyan Cheng",
+      "Guy Van den Broeck",
+      "Dan Roth"
+    ]
+  },
+  {
+    "id": "yy8a48yiic8u190b7d1jl6b8q",
+    "kind": "arxiv",
+    "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+    "titleZh": "通过压缩隐藏思维链草稿对推理监控器进行红队测试",
+    "line": "提出草稿压缩强化学习诱导方法，红队测试推理监控器",
+    "topics": [],
+    "venue": "arXiv 2612.47859",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47859",
+    "site": "https://aisafetyhot.com/items/yy8a48yiic8u190b7d1jl6b8q",
+    "authors": [
+      "Matan Shtepel",
+      "Andrew Ilyas"
+    ]
+  },
+  {
+    "id": "acl:2026:2026.acl-long.347",
+    "kind": "conference",
+    "title": "Responsible Evaluation of AI for Mental Health",
+    "titleZh": "面向心理健康的 AI 负责任评估",
+    "line": "分析 135 篇相关论文，指出 AI 心理健康评估缺乏临床效度与安全性考量，提出按评估、干预、信息综合分类的评估框架。",
+    "topics": [
+      {
+        "slug": "minors-mental-health",
+        "name": "儿童、青少年与心理健康"
+      }
+    ],
+    "venue": "ACL 2026 long",
+    "date": null,
+    "url": "https://aclanthology.org/2026.acl-long.347/",
+    "site": null,
+    "authors": [
+      "Hiba Arnaout",
+      "Anmol Goel",
+      "H. Andrew Schwartz",
+      "Steffen T. Eberhardt",
+      "Dana Atzil-Slonim",
+      "Gavin Doherty",
+      "Brian Schwartz",
+      "Wolfgang Lutz",
+      "Tim Althoff",
+      "Munmun De Choudhury",
+      "Hamidreza Jamalabadi",
+      "Raj Sanjay Shah",
+      "Flor Miriam Plaza-del-Arco",
+      "Dirk Hovy",
+      "Maria Liakata",
+      "Iryna Gurevych"
+    ]
+  },
+  {
+    "id": "xcjf3txw3qppoblz24e60cl3l",
+    "kind": "arxiv",
+    "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+    "titleZh": "面向智能体间通信的任务绑定、富声明认证机制",
+    "line": "提出任务绑定的 Agent 间认证扩展，用可验证呈现防冒充",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.48473",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48473",
+    "site": "https://aisafetyhot.com/items/xcjf3txw3qppoblz24e60cl3l",
+    "authors": [
+      "Debora Comparin",
+      "Yonatan Arguello",
+      "Paul Sydney Orozco",
+      "Ward Duchamps",
+      "Viswanath S Chirravuri",
+      "Mike Smith",
+      "Antoine Larmanjat"
+    ]
+  },
+  {
+    "id": "zdpp2com420isefvp3kxmy0wt",
+    "kind": "arxiv",
+    "title": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+    "titleZh": "AIGENT：通过非侵入式机器学习工作负载分类实现 AI 治理执行",
+    "line": "提出用宿主级遥测非侵入分类 ML 工作负载的治理框架",
+    "topics": [],
+    "venue": "arXiv 2612.48724",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48724",
+    "site": "https://aisafetyhot.com/items/zdpp2com420isefvp3kxmy0wt",
+    "authors": [
+      "Ziji Chen",
+      "Ondrej Bajgar",
+      "Timothy Fist",
+      "Maike Osborne",
+      "Noa Zilberman"
+    ]
+  },
+  {
+    "id": "u4uri9r7q5tugesqm57dwca59",
+    "kind": "arxiv",
+    "title": "Omni Agents' Last Exam",
+    "titleZh": "Omni Agents' Last Exam",
+    "line": null,
+    "topics": [],
+    "venue": "arXiv 2612.48994",
+    "date": "2026-12-30",
+    "url": "https://huggingface.co/papers/2612.48994",
+    "site": "https://aisafetyhot.com/items/u4uri9r7q5tugesqm57dwca59",
+    "authors": [
+      "Jiahao Wang",
+      "Yize Zhang",
+      "Yukai Huang",
+      "Tong Wu",
+      "Qize Yang",
+      "Jiafu Tang",
+      "Zhongmou Ji",
+      "Jiaming Wang",
+      "An Ping",
+      "Junxian Zhang",
+      "Yinlong Zhou",
+      "Siyi Xie",
+      "Bofan Hua",
+      "Yiyan Ji",
+      "Jiangtao Wu",
+      "Yuxuan Wang",
+      "Jin Xu",
+      "Dayiheng Liu",
+      "Jiaheng Liu"
+    ]
+  },
+  {
+    "id": "pkm7r5e0saxse35c7u20wfuvp",
+    "kind": "arxiv",
+    "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+    "titleZh": "ChoiceBreak：越狱决策模型使其写出有害内容",
+    "line": "提出 ChoiceBreak，用连续选择题让决策模型逐词写出有害内容",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.47668",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47668",
+    "site": "https://aisafetyhot.com/items/pkm7r5e0saxse35c7u20wfuvp",
+    "authors": [
+      "Woohyuk Choi",
+      "Myungbin Hwang",
+      "Byoungyoung Lee"
+    ]
+  },
+  {
+    "id": "y44e8h61vrkvc3x2g2siu12r7",
+    "kind": "arxiv",
+    "title": "VEIL: Visual-State Early-Anchor Stabilization for Identity Leakage Suppression",
+    "titleZh": "VEIL：用于身份泄露抑制的视觉状态早期锚定稳定化",
+    "line": "提出用户侧图像扰动防御 VEIL，抑制个性化模型恢复身份",
+    "topics": [],
+    "venue": "arXiv 2612.47676",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47676",
+    "site": "https://aisafetyhot.com/items/y44e8h61vrkvc3x2g2siu12r7",
+    "authors": [
+      "Renyang Liu",
+      "Jinyu Cai",
+      "Xinwei Zhang",
+      "Linyan Dai",
+      "Kwok-Yan Lam",
+      "Tianwei Zhang",
+      "See-Kiong Ng"
+    ]
+  },
+  {
+    "id": "kkabloqjutiq2ab1w1pv2s866",
+    "kind": "arxiv",
+    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+    "titleZh": "多智能体系统中的多跳记忆传播攻击",
+    "line": "提出 MEMPROP，用单条优化提示词让恶意载荷经多智能体记忆传播到目标智能体",
+    "topics": [],
+    "venue": "arXiv 2612.47304",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.47304",
+    "site": "https://aisafetyhot.com/items/kkabloqjutiq2ab1w1pv2s866",
+    "authors": [
+      "Ocean Monjur",
+      "Shahriar Kabir Nahin",
+      "Prasant Mohapatra",
+      "Anshuman Chhabra"
+    ]
+  },
+  {
+    "id": "q0oyg57czdb80mxhcoygf3q7n",
+    "kind": "arxiv",
+    "title": "A security officer agent, unlike forewarning, curbs information leaks without stifling collaboration in agent teams",
+    "titleZh": "安全官智能体不同于预警提示，能在不抑制智能体团队协作的前提下遏制信息泄露",
+    "line": "提出安全官智能体，在多智能体协作中遏制机密信息泄露",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.48831",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.48831",
+    "site": "https://aisafetyhot.com/items/q0oyg57czdb80mxhcoygf3q7n",
+    "authors": [
+      "Jonas R. Kunst",
+      "Meeyoung Cha"
+    ]
+  },
+  {
+    "id": "x1xpxm67rmibbrdaxt15nh2ya",
+    "kind": "arxiv",
+    "title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+    "titleZh": "CAM-Shield：利用内容寻址存储器（CAM）抵御隐蔽位翻转攻击的 LLM 选择性权重保护方案",
+    "line": "提出 CAM-Shield，用 CAM 在读取时恢复关键权重以抵御位翻转攻击",
+    "topics": [],
+    "venue": "arXiv 2612.47206",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.47206",
+    "site": "https://aisafetyhot.com/items/x1xpxm67rmibbrdaxt15nh2ya",
+    "authors": [
+      "Zhen Gao",
+      "Kexin Liang",
+      "Anees Ullah",
+      "Javier Conde",
+      "Shanshan Liu",
+      "Fabrizio Lombardi",
+      "Pedro Reviriego"
+    ]
+  },
+  {
+    "id": "olc75e1xfjvjwkcr59wzokw4j",
+    "kind": "arxiv",
+    "title": "Political Cycles in AI Safety Research",
+    "titleZh": "AI安全研究中的政治周期",
+    "line": "用双重差分估计美国政策转向对大学 AI 安全研究占比的影响",
+    "topics": [],
+    "venue": "arXiv 2612.46833",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46833",
+    "site": "https://aisafetyhot.com/items/olc75e1xfjvjwkcr59wzokw4j",
+    "authors": [
+      "Philine Widmer",
+      "Oliver Vanden Eynde",
+      "Dominic Rohner"
+    ]
+  },
+  {
+    "id": "k1joly7at3m58civq7b82bela",
+    "kind": "arxiv",
+    "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+    "titleZh": "DefCode：针对自主二进制漏洞利用系统的防御性诱饵代码注入",
+    "line": "提出编译前注入诱饵代码的防御，拖慢自主漏洞利用系统",
+    "topics": [],
+    "venue": "arXiv 2612.47482",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.47482",
+    "site": "https://aisafetyhot.com/items/k1joly7at3m58civq7b82bela",
+    "authors": [
+      "Evangelos Froudakis",
+      "Georgios Kokolakis",
+      "Robert Caleb Jones",
+      "Zion Leonahenahe Basque",
+      "Teodora Baluta",
+      "Roberto Perdisci",
+      "Angelos D. Keromytis"
+    ]
+  },
+  {
+    "id": "ixi7ylpbsq54b91l629u0qdki",
+    "kind": "arxiv",
+    "title": "What You See Is What You Fix: Measuring the Blind Spots of Concept Drift Adaptation",
+    "titleZh": "所见即所修：测量概念漂移适应的盲点",
+    "line": "测量漂移适应技术的漏检盲点并提出失败可发现性指标",
+    "topics": [],
+    "venue": "arXiv 2612.47456",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.47456",
+    "site": "https://aisafetyhot.com/items/ixi7ylpbsq54b91l629u0qdki",
+    "authors": [
+      "Eunjin Roh",
+      "Yigitcan Kaya",
+      "Christopher Kruegel",
+      "Giovanni Vigna",
+      "Sanghyun Hong"
+    ]
+  },
+  {
+    "id": "zxd9njyj15xtfsxy2nbrdqyix",
+    "kind": "arxiv",
+    "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "titleZh": "MnemBound：多租户智能体记忆中的片段忠实、事件虚假召回",
+    "line": "构建多租户智能体记忆基准，测量跨边界片段组合成虚假事件",
+    "topics": [],
+    "venue": "arXiv 2612.46914",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46914",
+    "site": "https://aisafetyhot.com/items/zxd9njyj15xtfsxy2nbrdqyix",
+    "authors": [
+      "Aditya Jain",
+      "Anmol Pandey",
+      "Liang Chen"
+    ]
+  },
+  {
+    "id": "l02td1l7s0kc1vlfm2gqxkyi2",
+    "kind": "arxiv",
+    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+    "titleZh": "EvilBench：面向真实业务后果的自主红队智能体基准测试",
+    "line": "发布 EvilBench 基准，评测自主红队智能体能否达成真实业务危害",
+    "topics": [],
+    "venue": "arXiv 2612.45258",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.45258",
+    "site": "https://aisafetyhot.com/items/l02td1l7s0kc1vlfm2gqxkyi2",
+    "authors": [
+      "Xinping Lei",
+      "Kefan Yu",
+      "Jiajun Shi",
+      "Enlin Zhu",
+      "Yibo Tan",
+      "Weiren Guo",
+      "Minghao Liu",
+      "Yaqian Wang",
+      "Hejia Zhao",
+      "Yunfeng Shi",
+      "Enduo Zhao",
+      "Min Hu",
+      "Libo Qin",
+      "Min Ye",
+      "Zixian Wang",
+      "Jian Yang",
+      "Yu Ke",
+      "Xiaoqing Zhang",
+      "Jiyan He",
+      "Weihao Xuan",
+      "Jiaheng Liu",
+      "Ge Zhang",
+      "Wenhao Huang"
+    ]
+  },
+  {
+    "id": "f1cgr0j6gqfrn8sgpd5pwr4ul",
+    "kind": "arxiv",
+    "title": "AutoArsenal: Automating the Repair and Verification of In-the-Wild RCE Exploits",
+    "titleZh": "AutoArsenal：自动化修复与验证野外 RCE 漏洞利用",
+    "line": "提出多智能体系统自动修复并验证野外 RCE 脚本",
+    "topics": [],
+    "venue": "arXiv 2612.44828",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44828",
+    "site": "https://aisafetyhot.com/items/f1cgr0j6gqfrn8sgpd5pwr4ul",
+    "authors": [
+      "Qi Liu",
+      "He Zhang",
+      "Yujun Wang",
+      "Geng Hong",
+      "Mengying Wu",
+      "Yuan Zhang",
+      "Min Yang"
+    ]
+  },
+  {
+    "id": "akrhib7ri4je1pgrkvl9rsxss",
+    "kind": "arxiv",
+    "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
+    "titleZh": "智能体式 AI 在片上系统设计与验证中的应用：综述",
+    "line": "综述 SoC 设计智能体的自主性、组织与 oracle 三轴及安全面",
+    "topics": [],
+    "venue": "arXiv 2612.44367",
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44367",
+    "site": "https://aisafetyhot.com/items/akrhib7ri4je1pgrkvl9rsxss",
+    "authors": [
+      "Muhammed Kawser Ahmed",
+      "Forcha Peter",
+      "Zhaoqi Wang",
+      "Christophe Bobda"
+    ]
+  },
+  {
+    "id": "gokcgo5w1ntkqwxn40sbgz90r",
+    "kind": "arxiv",
+    "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+    "titleZh": "CryptoArena：面向 LLM 编码智能体的自主密码学工程与分析基准",
+    "line": "构建密码学工程基准，用四层自动验证评测编码智能体",
+    "topics": [],
+    "venue": "arXiv 2612.47960",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47960",
+    "site": "https://aisafetyhot.com/items/gokcgo5w1ntkqwxn40sbgz90r",
+    "authors": [
+      "Mingzhao Zhu",
+      "Songlei Wang",
+      "Bingzhe Wu",
+      "Xiaohua Feng",
+      "Chaochao Chen"
+    ]
+  },
+  {
+    "id": "a6lmwue9r8tv5xx0b0fysp01a",
+    "kind": "arxiv",
+    "title": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+    "titleZh": "破窗效应：语言模型失守后的安全退化",
+    "line": "提出 PFSD 评测框架，测量模型一次失守后对后续攻击的易感性",
+    "topics": [],
+    "venue": "arXiv 2612.48235",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48235",
+    "site": "https://aisafetyhot.com/items/a6lmwue9r8tv5xx0b0fysp01a",
+    "authors": [
+      "Xiaolin Li",
+      "Jianzhe Lin",
+      "Fei Wang",
+      "Anup Shakya",
+      "Linh Dinh",
+      "Kai Yu",
+      "Yu Liu",
+      "Fei Wang",
+      "Rajesh Golani"
+    ]
+  },
+  {
+    "id": "vpf8gfaovizvn15olj09merul",
+    "kind": "arxiv",
+    "title": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+    "titleZh": "LLM 智能体的 Shield-in-the-Loop 训练：学会规则还是依赖护栏？",
+    "line": "用 GRPO 在 LTL shield 下训练工具型智能体并测撤掉 shield 后的差距",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.48328",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48328",
+    "site": "https://aisafetyhot.com/items/vpf8gfaovizvn15olj09merul",
+    "authors": [
+      "Igor Buzhinsky"
+    ]
+  },
+  {
+    "id": "r6nhnbb6mr2tfi8ddby0j85cb",
+    "kind": "arxiv",
+    "title": "RADAR: Bounded-Leakage Robust Aggregation for Federated Learning via Post-Submission Projection Sampling",
+    "titleZh": "RADAR：基于提交后投影采样的联邦学习有界泄露鲁棒聚合",
+    "line": "提出角色分离的联邦学习鲁棒聚合框架 RADAR",
+    "topics": [],
+    "venue": "arXiv 2612.48257",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48257",
+    "site": "https://aisafetyhot.com/items/r6nhnbb6mr2tfi8ddby0j85cb",
+    "authors": [
+      "Jiaping Gui",
+      "Yezhan Pang",
+      "Jingwen Leng",
+      "Cunqing Hua",
+      "Yue Wu"
+    ]
+  },
+  {
+    "id": "u5yhbf3y5d3uv78gw1mvggti5",
+    "kind": "arxiv",
+    "title": "Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil",
+    "titleZh": "语言还是语域？解耦 LLM 在泰米尔语中毒性审核的失败",
+    "line": "构建平行英泰对话集，解耦语言与语体对毒性审核的影响",
+    "topics": [],
+    "venue": "arXiv 2612.48804",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48804",
+    "site": "https://aisafetyhot.com/items/u5yhbf3y5d3uv78gw1mvggti5",
+    "authors": [
+      "Mohana Ramnath",
+      "Srividhya Asuvathraman",
+      "Jyotiraditya Cheemakurthi",
+      "Avisha Das"
+    ]
+  },
+  {
+    "id": "kzd3hqqct68omfov2jhdhsfrn",
+    "kind": "arxiv",
+    "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+    "titleZh": "SAGA：对抗验证下有保证的自我改进智能体",
+    "line": "提出对抗验证下的自我改进智能体安全循环",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.47508",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47508",
+    "site": "https://aisafetyhot.com/items/kzd3hqqct68omfov2jhdhsfrn",
+    "authors": [
+      "Jihun Hamm",
+      "Akshay Mehra",
+      "Yunbei Zhang"
+    ]
+  },
+  {
+    "id": "ncd2v6y7k7u2vhn7w06406b3t",
+    "kind": "arxiv",
+    "title": "Passive, Active, and Hybrid Mechanisms against Adversarial Clients in Information-Theoretically Private Federated Submodel Learning",
+    "titleZh": "信息论隐私联邦子模型学习中针对对抗性客户端的被动、主动与混合机制",
+    "line": "提出被动、主动与混合机制防御联邦子模型学习中的对抗客户端",
+    "topics": [],
+    "venue": "arXiv 2612.48150",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48150",
+    "site": "https://aisafetyhot.com/items/ncd2v6y7k7u2vhn7w06406b3t",
+    "authors": [
+      "Minchul Kim"
+    ]
+  },
+  {
+    "id": "s06v5yeou7jxvltpp67uixme1",
+    "kind": "arxiv",
+    "title": "What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution",
+    "titleZh": "智能体在切换工具前必须知道什么？部分批量执行后的可认证恢复",
+    "line": "提出 Atos-K0，为跨工具部分批次恢复合成可验证策略",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.47799",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47799",
+    "site": "https://aisafetyhot.com/items/s06v5yeou7jxvltpp67uixme1",
+    "authors": [
+      "Jiapeng Li"
+    ]
+  }
+]

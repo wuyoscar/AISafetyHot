@@ -1,5 +1,119 @@
 [
   {
+    "id": "xcjf3txw3qppoblz24e60cl3l",
+    "kind": "arxiv",
+    "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+    "titleZh": "面向智能体间通信的任务绑定、富声明认证机制",
+    "line": "提出任务绑定的 Agent 间认证扩展，用可验证呈现防冒充",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.48473",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48473",
+    "site": "https://aisafetyhot.com/items/xcjf3txw3qppoblz24e60cl3l",
+    "authors": [
+      "Debora Comparin",
+      "Yonatan Arguello",
+      "Paul Sydney Orozco",
+      "Ward Duchamps",
+      "Viswanath S Chirravuri",
+      "Mike Smith",
+      "Antoine Larmanjat"
+    ],
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "q0oyg57czdb80mxhcoygf3q7n",
+    "kind": "arxiv",
+    "title": "A security officer agent, unlike forewarning, curbs information leaks without stifling collaboration in agent teams",
+    "titleZh": "安全官智能体不同于预警提示，能在不抑制智能体团队协作的前提下遏制信息泄露",
+    "line": "提出安全官智能体，在多智能体协作中遏制机密信息泄露",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.48831",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.48831",
+    "site": "https://aisafetyhot.com/items/q0oyg57czdb80mxhcoygf3q7n",
+    "authors": [
+      "Jonas R. Kunst",
+      "Meeyoung Cha"
+    ],
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "vpf8gfaovizvn15olj09merul",
+    "kind": "arxiv",
+    "title": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+    "titleZh": "LLM 智能体的 Shield-in-the-Loop 训练：学会规则还是依赖护栏？",
+    "line": "用 GRPO 在 LTL shield 下训练工具型智能体并测撤掉 shield 后的差距",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.48328",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48328",
+    "site": "https://aisafetyhot.com/items/vpf8gfaovizvn15olj09merul",
+    "authors": [
+      "Igor Buzhinsky"
+    ],
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "kzd3hqqct68omfov2jhdhsfrn",
+    "kind": "arxiv",
+    "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+    "titleZh": "SAGA：对抗验证下有保证的自我改进智能体",
+    "line": "提出对抗验证下的自我改进智能体安全循环",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.47508",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47508",
+    "site": "https://aisafetyhot.com/items/kzd3hqqct68omfov2jhdhsfrn",
+    "authors": [
+      "Jihun Hamm",
+      "Akshay Mehra",
+      "Yunbei Zhang"
+    ],
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "s06v5yeou7jxvltpp67uixme1",
+    "kind": "arxiv",
+    "title": "What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution",
+    "titleZh": "智能体在切换工具前必须知道什么？部分批量执行后的可认证恢复",
+    "line": "提出 Atos-K0，为跨工具部分批次恢复合成可验证策略",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.47799",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47799",
+    "site": "https://aisafetyhot.com/items/s06v5yeou7jxvltpp67uixme1",
+    "authors": [
+      "Jiapeng Li"
+    ],
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "j659slcpqtsl94qb9zoqs9bok",
     "kind": "arxiv",
     "title": "SkillFuzz: Fuzzing Skill Composition for Implicit Intents Discovery in Open Skill Marketplaces",

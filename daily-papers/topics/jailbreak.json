@@ -1,5 +1,28 @@
 [
   {
+    "id": "pkm7r5e0saxse35c7u20wfuvp",
+    "kind": "arxiv",
+    "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+    "titleZh": "ChoiceBreak：越狱决策模型使其写出有害内容",
+    "line": "提出 ChoiceBreak，用连续选择题让决策模型逐词写出有害内容",
+    "topics": [
+      {
+        "slug": "jailbreak",
+        "name": "越狱与攻击"
+      }
+    ],
+    "venue": "arXiv 2612.47668",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47668",
+    "site": "https://aisafetyhot.com/items/pkm7r5e0saxse35c7u20wfuvp",
+    "authors": [
+      "Woohyuk Choi",
+      "Myungbin Hwang",
+      "Byoungyoung Lee"
+    ],
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "eupyquifwd838n2sqv619l964",
     "kind": "arxiv",
     "title": "Overloading Large Vision-Language Models for Jailbreaking",

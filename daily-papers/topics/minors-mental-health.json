@@ -1,5 +1,41 @@
 [
   {
+    "id": "acl:2026:2026.acl-long.347",
+    "kind": "conference",
+    "title": "Responsible Evaluation of AI for Mental Health",
+    "titleZh": "面向心理健康的 AI 负责任评估",
+    "line": "分析 135 篇相关论文，指出 AI 心理健康评估缺乏临床效度与安全性考量，提出按评估、干预、信息综合分类的评估框架。",
+    "topics": [
+      {
+        "slug": "minors-mental-health",
+        "name": "儿童、青少年与心理健康"
+      }
+    ],
+    "venue": "ACL 2026 long",
+    "date": null,
+    "url": "https://aclanthology.org/2026.acl-long.347/",
+    "site": null,
+    "authors": [
+      "Hiba Arnaout",
+      "Anmol Goel",
+      "H. Andrew Schwartz",
+      "Steffen T. Eberhardt",
+      "Dana Atzil-Slonim",
+      "Gavin Doherty",
+      "Brian Schwartz",
+      "Wolfgang Lutz",
+      "Tim Althoff",
+      "Munmun De Choudhury",
+      "Hamidreza Jamalabadi",
+      "Raj Sanjay Shah",
+      "Flor Miriam Plaza-del-Arco",
+      "Dirk Hovy",
+      "Maria Liakata",
+      "Iryna Gurevych"
+    ],
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "acl:2026:2026.findings-acl.2010",
     "kind": "conference",
     "title": "Auditing LLM Responses to Harmful Stereotypes Targeting Mental Health Groups",
