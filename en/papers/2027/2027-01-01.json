@@ -16,8 +16,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 25,
-      "translated": 25,
+      "total": 79,
+      "translated": 79,
       "pending": 0,
       "status": "complete"
     }
@@ -26,7 +26,7 @@
     "id": "hyig1mwfuwvv7j73av43slyfn",
     "arxivId": "2612.50309",
     "title": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
-    "titleEn": "Shared models mean shared labels: gradient-boosted trees can reveal their training target values",
+    "titleEn": "Sharing the model means sharing the labels: gradient boosted trees leak their training targets",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -39,8 +39,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 4,
-      "translated": 4,
+      "total": 47,
+      "translated": 47,
       "pending": 0,
       "status": "complete"
     }
@@ -49,7 +49,7 @@
     "id": "tjkezn00so7d10s126d1oe4lp",
     "arxivId": "2612.50417",
     "title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
-    "titleEn": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+    "titleEn": "Exact Router Extraction in a Production-Grade Mixture-of-Experts LLM",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -63,9 +63,9 @@
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
       "total": 26,
-      "translated": 24,
-      "pending": 2,
-      "status": "partial"
+      "translated": 26,
+      "pending": 0,
+      "status": "complete"
     }
   },
   {
@@ -85,8 +85,8 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 61,
-      "translated": 61,
+      "total": 62,
+      "translated": 62,
       "pending": 0,
       "status": "complete"
     }
@@ -95,7 +95,7 @@
     "id": "g7h2mti9ze6ksrqjiv3rvz4w3",
     "arxivId": "2612.49921",
     "title": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
-    "titleEn": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+    "titleEn": "Targeted adversarial attacks on flow-matching vision-language-action models",
     "summary": null,
     "quickRead": null,
     "links": {
@@ -108,10 +108,10 @@
       "locale": "en",
       "scope": "editorial_prose",
       "policy": "public-en-v1:localize-public@f623634f95",
-      "total": 78,
-      "translated": 62,
-      "pending": 16,
-      "status": "partial"
+      "total": 82,
+      "translated": 82,
+      "pending": 0,
+      "status": "complete"
     }
   }
 ]

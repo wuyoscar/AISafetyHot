@@ -20,7 +20,7 @@
   {
     "arxivId": "2612.50309",
     "title": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
-    "titleZh": "共享模型即共享标签：梯度提升树可揭示其训练目标值",
+    "titleZh": "共享模型即共享标签：梯度提升树会泄露其训练目标",
     "authors": [],
     "category": null,
     "selected": true,

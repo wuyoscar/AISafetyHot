@@ -18,8 +18,8 @@ Read AI safety news and papers daily, with links to the details and original sou
 
 ## Today's 5 · 2027-01-01
 
-- [CCS 2026 research proposes BadTV: third-party task vectors can be implanted with backdoors, triggered by both addition and subtraction operations](https://aisafetyhot.com/en/items/f1xgfchuc972a4ngg411h00yx) — WeChat · Weijiqi Lixin
 - [Model pruning may awaken latent security backdoors in large models](https://aisafetyhot.com/en/items/sp0guv986epa41as9ylii3wwp) — WeChat · Mo'anju
+- [CCS 2026 research proposes BadTV: third-party task vectors can be implanted with backdoors, triggered by both addition and subtraction operations](https://aisafetyhot.com/en/items/f1xgfchuc972a4ngg411h00yx) — WeChat · Weijiqi Lixin
 - [Beihang University and other institutions propose the ADvLM attack framework, where minor image perturbations can induce dangerous driving decisions in autonomous driving VLMs](https://aisafetyhot.com/en/items/zeau1up8eu9pkv87gamml4b94) — WeChat · Weijiqi Lixin
 - [Berkeley and Transluce study the unexpected side effects of fine-tuning data, receiving full marks at ICLR 2027](https://aisafetyhot.com/en/items/lq8lsvk3qi12xv3kxkv3ch4oy) — WeChat · QbitAI
 - [Skye says gradients can predict the alignment impact of LessWrong data on two small models](https://aisafetyhot.com/en/items/rkr7ywiel5di0b18jccgo7td5) — LessWrong
