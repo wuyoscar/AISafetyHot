@@ -19,10 +19,10 @@
 ## 今日 5 条 · 2027-01-02
 
 - [CCS 2026研究提出BadTV：第三方任务向量可被植入后门，加减操作均触发](https://aisafetyhot.com/items/f1xgfchuc972a4ngg411h00yx) ——公众号 为机器立心
+- [CISPA 在 EMNLP 2026 提出「诚实惯性」黑盒方法，识破大模型刻意压低性能的伪装](https://aisafetyhot.com/items/i6jwao3u1sfrdp4r9mq11g743) ——公众号 为机器立心
 - [伯克利与Transluce研究微调数据的意外副作用，获ICLR 2027满分](https://aisafetyhot.com/items/lq8lsvk3qi12xv3kxkv3ch4oy) ——公众号 量子位
 - [通过数据选择引导 LLM 对齐](https://aisafetyhot.com/items/rkr7ywiel5di0b18jccgo7td5) ——LessWrong
-- [CISPA 在 EMNLP 2026 提出「诚实惯性」黑盒方法，识破大模型刻意压低性能的伪装](https://aisafetyhot.com/items/i6jwao3u1sfrdp4r9mq11g743) ——公众号 为机器立心
-- [宾州州立等机构 ACL 2026 论文：无工具场景下推理增强模型更易编造工具调用](https://aisafetyhot.com/items/wkcxlloa4518kkoiuxypjcri9) ——公众号 为机器立心
+- [从攻击成功率到安全保持率，ICSE 2027 论文重新思考 Agent 安全评测](https://aisafetyhot.com/items/aqj2oxhut2nx96n0k3cn8znk3) ——公众号 模安局
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
