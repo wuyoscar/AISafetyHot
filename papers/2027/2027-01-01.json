@@ -1,0 +1,92 @@
+[
+  {
+    "arxivId": "2612.49975",
+    "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+    "titleZh": "在从事知识工作的 AI 智能体集群中抑制奖励作弊：来自多达 100,000 个智能体集群的证据",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49975",
+      "aisafetyhot": "https://aisafetyhot.com/items/abeuk64zi5znxfmn4wmg5356o"
+    },
+    "publishedAt": "2026-12-31T07:28:52.000Z",
+    "timelineAt": "2027-01-01T06:32:22.402Z",
+    "discoveredAt": "2027-01-01T06:32:22.402Z"
+  },
+  {
+    "arxivId": "2612.50309",
+    "title": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
+    "titleZh": "共享模型即共享标签：梯度提升树可揭示其训练目标值",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50309",
+      "aisafetyhot": "https://aisafetyhot.com/items/hyig1mwfuwvv7j73av43slyfn"
+    },
+    "publishedAt": "2026-12-31T11:53:09.000Z",
+    "timelineAt": "2027-01-01T06:32:22.744Z",
+    "discoveredAt": "2027-01-01T06:32:22.744Z"
+  },
+  {
+    "arxivId": "2612.50417",
+    "title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+    "titleZh": "生产级混合专家 LLM 中的精确路由器提取",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50417",
+      "aisafetyhot": "https://aisafetyhot.com/items/tjkezn00so7d10s126d1oe4lp"
+    },
+    "publishedAt": "2026-12-31T12:56:41.000Z",
+    "timelineAt": "2027-01-01T06:23:27.896Z",
+    "discoveredAt": "2027-01-01T06:23:27.896Z"
+  },
+  {
+    "arxivId": "2612.49367",
+    "title": "The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures",
+    "titleZh": "AI 智能体护栏的局限：假设与失效的实证研究",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49367",
+      "aisafetyhot": "https://aisafetyhot.com/items/z46hcw07fey5276a9sad7jcv2"
+    },
+    "publishedAt": "2026-12-30T21:25:19.000Z",
+    "timelineAt": "2027-01-01T06:32:22.362Z",
+    "discoveredAt": "2027-01-01T06:32:22.362Z"
+  },
+  {
+    "arxivId": "2612.49921",
+    "title": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+    "titleZh": "针对流匹配视觉-语言-动作模型的定向对抗攻击",
+    "authors": [],
+    "category": null,
+    "selected": true,
+    "attention": null,
+    "summaryZh": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49921",
+      "aisafetyhot": "https://aisafetyhot.com/items/g7h2mti9ze6ksrqjiv3rvz4w3"
+    },
+    "publishedAt": "2026-12-31T06:51:13.000Z",
+    "timelineAt": "2027-01-01T06:32:22.387Z",
+    "discoveredAt": "2027-01-01T06:32:22.387Z"
+  }
+]

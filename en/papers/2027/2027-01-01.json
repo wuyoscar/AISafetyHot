@@ -1,0 +1,117 @@
+[
+  {
+    "id": "abeuk64zi5znxfmn4wmg5356o",
+    "arxivId": "2612.49975",
+    "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+    "titleEn": "Suppressing reward hacking in clusters of AI agents doing knowledge work: evidence from clusters of up to 100,000 agents",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49975",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/abeuk64zi5znxfmn4wmg5356o"
+    },
+    "publishedAt": "2026-12-31T07:28:52.000Z",
+    "timelineAt": "2027-01-01T06:32:22.402Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 25,
+      "translated": 25,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "hyig1mwfuwvv7j73av43slyfn",
+    "arxivId": "2612.50309",
+    "title": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
+    "titleEn": "Shared models mean shared labels: gradient-boosted trees can reveal their training target values",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50309",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/hyig1mwfuwvv7j73av43slyfn"
+    },
+    "publishedAt": "2026-12-31T11:53:09.000Z",
+    "timelineAt": "2027-01-01T06:32:22.744Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 4,
+      "translated": 4,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "tjkezn00so7d10s126d1oe4lp",
+    "arxivId": "2612.50417",
+    "title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+    "titleEn": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50417",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/tjkezn00so7d10s126d1oe4lp"
+    },
+    "publishedAt": "2026-12-31T12:56:41.000Z",
+    "timelineAt": "2027-01-01T06:23:27.896Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 26,
+      "translated": 24,
+      "pending": 2,
+      "status": "partial"
+    }
+  },
+  {
+    "id": "z46hcw07fey5276a9sad7jcv2",
+    "arxivId": "2612.49367",
+    "title": "The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures",
+    "titleEn": "The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49367",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/z46hcw07fey5276a9sad7jcv2"
+    },
+    "publishedAt": "2026-12-30T21:25:19.000Z",
+    "timelineAt": "2027-01-01T06:32:22.362Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 61,
+      "translated": 61,
+      "pending": 0,
+      "status": "complete"
+    }
+  },
+  {
+    "id": "g7h2mti9ze6ksrqjiv3rvz4w3",
+    "arxivId": "2612.49921",
+    "title": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+    "titleEn": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+    "summary": null,
+    "quickRead": null,
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49921",
+      "aisafetyhot": "https://aisafetyhot.com/en/items/g7h2mti9ze6ksrqjiv3rvz4w3"
+    },
+    "publishedAt": "2026-12-31T06:51:13.000Z",
+    "timelineAt": "2027-01-01T06:32:22.387Z",
+    "translation": {
+      "locale": "en",
+      "scope": "editorial_prose",
+      "policy": "public-en-v1:localize-public@f623634f95",
+      "total": 78,
+      "translated": 62,
+      "pending": 16,
+      "status": "partial"
+    }
+  }
+]
