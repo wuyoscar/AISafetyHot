@@ -22,7 +22,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [Beihang University and other institutions propose the ADvLM attack framework, where minor image perturbations can induce dangerous driving decisions in autonomous driving VLMs](https://aisafetyhot.com/en/items/zeau1up8eu9pkv87gamml4b94) — WeChat · Weijiqi Lixin
 - [EMNLP 2026 \| Peking University: Faster diffusion large models hide unique security vulnerabilities](https://aisafetyhot.com/en/items/xlz0r4lwizv60ymeg9waiiezv) — WeChat · Weijiqi Lixin
 - [Author's test: Opus 5.6 more willing to add tracking in fictional scenario](https://aisafetyhot.com/en/items/l0esqj7myie2rri7r68i5orpu) — LessWrong
-- [Code for two Google Gemini 4 models stolen; FBI investigates](https://aisafetyhot.com/en/items/zsuc7e91zuruodq1oga1vkrz2) — InfoQ
+- [Code for two Google Gemini 4 models stolen; FBI reportedly involved in investigation](https://aisafetyhot.com/en/items/zsuc7e91zuruodq1oga1vkrz2) — InfoQ
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
