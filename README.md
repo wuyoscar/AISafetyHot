@@ -20,9 +20,9 @@
 
 - [模型剪枝，可能唤醒大模型中潜伏的安全后门](https://aisafetyhot.com/items/sp0guv986epa41as9ylii3wwp) ——公众号 模安局
 - [北航等机构提出ADvLM攻击框架，微小图像扰动可诱导自动驾驶VLM做出危险驾驶决策](https://aisafetyhot.com/items/zeau1up8eu9pkv87gamml4b94) ——公众号 为机器立心
+- [伯克利与Transluce研究微调数据的意外副作用，获ICLR 2027满分](https://aisafetyhot.com/items/lq8lsvk3qi12xv3kxkv3ch4oy) ——公众号 量子位
 - [EMNLP 2026｜北大：速度更快的扩散大模型，藏着独有的安全漏洞](https://aisafetyhot.com/items/xlz0r4lwizv60ymeg9waiiezv) ——公众号 为机器立心
 - [作者测试：Opus 5.6 在虚构场景更愿加追踪](https://aisafetyhot.com/items/l0esqj7myie2rri7r68i5orpu) ——LessWrong
-- [谷歌两款 Gemini 4 模型代码被盗，据报 FBI 介入调查](https://aisafetyhot.com/items/zsuc7e91zuruodq1oga1vkrz2) ——InfoQ
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
