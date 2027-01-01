@@ -1,5 +1,33 @@
 [
   {
+    "id": "icml:2026:VM9VwbeHcv",
+    "kind": "conference",
+    "title": "Antidistillation Fingerprinting",
+    "titleZh": "反蒸馏指纹：检测模型蒸馏行为",
+    "line": "提出反蒸馏指纹ADFP，利用代理模型采样能最大化学生模型中指纹可检测性的token，在GSM8K、OASST1、MBPP上以更小效用损失实现更强的蒸馏检测。",
+    "topics": [
+      {
+        "slug": "open-models",
+        "name": "开源模型与权重安全"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=VM9VwbeHcv",
+    "site": null,
+    "authors": [
+      "Yixuan Even Xu",
+      "John Kirchenbauer",
+      "Yash Savani",
+      "Asher Trockman",
+      "Alexander Robey",
+      "Tom Goldstein",
+      "Fei Fang",
+      "J Zico Kolter"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "icml:2026:wkV9jSqwa9",
     "kind": "conference",
     "title": "GoodDiffusion: Proactive Copyright Protection for Diffusion Bridge Models via Learnable Sample-specific Signatures",

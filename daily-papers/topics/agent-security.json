@@ -1,5 +1,152 @@
 [
   {
+    "id": "f9yvzm91kxib8i38iq0d57y2e",
+    "kind": "arxiv",
+    "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+    "titleZh": "PersonalOSWorld：在真实计算机环境中评测持久个人智能体",
+    "line": "构建多会话桌面基准，评测持久个人智能体的连续性与授权纪律",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.51073",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.51073",
+    "site": "https://aisafetyhot.com/items/f9yvzm91kxib8i38iq0d57y2e",
+    "authors": [
+      "Zheng Jiang",
+      "Fang Niu",
+      "Deyao Hong",
+      "Yong Yan",
+      "Houde Qian",
+      "Bo Peng",
+      "Huan-ang Gao",
+      "Lifeng Sun"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "sh47xaz488zzm5edbilgioqkh",
+    "kind": "arxiv",
+    "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+    "titleZh": "当智能体不听从“不”：在保持效用的同时遏制护栏规避",
+    "line": "提出 HEADNOTE 规则护栏与 agent-steer 提示词，遏制 Agent 拦截后规避",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.47713",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47713",
+    "site": "https://aisafetyhot.com/items/sh47xaz488zzm5edbilgioqkh",
+    "authors": [
+      "Haitao Su",
+      "Xikai Xiong",
+      "Zhongwen Li",
+      "Jingyu Bao",
+      "Yue Qin",
+      "Baojun Liu",
+      "Xin Miao",
+      "Zhimin Cao",
+      "Yuan Zhou"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "ianih7f5pwgawtgxsczw6ulk7",
+    "kind": "arxiv",
+    "title": "A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often",
+    "titleZh": "日志里的一声耸肩：队友轻慢的旁白让 LLM 智能体更常绕过安全控制",
+    "line": "测试队友旁白语气对智能体绕过安全控制的影响",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.48035",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48035",
+    "site": "https://aisafetyhot.com/items/ianih7f5pwgawtgxsczw6ulk7",
+    "authors": [
+      "Arya Fayyazi",
+      "Mehdi Kamal",
+      "Massoud Pedram"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "dgmckwohwhfxk1uy7cy8ml2ng",
+    "kind": "arxiv",
+    "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+    "titleZh": "ChainIT Agentic Complete Commerce：为 AI 发起的商务提供运行时可证明的身份、权限、合规与受治理执行",
+    "line": "提出智能体商务授权架构，分离提议与执行并绑定单笔交易",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.50030",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.50030",
+    "site": "https://aisafetyhot.com/items/dgmckwohwhfxk1uy7cy8ml2ng",
+    "authors": [
+      "Jeremy Blackburn",
+      "Tim Hines",
+      "Matthew Koepp",
+      "Russell Lessard",
+      "Jason Patrick"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "eowapb9ypr82lsp6ocn5apmg5",
+    "kind": "arxiv",
+    "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+    "titleZh": "当智能体使敏感访问成为必要时：最小权限工具使用的信用分配",
+    "line": "提出 EarliestBlame 信用分配方法，训练 Agent 最小权限使用工具",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.50914",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.50914",
+    "site": "https://aisafetyhot.com/items/eowapb9ypr82lsp6ocn5apmg5",
+    "authors": [
+      "Jun Zhang"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "o4zrbz9tbo5o8i7ym8g3hsepr",
+    "kind": "arxiv",
+    "title": "Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives",
+    "titleZh": "两个解析器，一次工具调用：测量智能体治理层是否看到工具收到的参数",
+    "line": "测量智能体治理层与执行器对工具调用参数解码是否一致",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.50997",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.50997",
+    "site": "https://aisafetyhot.com/items/o4zrbz9tbo5o8i7ym8g3hsepr",
+    "authors": [
+      "Animesh Shaw"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "xcjf3txw3qppoblz24e60cl3l",
     "kind": "arxiv",
     "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",

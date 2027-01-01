@@ -1,5 +1,58 @@
 [
   {
+    "id": "rky5gdcmtovm62nrpmkt5o3bt",
+    "kind": "arxiv",
+    "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+    "titleZh": "用于 CBRNE 安全与科学实用性的激活探针引导软 token",
+    "line": "提出激活探针引导策略软 token，控制 CBRNE 三级策略合规",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.49577",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.49577",
+    "site": "https://aisafetyhot.com/items/rky5gdcmtovm62nrpmkt5o3bt",
+    "authors": [
+      "Shaona Ghosh",
+      "Jatin Nainani",
+      "Neehar Kondapaneni",
+      "Michael Pearce",
+      "Siddharth Boppana",
+      "Archa Jain",
+      "Kunal Rambhia",
+      "Barnaby Simkin",
+      "Iain Cunningham"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "kaz5ix8p8knw1ovvwmzfgmy1w",
+    "kind": "arxiv",
+    "title": "Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection",
+    "titleZh": "通过正则化子集选择增强微调后 LLM 的可信度",
+    "line": "用数据归因选子集并梯度上升修复微调模型的可信度",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.47773",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47773",
+    "site": "https://aisafetyhot.com/items/kaz5ix8p8knw1ovvwmzfgmy1w",
+    "authors": [
+      "Kumar Shubham",
+      "Nishant Sharma",
+      "Karn Tiwari",
+      "Prathosh A. P"
+    ],
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "jcnpkaq141mij7822vp5sz17a",
     "kind": "arxiv",
     "title": "AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model",
