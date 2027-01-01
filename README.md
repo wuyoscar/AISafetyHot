@@ -16,13 +16,13 @@
 <!-- today:start -->
 每天读 AI 安全新闻与论文，沿站内链接查看详情和原文。
 
-## 今日 5 条 · 2027-01-01
+## 今日 5 条 · 2027-01-02
 
 - [CCS 2026研究提出BadTV：第三方任务向量可被植入后门，加减操作均触发](https://aisafetyhot.com/items/f1xgfchuc972a4ngg411h00yx) ——公众号 为机器立心
-- [模型剪枝，可能唤醒大模型中潜伏的安全后门](https://aisafetyhot.com/items/sp0guv986epa41as9ylii3wwp) ——公众号 模安局
-- [北航等机构提出ADvLM攻击框架，微小图像扰动可诱导自动驾驶VLM做出危险驾驶决策](https://aisafetyhot.com/items/zeau1up8eu9pkv87gamml4b94) ——公众号 为机器立心
+- [CISPA团队在EMNLP 2026发表研究，发现推理模型长思考会渐进接受错误暗示](https://aisafetyhot.com/items/g6n32uk605fbr66na3gxbewuo) ——公众号 为机器立心
 - [伯克利与Transluce研究微调数据的意外副作用，获ICLR 2027满分](https://aisafetyhot.com/items/lq8lsvk3qi12xv3kxkv3ch4oy) ——公众号 量子位
 - [Skye称梯度可预测LessWrong数据对两小模型的对齐影响](https://aisafetyhot.com/items/rkr7ywiel5di0b18jccgo7td5) ——LessWrong
+- [CISPA 在 EMNLP 2026 提出「诚实惯性」黑盒方法，识破大模型刻意压低性能的伪装](https://aisafetyhot.com/items/i6jwao3u1sfrdp4r9mq11g743) ——公众号 为机器立心
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
