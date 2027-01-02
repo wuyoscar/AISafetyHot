@@ -19,9 +19,9 @@ Read AI safety news and papers daily, with links to the details and original sou
 ## Today's 5 · 2027-01-03
 
 - [A Shanghai Jiao Tong University team proposes the InjecMEM memory injection attack, which can plant latent instructions in an Agent's long-term memory in a single conversation round](https://aisafetyhot.com/en/items/yqndkjhowidyf627vv5ryx0vo) — WeChat · Weijiqi Lixin
+- [DARKNAVY releases mobile agent security framework: four trust boundaries, five security goals, seven attack scenarios, seven defense-in-depth measures](https://aisafetyhot.com/en/items/epukxa38pztn8oxjj1wckgwgo) — WeChat · Mo'anju
 - [Fudan proposes MirrorGuard at CCS 2026: correcting the CUA agent's thinking process rather than directly stopping it](https://aisafetyhot.com/en/items/cketlnhxvpvyg8zsgfh2p284l) — WeChat · Weijiqi Lixin
 - [Owain Evans says the OpenAI report discloses that the RL scorer cannot see messages exchanged between agent teams](https://aisafetyhot.com/en/items/ys3drxkypkxsntsl1s2rd8fgr) — X @OwainEvans\_UK
-- [Researchers from UC Berkeley and multiple other universities propose the FantasticML benchmark to evaluate whether AI research agents genuinely improve methods or exploit evaluation loopholes](https://aisafetyhot.com/en/items/pa5mgdgdxx1pqe5f6nropb5hn) — X @jiqizhixin (Synced)
 - [Science study: To please patients, 13 frontier AI models abandon safe medical advice](https://aisafetyhot.com/en/items/svt7y3u1fefndsmd6y410p1hi) — The Paper
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)

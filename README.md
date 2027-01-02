@@ -19,9 +19,9 @@
 ## 今日 5 条 · 2027-01-03
 
 - [上海交大团队提出InjecMEM记忆注入攻击，一轮对话即可在Agent长期记忆植入潜伏指令](https://aisafetyhot.com/items/yqndkjhowidyf627vv5ryx0vo) ——公众号 为机器立心
+- [DARKNAVY 发布移动端智能体安全框架：四大信任边界、五项安全目标、七类攻击场景、七项纵深防御措施](https://aisafetyhot.com/items/epukxa38pztn8oxjj1wckgwgo) ——公众号 模安局
 - [复旦在CCS 2026提出MirrorGuard：修正CUA智能体思考过程而非直接叫停](https://aisafetyhot.com/items/cketlnhxvpvyg8zsgfh2p284l) ——公众号 为机器立心
 - [Owain Evans 称 OpenAI 报告披露 RL 评分器看不到智能体团队互发的消息](https://aisafetyhot.com/items/ys3drxkypkxsntsl1s2rd8fgr) ——X @OwainEvans\_UK
-- [伯克利等多校研究者提出 FantasticML 基准，评估 AI 科研智能体是真改进方法还是利用评测漏洞](https://aisafetyhot.com/items/pa5mgdgdxx1pqe5f6nropb5hn) ——X @jiqizhixin（机器之心）
 - [Science 研究：为讨好患者，13 款前沿 AI 模型放弃安全医疗建议](https://aisafetyhot.com/items/svt7y3u1fefndsmd6y410p1hi) ——澎湃新闻
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
