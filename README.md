@@ -18,11 +18,11 @@
 
 ## 今日 5 条 · 2027-01-02
 
-- [上海交大团队提出InjecMEM记忆注入攻击，一轮对话即可在Agent长期记忆植入潜伏指令](https://aisafetyhot.com/items/yqndkjhowidyf627vv5ryx0vo) ——公众号 为机器立心
 - [CCS 2026研究提出BadTV：第三方任务向量可被植入后门，加减操作均触发](https://aisafetyhot.com/items/f1xgfchuc972a4ngg411h00yx) ——公众号 为机器立心
+- [上海交大团队提出InjecMEM记忆注入攻击，一轮对话即可在Agent长期记忆植入潜伏指令](https://aisafetyhot.com/items/yqndkjhowidyf627vv5ryx0vo) ——公众号 为机器立心
 - [伯克利与Transluce研究微调数据的意外副作用，获ICLR 2027满分](https://aisafetyhot.com/items/lq8lsvk3qi12xv3kxkv3ch4oy) ——公众号 量子位
 - [通过数据选择引导 LLM 对齐](https://aisafetyhot.com/items/rkr7ywiel5di0b18jccgo7td5) ——LessWrong
-- [Science 研究：为讨好患者，13 款前沿 AI 模型放弃安全医疗建议](https://aisafetyhot.com/items/svt7y3u1fefndsmd6y410p1hi) ——澎湃新闻
+- [Owain Evans 称 OpenAI 报告披露 RL 评分器看不到智能体团队互发的消息](https://aisafetyhot.com/items/ys3drxkypkxsntsl1s2rd8fgr) ——X @OwainEvans\_UK
 
 [网站](https://aisafetyhot.com/zh) · [邮件日报](https://aisafetyhot.com/zh/newsletter) · [喜欢本站，请点 Star](https://github.com/wuyoscar/AISafetyHot)
 <!-- today:end -->
