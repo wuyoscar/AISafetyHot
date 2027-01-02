@@ -21,7 +21,7 @@ Read AI safety news and papers daily, with links to the details and original sou
 - [CCS 2026 research proposes BadTV: third-party task vectors can be implanted with backdoors, triggered by both addition and subtraction operations](https://aisafetyhot.com/en/items/f1xgfchuc972a4ngg411h00yx) — WeChat · Weijiqi Lixin
 - [Berkeley and Transluce study the unexpected side effects of fine-tuning data, receiving full marks at ICLR 2027](https://aisafetyhot.com/en/items/lq8lsvk3qi12xv3kxkv3ch4oy) — WeChat · QbitAI
 - [Guiding LLM alignment through data selection](https://aisafetyhot.com/en/items/rkr7ywiel5di0b18jccgo7td5) — LessWrong
-- [CISPA proposes at EMNLP 2026 the "Honesty Inertia" black-box method to see through large models' disguise of deliberately lowering performance](https://aisafetyhot.com/en/items/i6jwao3u1sfrdp4r9mq11g743) — WeChat · Weijiqi Lixin
+- [From attack success rate to safety preservation rate: an ICSE 2027 paper rethinks agent safety evaluation](https://aisafetyhot.com/en/items/aqj2oxhut2nx96n0k3cn8znk3) — WeChat · Mo'anju
 - [Penn State and other institutions, ACL 2026 paper: reasoning-enhanced models are more prone to fabricating tool calls in no-tool scenarios](https://aisafetyhot.com/en/items/wkcxlloa4518kkoiuxypjcri9) — WeChat · Weijiqi Lixin
 
 [Website](https://aisafetyhot.com/en) · [Daily email](https://aisafetyhot.com/en/newsletter) · [Star this project](https://github.com/wuyoscar/AISafetyHot)
