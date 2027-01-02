@@ -1,5 +1,58 @@
 [
   {
+    "id": "icml:2026:fr24r9nunW",
+    "kind": "conference",
+    "title": "How Hard Can It Be? Hardness-Aware Multi-Objective Unlearning",
+    "titleZh": "有多难？难度感知的多目标机器遗忘",
+    "line": "提出 HAMU 算法，用遗忘数据与保留数据的相似度量化调和难度，在保证遗忘质量提升幅度的同时最小化保留效用损失，并提示何时应停止遗忘。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=fr24r9nunW",
+    "site": null,
+    "authors": [
+      "Jiangwei Chen",
+      "Xinyuan Niu",
+      "Rachael Hwee Ling Sim",
+      "Zhengyuan Liu",
+      "Nancy F. Chen",
+      "Bryan Kian Hsiang Low"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "neurips:2026:4bsEXh3zpY",
+    "kind": "conference",
+    "title": "MLLMEraser: Achieving Test-Time Unlearning in Multimodal Large Language Models through Activation Steering",
+    "titleZh": "MLLMEraser：通过激活引导实现多模态大模型测试时遗忘",
+    "line": "提出免训练的输入感知激活引导框架，构建多模态擦除方向实现测试时知识遗忘，在LLaVA-1.5和Qwen-2.5-VL上优于现有遗忘基线。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "NeurIPS 2026 poster",
+    "date": null,
+    "url": "https://neurips.cc/virtual/2026/poster/155572",
+    "site": null,
+    "authors": [
+      "Chenlu Ding",
+      "Jiancan Wu",
+      "Leheng Sheng",
+      "Fan Zhang",
+      "Yancheng Yuan",
+      "Xiang Wang",
+      "Xiangnan He"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "acl:2026:2026.acl-short.30",
     "kind": "conference",
     "title": "CheckMIABench: Firm Foundations For Membership Inference Attacks on Language Models",

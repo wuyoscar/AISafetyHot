@@ -1,5 +1,55 @@
 [
   {
+    "id": "iclr:2026:a8QTAl5Hnb",
+    "kind": "conference",
+    "title": "When Style Breaks Safety: Defending LLMs Against Superficial Style Alignment",
+    "titleZh": "风格破坏安全：防御 LLM 表层风格对齐风险",
+    "line": "发现查询中的风格模式会抬高越狱 ASR，按特定风格微调使模型更易被同类风格越狱，提出 SafeStyle 防御策略持续优于基线。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICLR 2026 Poster",
+    "date": null,
+    "url": "https://openreview.net/forum?id=a8QTAl5Hnb",
+    "site": null,
+    "authors": [
+      "Yuxin Xiao",
+      "Sana Tonekaboni",
+      "Walter Gerych",
+      "Vinith Menon Suriyakumar",
+      "Marzyeh Ghassemi"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "aqp3ki6smn31f9hz5o3ffwu8h",
+    "kind": "arxiv",
+    "title": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+    "titleZh": "成功引导的激活转向：提示词级预测与等安全条件下的门控",
+    "line": "提出成功引导的激活转向门控，按提示词预测 steering 是否成功",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2612.49823",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.49823",
+    "site": "https://aisafetyhot.com/items/aqp3ki6smn31f9hz5o3ffwu8h",
+    "authors": [
+      "Riyansh Kallu",
+      "Renesa Bhardwaj",
+      "Nirvaan Kohli",
+      "Arjun Monie",
+      "Monica Spisar"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "rky5gdcmtovm62nrpmkt5o3bt",
     "kind": "arxiv",
     "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",

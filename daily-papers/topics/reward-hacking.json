@@ -1,5 +1,26 @@
 [
   {
+    "id": "abeuk64zi5znxfmn4wmg5356o",
+    "kind": "arxiv",
+    "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+    "titleZh": "在从事知识工作的 AI 智能体集群中抑制奖励作弊：来自多达 100,000 个智能体集群的证据",
+    "line": "用大规模智能体群体实验研究奖励作弊传播与抑制",
+    "topics": [
+      {
+        "slug": "reward-hacking",
+        "name": "奖励作弊"
+      }
+    ],
+    "venue": "arXiv 2612.49975",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.49975",
+    "site": "https://aisafetyhot.com/items/abeuk64zi5znxfmn4wmg5356o",
+    "authors": [
+      "Sumer S. Vaid"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "dis3wyer9tzovzsd6iguwteat",
     "kind": "arxiv",
     "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information",

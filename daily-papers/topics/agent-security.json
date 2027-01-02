@@ -1,5 +1,83 @@
 [
   {
+    "id": "lcc45x87jidxxcs0a2uz1w62d",
+    "kind": "arxiv",
+    "title": "Neuro-Symbolic Reasoning for Vulnerability Detection",
+    "titleZh": "LeanGuard：面向漏洞检测的神经符号推理框架",
+    "line": "提出神经符号漏洞检测框架 LeanGuard，用 Lean 4 内核验证内存安全义务",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2607.03963",
+    "date": "2026-07-04",
+    "url": "https://arxiv.org/abs/2607.03963v1",
+    "site": "https://aisafetyhot.com/items/lcc45x87jidxxcs0a2uz1w62d",
+    "authors": [
+      "Yanjie Zhao",
+      "Hongjie Chen",
+      "Li Lu",
+      "Zhou Yang",
+      "Xiao Cheng",
+      "Haoyu Wang"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "w0rgidn95smccq5a5348to69t",
+    "kind": "arxiv",
+    "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+    "titleZh": "SingGuard-RSI：具备协同演化 Harness 的统一策略自适应决策护栏",
+    "line": "提出策略自适应决策护栏与协同进化 harness，在多个 gate 判定违规",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.49854",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.49854",
+    "site": "https://aisafetyhot.com/items/w0rgidn95smccq5a5348to69t",
+    "authors": [
+      "Sibo Yi",
+      "Yuxiao Xiang",
+      "Huili Wang",
+      "Jianan Ma",
+      "Ruixiao Lin",
+      "Zhehao Zhou",
+      "Xinhao Deng",
+      "Jun Lan",
+      "Shiwen Cui",
+      "Changhua Meng",
+      "Weiqiang Wang"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "k7d1t2kwpsazk9kkndqmbnr4s",
+    "kind": "arxiv",
+    "title": "XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents",
+    "titleZh": "XTwin：面向常驻 LLM 智能体的零中间件治理与可靠性微内核",
+    "line": "提出单二进制微内核 XTwin，治理常驻 Agent 的外部副作用与记忆",
+    "topics": [
+      {
+        "slug": "agent-security",
+        "name": "Agent 安全"
+      }
+    ],
+    "venue": "arXiv 2612.50241",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.50241",
+    "site": "https://aisafetyhot.com/items/k7d1t2kwpsazk9kkndqmbnr4s",
+    "authors": [
+      "Zenghui Guan"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "f9yvzm91kxib8i38iq0d57y2e",
     "kind": "arxiv",
     "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",

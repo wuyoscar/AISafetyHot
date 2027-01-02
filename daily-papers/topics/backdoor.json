@@ -1,5 +1,53 @@
 [
   {
+    "id": "yctx1zuaz0uruwvcbux4twund",
+    "kind": "arxiv",
+    "title": "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
+    "titleZh": "TrapFL：针对基于 NLP 的差分隐私联邦学习的定向后门攻击",
+    "line": "提出 TrapFL 数据投毒后门，攻击差分隐私联邦文本分类",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.47826",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.47826",
+    "site": "https://aisafetyhot.com/items/yctx1zuaz0uruwvcbux4twund",
+    "authors": [
+      "Mujtaba Nazari",
+      "Arslan Bisharat",
+      "Sunayana Jain",
+      "Shoaib Hussain Mohammed",
+      "Tamer Abuhmed",
+      "Yasin N. Silva",
+      "Mohammed Abuhamad"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "ww04ih6lcjijs4agmx7xwayb2",
+    "kind": "arxiv",
+    "title": "Securing Explicit Lossy Verification in Speculative Decoding: Regimes, Post-Refusal Pivots, and Probability Floors",
+    "titleZh": "保障投机解码中的显式有损验证：机制、拒答后转向与概率下限",
+    "line": "审计投机解码有损验证规则，提出概率下限抵御投毒草稿",
+    "topics": [
+      {
+        "slug": "backdoor",
+        "name": "后门与投毒"
+      }
+    ],
+    "venue": "arXiv 2612.50822",
+    "date": "2026-12-31",
+    "url": "https://arxiv.org/abs/2612.50822",
+    "site": "https://aisafetyhot.com/items/ww04ih6lcjijs4agmx7xwayb2",
+    "authors": [
+      "Chao Pan"
+    ],
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "fa36amqks4t159qn4main4kzu",
     "kind": "arxiv",
     "title": "Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents",
